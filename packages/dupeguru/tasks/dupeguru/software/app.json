@@ -1,0 +1,11 @@
+{
+  "app": "dupeguru",
+  "name": "dupeGuru",
+  "entrypoint": "/opt/swe-gui/bin/dupeguru",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "70d956b4f8c26d2002663e871172b3697e52b2ba",
+  "observed_version": "4.3.1",
+  "runtime_archive_sha256": "40c0e816dc4a247f3eb5e61d0d3ad9c69faead272099e02ce7a16176e174fae1"
+}

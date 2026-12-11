@@ -1,0 +1,12 @@
+{
+  "app": "libresprite",
+  "name": "LibreSprite",
+  "entrypoint": "/opt/swe-gui/bin/libresprite",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "a53586cc6f48e5491a13589243a76976086b15e4",
+  "fixed_runtime_archive_sha256": "6d183bf0cebffc18af7b0550645eec6689903154c3650154a66e2dd695438340",
+  "expected_binary_sha256": "50ac522d2a90eda0b6fe0de45ade17de06fd8c740e3d97a0156a86bca4949a59",
+  "observed_version": "LibreSprite 1.2-dev (local build)"
+}

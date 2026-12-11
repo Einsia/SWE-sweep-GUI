@@ -1,0 +1,14 @@
+{
+  "app": "zettlr",
+  "name": "Zettlr",
+  "source_commit": "4f0d60727dc061f2888b3961c6b35e5b528cef17",
+  "version": "4.6.0",
+  "entrypoint": "/opt/swe-gui/bin/zettlr",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "loopback_ipc": {
+    "tcp_ports": [8081, 8093],
+    "purpose": "Local grammar service and language request observation"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "app": "openjump",
+  "name": "OpenJUMP",
+  "source_commit": "3270477871b65312ddd81b06d64057747f4f8c28",
+  "entrypoint": "/opt/swe-gui/bin/openjump",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive_sha256": "264fc33bca6cc716fecc513efb732e689de905cacd5cbea80b59f5682edf75ca",
+  "build_receipt_sha256": "4bbbd05b3afd31069f16c565c3688d91218601949ecc3367dd369020e2fbad58"
+}

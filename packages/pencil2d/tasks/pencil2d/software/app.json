@@ -1,0 +1,12 @@
+{
+  "app": "pencil2d",
+  "name": "Pencil2D",
+  "source_commit": "408563a37068daf7f1b4c6a9291daef039be8cb5",
+  "entrypoint": "/opt/swe-gui/bin/pencil2d",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_kind": "frozen_public_binary",
+  "binary_sha256": "92e0e079595353a8a4f194d9e310a473a0fdd95f4df12b4b3b7987b228c291c6",
+  "version": "0.0.0.0"
+}

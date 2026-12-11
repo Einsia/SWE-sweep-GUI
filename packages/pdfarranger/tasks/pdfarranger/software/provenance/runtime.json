@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "app": "pdfarranger",
+  "source_commit": "594f7d91a7e63483b312f831514ec8c89bf36522",
+  "version": "1.14.0",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "e670279d9d6bf4ce5d356858098695088651af4b2cc2a110870bb2ea1e961106",
+  "runtime_archive_bytes": 15283140,
+  "runtime_install_root": "/opt/swe-gui/app",
+  "compatibility_link": "/opt/swe-gui/apps/pdfarranger",
+  "target_os": "Ubuntu 22.04 x86_64",
+  "python_major_minor": "3.10",
+  "bundled_python_dependencies": {
+    "pikepdf": "9.11.0",
+    "lxml": "5.3.1",
+    "wheel": "0.45.1",
+    "Deprecated": "1.2.18",
+    "wrapt": "1.17.2",
+    "packaging": "24.2",
+    "pip": "22.0.2",
+    "pillow": "11.1.0",
+    "python-dateutil": "2.9.0.post0",
+    "pdfarranger": "1.14.0",
+    "setuptools": "75.8.2"
+  },
+  "runtime_identity_files": {
+    "venv/lib/python3.10/site-packages/pdfarranger/pdfarranger.py": "9a1788a08019adec3aae949d43ac8ae3a17de17ddc27e5cc372586912e4225a0",
+    "venv/bin/pdfarranger": "baa9ad99032ceb6445801a6992a7a5ac53f325ebf1a9bb73c86fa62b0aa581cd"
+  },
+  "network_required_for_system_dependencies": true
+}

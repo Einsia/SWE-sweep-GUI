@@ -1,0 +1,10 @@
+{
+  "app": "beekeeperstudio",
+  "name": "Beekeeper Studio Community",
+  "source_commit": "345593fb71e419fc9aac9aaa7068f126813a384e",
+  "version": "6.2.1",
+  "entrypoint": "/opt/swe-gui/bin/beekeeperstudio",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz"
+}

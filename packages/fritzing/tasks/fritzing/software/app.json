@@ -1,0 +1,12 @@
+{
+  "app": "fritzing",
+  "name": "Fritzing",
+  "entrypoint": "/opt/swe-gui/bin/fritzing",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "30fb247092eff5f8eff17ccf4d7dd354652cccdb",
+  "runtime_archive_sha256": "80bcb323865db08374922993875ba3f7c420462da62c748f70664a7a3a20fcd4",
+  "binary_sha256": "28f2ee6fb30e27fdc1bc33535586b4ef54ccd8988dddadefc0a6e5757163346d",
+  "qt_version": "6.8.3"
+}

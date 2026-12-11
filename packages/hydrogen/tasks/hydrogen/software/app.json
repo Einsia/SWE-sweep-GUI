@@ -1,0 +1,12 @@
+{
+  "app": "hydrogen",
+  "name": "Hydrogen",
+  "source_commit": "2c4a951f1aafc91134719b12b7772a4e373cd444",
+  "version": "2.0.0-pre-alpha",
+  "entrypoint": "/opt/swe-gui/bin/hydrogen",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_sha256": "b08ef897892ca09b94dfa800edbd0a390c79b8460840313ef345f92765b0bdb6"
+}

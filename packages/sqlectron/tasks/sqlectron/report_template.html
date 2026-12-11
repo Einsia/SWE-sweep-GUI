@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bug QA Report</title>
+  <style>
+    :root { color-scheme: light; --ink: #1d2932; --muted: #4a5962; --line: #d8e0e4; --accent: #165f71; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f6f7; color: var(--ink); font: 16px/1.6 system-ui, sans-serif; }
+    main { max-width: 1000px; min-height: 100vh; margin: auto; padding: 36px 32px 64px; background: white; }
+    h1 { margin: 0 0 30px; font-size: 2rem; line-height: 1.2; }
+    h2 { margin: 32px 0 18px; padding-bottom: 8px; border-bottom: 2px solid var(--line); font-size: 1.45rem; }
+    h3 { margin: 0 0 18px; color: var(--accent); font-size: 1.15rem; line-height: 1.4; }
+    article { margin: 0 0 32px; padding: 20px 0 16px; border-bottom: 1px solid var(--line); }
+    dl { margin: 0; }
+    dt { margin: 18px 0 5px; font-weight: 650; }
+    dt:first-child { margin-top: 0; }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    p { margin: 0 0 9px; }
+    ol { margin: 0; padding-left: 25px; }
+    li { margin: 0 0 8px; overflow-wrap: anywhere; }
+    .basic { margin: 0; padding-left: 22px; }
+    @media (max-width: 640px) { main { padding: 24px 18px 40px; } h1 { font-size: 1.7rem; } h2 { font-size: 1.3rem; } }
+    @media print { body { background: white; } main { max-width: none; padding: 0; } h1, h2, h3, dt { break-after: avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Bug QA Report</h1>
+  <section aria-labelledby="basic-information">
+    <h2 id="basic-information">Basic Information</h2>
+    <ul class="basic">
+      <li><strong>Software Under Test:</strong> [Software name]</li>
+      <li><strong>Software Version:</strong> [Version or build number; use "Unknown" if unavailable]</li>
+      <li><strong>Shared Test Environment:</strong> [Operating system and relevant shared configuration]</li>
+    </ul>
+  </section>
+  <section aria-labelledby="bug-list">
+    <h2 id="bug-list">Bug List</h2>
+    <!-- Repeat this example article for each confirmed, distinct bug, numbering BUG-001, BUG-002, and so on. If none are confirmed, replace the example article with <p>No confirmed bugs were found</p>. -->
+    <article id="BUG-001" aria-labelledby="title-BUG-001">
+      <h3 id="title-BUG-001">BUG-001: [Triggering condition or action + specific observed failure]</h3>
+      <dl>
+        <dt>Environment and Preconditions:</dt>
+        <dd><p>[Relevant configuration, initial state, and necessary input values or files.]</p></dd>
+        <dt>Steps to Reproduce:</dt>
+        <dd><ol>
+          <li>[First action from the specified initial state, including controls or complete command and input.]</li>
+          <li>[Subsequent actions leading to the observed issue.]</li>
+        </ol></dd>
+        <dt>Expected Behavior:</dt>
+        <dd><p>[Expected result under these conditions.]</p></dd>
+        <dt>Basis for Expected Behavior:</dt>
+        <dd><p>[Accepted source and how it supports the expectation; identify the manual or UI location when applicable.]</p></dd>
+        <dt>Actual Behavior:</dt>
+        <dd><p>[Observed result, triggering step, and difference from expectation.]</p></dd>
+        <dt>Affected Workflow and User Impact:</dt>
+        <dd><p>[The user task affected and the concrete consequence demonstrated by this test, with relevant observation or evidence. Distinguish observed harm from possible downstream consequences.]</p></dd>
+        <dt>Reproducibility:</dt>
+        <dd><p>[Consistently reproducible, Intermittent, or Undetermined; add supporting observations as needed.]</p></dd>
+      </dl>
+    </article>
+  </section>
+</main>
+</body>
+</html>

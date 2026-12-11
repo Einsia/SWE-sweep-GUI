@@ -1,0 +1,11 @@
+{
+  "app": "naps2",
+  "name": "NAPS2",
+  "entrypoint": "/opt/swe-gui/bin/naps2",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "8acc63c4f349fa9d3a14e5a360bd27c736ceabdf",
+  "runtime_archive_sha256": "259c1a0f464b36d5b4a06373d0806c49b1519f9c0b21a6c09ff992abecbcc3e3",
+  "installed_executable_sha256": "a716d1b951f2f42456d65312b9e0d92d111f2365ae8de52fa54c1e3d629b06ed"
+}

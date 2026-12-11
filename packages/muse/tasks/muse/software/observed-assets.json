@@ -1,0 +1,27 @@
+{
+  "task_id": "MED-036",
+  "source_commit": "8d1030d2fe2c57eae4d6316e79d86d4a147778e6",
+  "archive": "assets/observed-enabled-bundle.tar.gz",
+  "archive_sha256": "b7bb51dc233b5718d5baef8cd28b454501fe30904c7fec0d9af69e8f37d09481",
+  "components": [
+    {
+      "name": "FluidSynth MESS module",
+      "installed_path": "/opt/swe-gui/optional/fluid-build/synti/fluidsynth/fluid_synth.so",
+      "sha256": "dff895e6dfc48d099c7a43062ac997565ad961f7d92bc6e7616f2a63859d68ef",
+      "selection": "MUSE_COMPONENT_MODE=fluid"
+    },
+    {
+      "name": "LV2/GTK2-enabled MusE stage",
+      "installed_path": "/opt/swe-gui/optional/lv2-host",
+      "main_binary_sha256": "22c6b64643d911ecc91729c775d18ba0a3cadcbc349b95e3205da2ab0d62999e",
+      "selection": "MUSE_COMPONENT_MODE=lv2"
+    },
+    {
+      "name": "DISTRHO Vitalium LV2/X11UI",
+      "source_commit": "d3b62da2e83c69b0866af5bb2e29ac78dc8014cf",
+      "installed_path": "/opt/swe-gui/optional/vitalium/lib/lv2/vitalium.lv2",
+      "plugin_binary_sha256": "20c7232526647442a8c1f087386d07184a6071f4868b5f2c715ef8c8a8739331",
+      "selection": "MUSE_COMPONENT_MODE=lv2"
+    }
+  ]
+}

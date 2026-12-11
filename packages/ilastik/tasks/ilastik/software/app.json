@@ -1,0 +1,22 @@
+{
+  "app": "ilastik",
+  "name": "ilastik",
+  "entrypoint": "/opt/swe-gui/bin/ilastik",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "2edff03909280350d1f8810599a2c2049428c668",
+  "version": "1.4.2rc1",
+  "volumina_commit": "15e9d32571a47a0f7438944d1f7f912db36a9658",
+  "dependency_lock": "assets/conda-explicit-linux-64.txt",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "ec41794d71fd65c802f1ceeb0e601f399bd65e07b0f1ab6f7c6e7b917031ccc4",
+  "runtime_prefix": "/opt/swe-gui/app",
+  "runtime_install_network_requirements": [
+    "Ubuntu apt runtime libraries",
+    "yapsy==1.12.2 from configured Python package index"
+  ],
+  "compatibility_wheel": "assets/hytra-0.1.1-py3-none-any.whl",
+  "compatibility_wheel_sha256": "d9227a80498fde144499807283f9b662c209f63086dfb1ee7e9be7c3530e2694"
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "app": "milkytracker",
+  "source_commit": "ec05806e83c760bc92a3c779d81b0245cc5f4e7c",
+  "version": "1.05.01",
+  "platform": "Ubuntu 22.04 x86_64",
+  "runtime_archive": "assets/runtime-linux-x86_64.tar.gz",
+  "runtime_archive_sha256": "eb47cf95b8d5343a0c1906f3a31d3596fc374091e3024457447b9efb20a3141e",
+  "binary_sha256": {
+    "bin/milkycli": "f36bc0dbddd8fd8ef54f9c8a32b10063cfe2e0a2e0d9cb56502cfe668cf2b187",
+    "bin/milkytracker": "2a8d267129ff5209e000c0ec2b9454647645dc594b838f378b8dcea696fa216e"
+  },
+  "source_runtime_archive_sha256": "db585cffa2f811c47e9bb4b4d21d85aec4a37bf7e7250e5cb89fb06ded149a29",
+  "runtime_packages": [
+    "libsdl2-2.0-0",
+    "libasound2",
+    "libjack-jackd2-0",
+    "libpulse0",
+    "zlib1g",
+    "libzzip-0-13",
+    "liblhasa0",
+    "librtmidi6",
+    "libstdc++6"
+  ],
+  "source_archive_sha256": "e530a5012fa1b93a28ea10f23ad09c95ba474d1357f19cadbc52befca1dc9da7"
+}

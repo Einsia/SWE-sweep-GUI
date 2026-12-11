@@ -1,0 +1,16 @@
+{
+  "app": "gimagereader",
+  "name": "gImageReader",
+  "version": "3.4.3",
+  "source_commit": "43baf89546cb0f7574836e6dce6e9f6403472567",
+  "entrypoint": "/opt/swe-gui/bin/gimagereader",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-43baf895.tar.gz",
+  "runtime_archive_sha256": "49521583dca50f6bb944c76235dbf7266348bd7e941a8947599803a627cc0add",
+  "runtime_provenance": "provenance/runtime.json",
+  "dependency_note": "Critical dependency versions remain pinned. Eight Qt packages are bundled and verified against a preserved Ubuntu-signed package index before installation; remaining runtime dependencies still require Ubuntu APT access.",
+  "runtime_debs_provenance": "provenance/pinned-qt/manifest.json"
+}

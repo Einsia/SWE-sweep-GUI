@@ -1,0 +1,12 @@
+{
+  "asset": {"version": "2.0", "generator": "Godot light sample"},
+  "extensionsUsed": ["KHR_lights_punctual"],
+  "extensions": {
+    "KHR_lights_punctual": {
+      "lights": [{"type": "spot"}]
+    }
+  },
+  "nodes": [{"name": "Spot", "extensions": {"KHR_lights_punctual": {"light": 0}}}],
+  "scenes": [{"nodes": [0]}],
+  "scene": 0
+}

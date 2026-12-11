@@ -1,0 +1,12 @@
+{
+  "app": "luminancehdr",
+  "name": "Luminance HDR",
+  "source_commit": "e1c7cc3a9d9258133e54c6774e2fd2285fa4ea5f",
+  "entrypoint": "/opt/swe-gui/bin/luminancehdr",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "4ae0184f9ffd4a244850ee051aae134fd3ca772dce5c6b273608da9d61faba40",
+  "observed_gui_binary_sha256": "c35426f08190c4e839d7169b238a19da05be85bb88f4e4253e5f37dca888951b"
+}

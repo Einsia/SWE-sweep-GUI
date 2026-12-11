@@ -1,0 +1,12 @@
+{
+  "app": "sasview",
+  "name": "SasView",
+  "source_commit": "18c1064ea2703f8d10ade687913a55d5112056c8",
+  "version": "6.2.0",
+  "entrypoint": "/opt/swe-gui/bin/sasview",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_sha256": "8d20d02627a457e572e8b59c336a3161e2c474cc77f4514d53d70b3aa43ed69a"
+}

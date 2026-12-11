@@ -1,0 +1,7 @@
+{
+  "source_url": "https://github.com/CadQuery/CQ-editor.git",
+  "status": "passed",
+  "commit_sha": "06648c3f17a1ea74af3f757a5d4a62bbfd0ebb6b",
+  "observed_commit_sha": "06648c3f17a1ea74af3f757a5d4a62bbfd0ebb6b",
+  "runtime_bundle_sha256": "239d4ae19287b024d995b76979bc0a255dab320ca891fa0478924f6fbbd54aac"
+}

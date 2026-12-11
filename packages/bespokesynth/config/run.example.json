@@ -1,0 +1,27 @@
+{
+  "tasks": [
+    "bespokesynth"
+  ],
+  "aws": {
+    "env_file": "aws.env"
+  },
+  "agent": {
+    "backend": "codex",
+    "model": "REPLACE_WITH_AGENT_MODEL",
+    "reasoning_effort": "REPLACE_WITH_SUPPORTED_EFFORT",
+    "provider_config": "provider.toml",
+    "api_key_file": "agent-api-key.txt"
+  },
+  "judge": {
+    "model": "REPLACE_WITH_JUDGE_MODEL",
+    "reasoning_effort": "REPLACE_WITH_SUPPORTED_EFFORT",
+    "provider_config": "provider.toml",
+    "api_key_file": "judge-api-key.txt",
+    "timeout_seconds": 600,
+    "max_attempts": 3
+  },
+  "execution": {
+    "max_parallel": 1,
+    "on_finish": "stop"
+  }
+}

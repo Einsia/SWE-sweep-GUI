@@ -1,0 +1,12 @@
+{
+  "app": "pwsafe",
+  "name": "Password Safe",
+  "entrypoint": "/opt/swe-gui/bin/pwsafe",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "34a97872cf0eececf65d2c757989cb6d97950d8d",
+  "runtime_archive_sha256": "fed03f48b21c47bb5e9c4bace12e465ff5b701cf4428e4630864c68a6c28487d",
+  "binary_sha256": "2bc18e17410b31884e9821811efda49fcfcc2eb234048318167597bd04ce7886",
+  "version": "PasswordSafe v1.25"
+}

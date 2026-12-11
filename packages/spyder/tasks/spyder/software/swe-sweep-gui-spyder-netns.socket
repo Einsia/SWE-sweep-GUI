@@ -1,0 +1,13 @@
+[Unit]
+Description=Spyder private-network launch socket
+
+[Socket]
+ListenStream=/run/swe-sweep-gui/spyder-netns-launch.sock
+SocketUser=qa
+SocketGroup=qa
+SocketMode=0600
+DirectoryMode=0755
+Service=swe-sweep-gui-spyder-netns.service
+
+[Install]
+WantedBy=sockets.target

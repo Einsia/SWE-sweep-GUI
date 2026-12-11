@@ -1,0 +1,6 @@
+{
+  "software": "Beekeeper Studio Community",
+  "revision": "345593fb71e419fc9aac9aaa7068f126813a384e",
+  "source": "Pinned source README and SQLite guide with package sample guidance",
+  "limitations": "README and SQLite connection instructions are partial documentation. LOCAL_SAMPLE.md is package sample guidance."
+}

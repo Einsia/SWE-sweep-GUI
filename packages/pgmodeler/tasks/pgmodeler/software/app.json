@@ -1,0 +1,13 @@
+{
+  "app": "pgmodeler",
+  "name": "pgModeler Community",
+  "entrypoint": "/opt/swe-gui/bin/pgmodeler",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "a6104f0740cfbecf1c53833a4356959b7cb57c67",
+  "version": "2.1.0-alpha",
+  "qt_version": "6.8.3",
+  "runtime_archive_sha256": "11b8694bb903fe69acfa900dc3be58278ef654d73e9503e56a2be918e1fd8dd1",
+  "binary_sha256": "977fb112f43c9da64fd0fe9e66e18c79296d2dbe4b4d9ec8f344c2e30459ce65"
+}

@@ -1,0 +1,15 @@
+{
+  "app": "openshot",
+  "name": "OpenShot",
+  "entrypoint": "/opt/swe-gui/bin/openshot",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "40a2058a9b8173438af6802643d3cd48b594b31f",
+  "libopenshot_commit": "0fbacca9d54a07982a2a000de5625d8526d45664",
+  "libopenshot_audio_commit": "b4b8cc7779694d75df034ef4a370a8083b07e243",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "3614ad4d164b5be0bce9b15df4eff1b207af6c1ed29a06668af3532309c3d90e",
+  "version": "4.0.1",
+  "build_source": "bundled build"
+}

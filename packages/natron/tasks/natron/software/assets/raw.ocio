@@ -1,0 +1,23 @@
+ocio_profile_version: 1
+search_path: ""
+strictparsing: true
+roles:
+  default: raw
+  scene_linear: raw
+  color_picking: raw
+  compositing_log: raw
+  color_timing: raw
+displays:
+  Raw:
+    - !<View> {name: Raw, colorspace: raw}
+active_displays: [Raw]
+active_views: [Raw]
+colorspaces:
+  - !<ColorSpace>
+    name: raw
+    family: raw
+    equalitygroup: ""
+    bitdepth: 32f
+    description: Raw passthrough for ordinary geometric Roto editing.
+    isdata: true
+    allocation: uniform

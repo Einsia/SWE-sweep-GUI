@@ -1,0 +1,12 @@
+{
+  "app": "doublecmd",
+  "name": "Double Commander",
+  "source_commit": "9c6ba82b55005ef32f54080bd7f7173a69651aba",
+  "version": "1.3.0~1",
+  "entrypoint": "/opt/swe-gui/bin/doublecmd",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "widgetset": "gtk2"
+}

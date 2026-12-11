@@ -1,0 +1,10 @@
+{
+  "app": "marktext",
+  "name": "MarkText",
+  "source_commit": "7485a8cac7fb38879f966b78faf3cd6b80711471",
+  "version": "0.24.0-dev",
+  "entrypoint": "/opt/swe-gui/bin/marktext",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz"
+}

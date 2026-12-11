@@ -1,0 +1,9 @@
+{
+  "application_commit": "f605382aa1daa41af761fadbbdb68f9b65ad9554",
+  "coverage": "partial original upstream user manual",
+  "files": {
+    "LICENSE.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "Roto.rst": "c02405f6f400984c259956d6563f75e66c67662df0c9758c462b14deb52fc9e9",
+    "PROVENANCE.json": "1efd9f384c8bcba4401d779896f70cbaeb8ad7d8e4e20cfdaef7f16d31968aa5"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "app": "retext",
+  "name": "ReText",
+  "entrypoint": "/opt/swe-gui/bin/retext",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "171426dcbcbdbaca7b9ef406b77ebcd2fbd9e2e1",
+  "expected_version": "8.1.0",
+  "target_os": "Ubuntu 22.04 x86_64",
+  "dependency_note": "Critical Python package versions must match the fixed runtime metadata.",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "d25318e0995bdff9461775671c86ae05c53602b576118286a0eed04e3e5ba641",
+  "runtime_provenance": "provenance/runtime.json",
+  "version": "8.1.0",
+  "network_required": true
+}

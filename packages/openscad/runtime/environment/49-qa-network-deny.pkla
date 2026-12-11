@@ -1,0 +1,6 @@
+[Deny qa network and service administration]
+Identity=unix-user:qa
+Action=org.freedesktop.NetworkManager.*;org.fedoraproject.FirewallD1.*;org.freedesktop.firewall.*;org.freedesktop.systemd1.manage-units;org.freedesktop.systemd1.manage-unit-files;org.freedesktop.systemd1.reload-daemon
+ResultAny=no
+ResultInactive=no
+ResultActive=no

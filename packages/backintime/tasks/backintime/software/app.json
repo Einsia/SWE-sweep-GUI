@@ -1,0 +1,11 @@
+{
+  "app": "backintime",
+  "name": "Back In Time",
+  "entrypoint": "/opt/swe-gui/bin/backintime",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "3782b3d88be0f65511dfa488fac6b2570bc23d62",
+  "runtime_archive_sha256": "8fd940cd5b4ca71eb78281504dcfd3306156fb29c6ac08a2493450b8ca7f9dbd",
+  "runtime_source": "fixed source commit runtime bundle"
+}

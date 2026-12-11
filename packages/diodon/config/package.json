@@ -1,0 +1,13 @@
+{
+  "package": "swe-sweep-gui",
+  "task_reference_counts": {
+    "diodon": 23
+  },
+  "scoring_policy": "reference-coverage",
+  "max_wall_budget_seconds": 21600,
+  "default_agent": "codex",
+  "agent_versions": {
+    "codex": "0.153.2",
+    "claude-code": "2.1.296"
+  }
+}

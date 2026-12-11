@@ -1,0 +1,27 @@
+{
+  "tasks": [
+    "appflowy"
+  ],
+  "aws": {
+    "env_file": "aws.env"
+  },
+  "agent": {
+    "backend": "codex",
+    "model": "REPLACE_WITH_AGENT_MODEL",
+    "reasoning_effort": "REPLACE_WITH_SUPPORTED_EFFORT",
+    "provider_config": "provider.toml",
+    "api_key_env": "CODEX_API_KEY"
+  },
+  "judge": {
+    "model": "REPLACE_WITH_JUDGE_MODEL",
+    "reasoning_effort": "REPLACE_WITH_SUPPORTED_EFFORT",
+    "provider_config": "provider.toml",
+    "api_key_env": "CODEX_API_KEY",
+    "timeout_seconds": 600,
+    "max_attempts": 3
+  },
+  "execution": {
+    "max_parallel": 1,
+    "on_finish": "stop"
+  }
+}

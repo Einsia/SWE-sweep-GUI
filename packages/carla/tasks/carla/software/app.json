@@ -1,0 +1,11 @@
+{
+  "app": "carla",
+  "entrypoint": "/opt/swe-gui/bin/carla",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "6157a6e85dd667db60d2eea29b253cbacbf1d3e7",
+  "version": "Carla 2.6.0-alpha1",
+  "fixed_runtime_archive_sha256": "0d8d0dde7fbf366ceae5f3e1d24a2bc559b64b18e38e4f23234ca7f5c029bb57",
+  "tested_launcher_sha256": "d43938d1d4ba32e8eccb109866b973837f22431984ae2052cff1df31f91bb016"
+}

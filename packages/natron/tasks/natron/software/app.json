@@ -1,0 +1,13 @@
+{
+  "app": "natron",
+  "name": "Natron",
+  "source_commit": "f605382aa1daa41af761fadbbdb68f9b65ad9554",
+  "entrypoint": "/opt/swe-gui/bin/natron",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "5ca981f802a0a6d538239a28f37d2c09c84f987fae2ba25dc7f5f8bc9e3a815a",
+  "natron_executable_sha256": "c99a64d5e7470646b28de2f948f8f6100444279c2607473fe9ab3676bc2624dd",
+  "build_receipt_sha256": "6ad456da736cb4a6140f601d3d2e99821e15df843b388e40e5269eeff5b544b9"
+}

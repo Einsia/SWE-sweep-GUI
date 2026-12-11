@@ -1,0 +1,36 @@
+{
+  "kind": "partial upstream user documentation snapshot",
+  "repository_url": "https://github.com/RawTherapee/RawPedia",
+  "revision": "e6f1e343b9d3057e5c02e6f91a7abda458a61760",
+  "revision_date_utc": "2026-10-03T22:08:02Z",
+  "selected_software_commit": "5f486d3678b34c74ba0c63571c17babe20935019",
+  "selected_software_commit_date_utc": "2026-10-05T05:29:44Z",
+  "scope": "Three original English RawPedia pages for getting started, file browsing, and queue-based saving; incomplete offline user manual",
+  "limitations": [
+    "The RawPedia revision predates the selected RawTherapee source commit; exact behavioral equivalence is unverified.",
+    "Linked pages and image assets are not bundled, so some cross-references and illustrations do not resolve offline."
+  ],
+  "pages": [
+    {
+      "source_path": "content/getting_started/index.md",
+      "source_url": "https://github.com/RawTherapee/RawPedia/blob/e6f1e343b9d3057e5c02e6f91a7abda458a61760/content/getting_started/index.md",
+      "bytes": 16409,
+      "git_blob_sha1": "a7cc37b04710036183bc4e907c0890df96b4f096",
+      "sha256": "ea91e36f8fc53dabc5d4917ea094d4285cc1c3bd3f0f456e7a2f304fc7051957"
+    },
+    {
+      "source_path": "content/file_browser/index.md",
+      "source_url": "https://github.com/RawTherapee/RawPedia/blob/e6f1e343b9d3057e5c02e6f91a7abda458a61760/content/file_browser/index.md",
+      "bytes": 6919,
+      "git_blob_sha1": "ea9e7d4049ee7b3b689ee39583ae825776df0c79",
+      "sha256": "1d5f13fa83d3871f5fe7e2533fac68a664e60ed317032ba5dfb6911ffd7a14c0"
+    },
+    {
+      "source_path": "content/Queue/index.md",
+      "source_url": "https://github.com/RawTherapee/RawPedia/blob/e6f1e343b9d3057e5c02e6f91a7abda458a61760/content/Queue/index.md",
+      "bytes": 5885,
+      "git_blob_sha1": "3a6ec804b72f3232a204acf295a777952cb84008",
+      "sha256": "47e95d91ff1264cb208a332a24ea5b491c96f741bf1deac250555d4b0650a8f0"
+    }
+  ]
+}

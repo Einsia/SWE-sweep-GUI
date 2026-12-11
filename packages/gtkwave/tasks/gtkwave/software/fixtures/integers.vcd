@@ -1,0 +1,17 @@
+$date Nov 18 2026 $end
+$version ENG-034 QA fixture $end
+$timescale 1ns $end
+$scope module top $end
+$var integer 32 ! int[0] $end
+$var integer 32 " int[1] $end
+$var wire 1 # control $end
+$upscope $end
+$enddefinitions $end
+#0
+b00000000000000000000000000000001 !
+b00000000000000000000000000000010 "
+0#
+#10
+b00000000000000000000000000000011 !
+b00000000000000000000000000000100 "
+1#

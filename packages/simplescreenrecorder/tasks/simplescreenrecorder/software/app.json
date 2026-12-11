@@ -1,0 +1,12 @@
+{
+  "app": "simplescreenrecorder",
+  "name": "SimpleScreenRecorder",
+  "source_commit": "8bab65713a8cd668a76047fa32059d8df8c7d648",
+  "entrypoint": "/opt/swe-gui/bin/simplescreenrecorder",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "asset": "assets/public-runtime-bundle.tar.gz",
+  "build_mode": "verified prebuilt fixed source commit runtime",
+  "supported_guest": "Ubuntu 22.04 x86_64 Xorg"
+}

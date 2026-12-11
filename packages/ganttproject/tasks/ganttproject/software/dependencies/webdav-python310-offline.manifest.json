@@ -1,0 +1,1535 @@
+{
+  "format": "offline-installed-python-target-v1",
+  "task_id": "OFF-050",
+  "archive_name": "webdav-python310-offline.tar.gz",
+  "archive_sha256": "89bc765c573d6ae54f6aee63505cdcae96df229402ea14920e20c5479b67ffd4",
+  "archive_bytes": 1262667,
+  "scope": "Ordinary third-party Python 3.10 WebDAV dependencies. Generated Python caches are omitted.",
+  "platform": {
+    "os": "Ubuntu 22.04 x86_64",
+    "python": "CPython 3.10",
+    "native_modules": [
+      "markupsafe/_speedups.cpython-310-x86_64-linux-gnu.so",
+      "yaml/_yaml.cpython-310-x86_64-linux-gnu.so"
+    ]
+  },
+  "distributions": [
+    {
+      "name": "WsgiDAV",
+      "version": "4.3.3",
+      "requires_python": null,
+      "requires_dist": [
+        "defusedxml",
+        "Jinja2",
+        "json5",
+        "PyYAML",
+        "python-pam ; extra == 'pam'"
+      ]
+    },
+    {
+      "name": "cheroot",
+      "version": "11.0.0",
+      "requires_python": ">=3.8",
+      "requires_dist": [
+        "more-itertools (>=2.6)",
+        "jaraco.functools",
+        "sphinx (>=1.8.2) ; extra == 'docs'",
+        "jaraco.packaging (>=3.2) ; extra == 'docs'",
+        "sphinx-tabs (>=1.1.0) ; extra == 'docs'",
+        "furo ; extra == 'docs'",
+        "python-dateutil ; extra == 'docs'",
+        "sphinxcontrib-apidoc (>=0.3.0) ; extra == 'docs'"
+      ]
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, !=3.4.*",
+      "requires_dist": []
+    },
+    {
+      "name": "jaraco.functools",
+      "version": "4.6.0",
+      "requires_python": ">=3.10",
+      "requires_dist": [
+        "more_itertools",
+        "pytest!=8.1.*,>=6; extra == \"test\"",
+        "jaraco.classes; extra == \"test\"",
+        "sphinx>=3.5; extra == \"doc\"",
+        "jaraco.packaging>=9.3; extra == \"doc\"",
+        "rst.linker>=1.9; extra == \"doc\"",
+        "furo; extra == \"doc\"",
+        "sphinx-lint; extra == \"doc\"",
+        "jaraco.tidelift>=1.4; extra == \"doc\"",
+        "pytest-checkdocs>=2.14; extra == \"check\"",
+        "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+        "pytest-cov; extra == \"cover\"",
+        "pytest-enabler>=3.4; extra == \"enabler\"",
+        "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\""
+      ]
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "requires_python": ">=3.7",
+      "requires_dist": [
+        "MarkupSafe>=2.0",
+        "Babel>=2.7 ; extra == \"i18n\""
+      ]
+    },
+    {
+      "name": "json5",
+      "version": "0.17.3",
+      "requires_python": ">=3.8.0",
+      "requires_dist": []
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "requires_python": ">=3.9",
+      "requires_dist": []
+    },
+    {
+      "name": "more-itertools",
+      "version": "11.1.0",
+      "requires_python": ">=3.10",
+      "requires_dist": []
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "requires_python": ">=3.8",
+      "requires_dist": []
+    }
+  ],
+  "files": [
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/LICENSE",
+      "bytes": 1145,
+      "sha256": "a7989e6c15aa8e9aa23630253376e4284409a6e4d9ec7f018459bf33774177cf",
+      "mode": "0644"
+    },
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/METADATA",
+      "bytes": 7033,
+      "sha256": "d938cc13e8a4e0519d60ad8b62662cdcfe2418c57a967b54e36d02c3c1a6f329",
+      "mode": "0644"
+    },
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/RECORD",
+      "bytes": 7479,
+      "sha256": "bea79ea6174df04b2fbd5c54fe26bf5426d0bb508612be967b6b0122e3b9865e",
+      "mode": "0644"
+    },
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/REQUESTED",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/WHEEL",
+      "bytes": 92,
+      "sha256": "189eedfe4581172c1b6a02b97a8f48a14c0b5baa3239e4ca990fbd8871553714",
+      "mode": "0644"
+    },
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/entry_points.txt",
+      "bytes": 58,
+      "sha256": "5c25dffba04f6ec3a9d07f425bf4c144a78ad20f0dbe2465e8ab272c1809baca",
+      "mode": "0644"
+    },
+    {
+      "path": "WsgiDAV-4.3.3.dist-info/top_level.txt",
+      "bytes": 8,
+      "sha256": "4a967d02655b5618fd2fe781b0cb260bc81bed18c61d79e493b1091e38d341f7",
+      "mode": "0644"
+    },
+    {
+      "path": "_yaml/__init__.py",
+      "bytes": 1402,
+      "sha256": "d3801eff9a2cc5a8692476b75c165401fe308ba5d7df6811f03e97ea9eb81840",
+      "mode": "0644"
+    },
+    {
+      "path": "bin/cheroot",
+      "bytes": 158,
+      "sha256": "8d044934e28220dca0e4db2b8e66dce6cc4c7c8f1ba40649f912220116ae172e",
+      "mode": "0755"
+    },
+    {
+      "path": "bin/pyjson5",
+      "bytes": 157,
+      "sha256": "bf8394509d1ddf056b52a3b206efa7c6f484b303eb359db3a505acb8bc85521a",
+      "mode": "0755"
+    },
+    {
+      "path": "bin/wsgidav",
+      "bytes": 170,
+      "sha256": "870a63ee087cfddb9e6f1d46a91523e71ec13f389900d7f84303d3c481d8e047",
+      "mode": "0755"
+    },
+    {
+      "path": "cheroot/__init__.py",
+      "bytes": 197,
+      "sha256": "336c6879386053fbc3ff86c4a3292448d5ebe9e99de08c1c964ccd48bd87afc3",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/__init__.pyi",
+      "bytes": 17,
+      "sha256": "636e67e38a72137be9f763220012ab70adc8591c90d491b5ad9e147eacb69c2d",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/__main__.py",
+      "bytes": 110,
+      "sha256": "dfb5a18a4cfe689e9b237bb7369c72e5933c2a5f50c45059cf73450af2bdb731",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/_compat.py",
+      "bytes": 2173,
+      "sha256": "851a3780b11cf8318b133d99a532417493096a2f713440cbe92151db690ec389",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/_compat.pyi",
+      "bytes": 637,
+      "sha256": "0878c4e319b4fc1e8c0fca21b722f1c1cb7fa214f5a6c1af1f8598dd3bee33d0",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/cli.py",
+      "bytes": 6935,
+      "sha256": "e218e4d56f0c7a03c7cab1b49e8570d5fdcea46ac396cf3ec72bf0e0a36789b6",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/cli.pyi",
+      "bytes": 828,
+      "sha256": "2c828d6911726554519769f7266fd54c98d868db0348943b21c12be6a723651d",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/connections.py",
+      "bytes": 15139,
+      "sha256": "f022bb0a478fb1ae6db833bd4259193f2e331e8caef358475dd9249c3a97ce10",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/connections.pyi",
+      "bytes": 714,
+      "sha256": "afe23d3249fe3c7723a90bde92632640d6e1f1ae7eb09c9f2e9e9de6c3fb4f8f",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/errors.py",
+      "bytes": 2773,
+      "sha256": "abdb48a31151fdf083343e1401f7f9d49b9d902acc04aad7037dc8549c08a123",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/errors.pyi",
+      "bytes": 425,
+      "sha256": "58f25a86de2f11c10bc534ad34f318b849b3b4ae7668b6ce71813c3301939925",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/makefile.py",
+      "bytes": 2305,
+      "sha256": "590b80470d808afd6788258dd0f8d90f0944626d90a19c330e0f7cfc51f75ffd",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/makefile.pyi",
+      "bytes": 542,
+      "sha256": "dfd6d744cfbd3758ce00481fb9d8a6baaa0e90b1404a183e9da95d6900ca9c63",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/server.py",
+      "bytes": 80855,
+      "sha256": "8681f81eba7d789708057a14f6f2f3db82e2fb22749db4377a5ceb8d5207b2fa",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/server.pyi",
+      "bytes": 5300,
+      "sha256": "286a29aaff163b1b8496f6edb8c6c7106540ae3c616b57028e350a47b5167973",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/ssl/__init__.py",
+      "bytes": 1414,
+      "sha256": "d65deb2228c4d03397dcfd5cbbc5323e866e83c06daa0aecf012667495719342",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/ssl/__init__.pyi",
+      "bytes": 610,
+      "sha256": "27435fc738a71daf734ecabc4d00015466996a2d03bccf20b6ec42de66614639",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/ssl/builtin.py",
+      "bytes": 16587,
+      "sha256": "14fe6d57410793ea50253245ae14df1ca5ba8605b3b1090d54f1328b67d6723b",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/ssl/builtin.pyi",
+      "bytes": 609,
+      "sha256": "c4de7a4743f25c31c7814cbebfc2dd087eccf26b0a2f175bc950429f0c6bb684",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/ssl/pyopenssl.py",
+      "bytes": 13656,
+      "sha256": "7d694acc2dc97192306307875f724a28c841d6c7c930fc19b58d5d386bb81419",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/ssl/pyopenssl.pyi",
+      "bytes": 1135,
+      "sha256": "52e63495071b82db23d753e49c6d93f37851e21378156e25186d93ef9f531514",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/__init__.py",
+      "bytes": 26,
+      "sha256": "fe18325a078b1ec2cb49c3211b030eb1ebc3dd6837a6cb0ae77e587cd245a1e5",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/_pytest_plugin.py",
+      "bytes": 1867,
+      "sha256": "dabbce93983b7b22666c78db3cf4ead5739b48200d54138b07939790b213e51b",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/conftest.py",
+      "bytes": 2699,
+      "sha256": "8cc4d12f03146882f605a9880ec61fbcdc40eb176910914182b011b35c986e1d",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/helper.py",
+      "bytes": 4657,
+      "sha256": "1c690cf02168bc590fccce909d7974b3a01e0fdc42a3be84e671fac577393f18",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test__compat.py",
+      "bytes": 1682,
+      "sha256": "c94d0a94caef4d0a759b5f5e91006c8990eac655d3d2e9613b00e84ccb648f55",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_cli.py",
+      "bytes": 2891,
+      "sha256": "39feabd63d3d16f2cadd12587f8c02f3346f7741efdc29ae8e9eb16124c49e78",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_conn.py",
+      "bytes": 53857,
+      "sha256": "60c24ae2602389ed4e42ba7d1a2eec26e2314d7c403f6bb76963cc4bcbb47f32",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_core.py",
+      "bytes": 14944,
+      "sha256": "a7629a6407d43a057fed73c4380a633f939f2bdecd6cede140ed3f1d0ddab00c",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_dispatch.py",
+      "bytes": 1273,
+      "sha256": "59dbdb2dc53146470e84dd19670d607f5f04e0f018a3755ee01f7f8f5e472c2d",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_errors.py",
+      "bytes": 1041,
+      "sha256": "ff0fad54ad9fa544efeadac71d522d7c6f8593659118ab2cc1aa90c50951d79b",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_makefile.py",
+      "bytes": 1341,
+      "sha256": "f9707b4cdf4569582f87cd7ced5a3f617c37bd019609ca86e978690fb2190010",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_server.py",
+      "bytes": 18130,
+      "sha256": "c1ab3671a3fd0935a77c6b7f9f7beb22db4a2986a0229abeea34eddd54ba522f",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_ssl.py",
+      "bytes": 23202,
+      "sha256": "0e6872746fc74b815f802056110b6354476240ff65557940bd41242aa9009bfd",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/test_wsgi.py",
+      "bytes": 2833,
+      "sha256": "12d356e58e40f879a690f7fb58770857bf944470535089ed07749595dfd5ad42",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/test/webtest.py",
+      "bytes": 18489,
+      "sha256": "446bf15dfe21d12056fa1de762d4e8f5337b6e9468ed6b4f58d36087b5686f5f",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/testing.py",
+      "bytes": 4841,
+      "sha256": "a9ec869a97868078c69abfa972d46f0f728a679b8b76906b4ffda83e0ee37807",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/testing.pyi",
+      "bytes": 448,
+      "sha256": "1e56dbc2844eca7e43480b82431714c39f2fd9c08abb5306ef24b3c1b1f46579",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/workers/__init__.py",
+      "bytes": 25,
+      "sha256": "fb38b2c3b88f587b3674de11fd0ec0419eebd1d40f4deb359d50b3020d8b39cf",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/workers/__init__.pyi",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/workers/threadpool.py",
+      "bytes": 15367,
+      "sha256": "163e1762e285cee19f2bcf23654f21f2dd4c652acadd3d3f8e80fa399bc7ec05",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/workers/threadpool.pyi",
+      "bytes": 980,
+      "sha256": "87a41cfa5eaf6359d61eb7c0db7f8cee127e248d9420cb75ca3e5baee1f7e8a3",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/wsgi.py",
+      "bytes": 14342,
+      "sha256": "29a376c0d5bce846b95a0d1ec71a22e4070b9c27a40023c0e372971a2153f7d7",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot/wsgi.pyi",
+      "bytes": 1635,
+      "sha256": "e6b9d96a901087b9447ef18fb12e758bb1a8e22afba5b949706840b85b278e4e",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/LICENSE.md",
+      "bytes": 1511,
+      "sha256": "e20feeb491a7e98084f15719349e9857aad41c4503c5e479f8815b063dbf7564",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/METADATA",
+      "bytes": 7011,
+      "sha256": "ff8d837864fc0f65c7aae650465de7396e4826390dea2e62edff6026768eefe1",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/RECORD",
+      "bytes": 5907,
+      "sha256": "f84c631695eb3ffcea923b0898b479a5d6d6f66695fc30b67ec29c37e12e4348",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/REQUESTED",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/WHEEL",
+      "bytes": 92,
+      "sha256": "1b5e87e00dc87a84269cead8578b9e6462928e18a95f1f3373c9eef451a5bcc0",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/entry_points.txt",
+      "bytes": 45,
+      "sha256": "2bf236e30542af8d8fca0af7440cb8f9d49574d8903c25c31dc06f25c06f93d5",
+      "mode": "0644"
+    },
+    {
+      "path": "cheroot-11.0.0.dist-info/top_level.txt",
+      "bytes": 8,
+      "sha256": "3fc5597eb7a6e604d14b7e17e9386eee3c84a23ff349a3cd23fdcfd1f4a16c02",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/ElementTree.py",
+      "bytes": 4640,
+      "sha256": "18b4aaa42cf9f285c63c6cb37ff1f296c3d2f7f75c1953f948de1d2bbcafc8fc",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/__init__.py",
+      "bytes": 1444,
+      "sha256": "45ccde695246eb8a76160cb58e50b36ee45d72110f9c468206bc6093c249fe93",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/cElementTree.py",
+      "bytes": 1449,
+      "sha256": "3e968a321deb536f6c63c6a600ae1fcc740a97c81c0180f48752c2a16eb646d9",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/common.py",
+      "bytes": 4036,
+      "sha256": "ddddba8cd5b87cd5f38235a1bd47ecf3701f8b3e44571143ba941bba09123197",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/expatbuilder.py",
+      "bytes": 3732,
+      "sha256": "6f8434e6fb01309e52b6489315fe26cb6ac61a8d60672125fe10b931e1533800",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/expatreader.py",
+      "bytes": 2196,
+      "sha256": "28ea52af0912be3e5218e63da535ce336e839f3d34aec26ddf75ae795bf3a6f7",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/lxml.py",
+      "bytes": 4940,
+      "sha256": "1d6f8b14a76b7cc4731dd8b455cb9cab8fa7f32cfbbff390c04416160d494180",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/minidom.py",
+      "bytes": 1884,
+      "sha256": "dd0720ca057026a7160d0dc86768a897ccec1f8731dc1457ef448f71dd1b1b68",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/pulldom.py",
+      "bytes": 1170,
+      "sha256": "0d88f60f695cef1a31677f207f3ba35e67739ddf28bf30ea1855eac976edc639",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/sax.py",
+      "bytes": 1477,
+      "sha256": "f92174f0cb1cda6584600330eb6a49e4533059c70e72d1529d0c032d82cb9551",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml/xmlrpc.py",
+      "bytes": 5364,
+      "sha256": "eeb6507b2deda9771cd61aeb337469ace20253a7e2167cbd07d9789e64e2a310",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml-0.7.1.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml-0.7.1.dist-info/LICENSE",
+      "bytes": 2409,
+      "sha256": "b80ce9da8c42a1f91079627fbbe2bf27210ae108a0ffe5f077d5b08e076c24c8",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml-0.7.1.dist-info/METADATA",
+      "bytes": 32518,
+      "sha256": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml-0.7.1.dist-info/RECORD",
+      "bytes": 1938,
+      "sha256": "2bbc0f917fc306dc6134e74f4d3fca83a7ecb37d5697d98a46631b3f08b16dc8",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml-0.7.1.dist-info/WHEEL",
+      "bytes": 110,
+      "sha256": "9064fbe0b5b245466b2f85602e1ebf835d8879597ff6ef5956169dae05d95046",
+      "mode": "0644"
+    },
+    {
+      "path": "defusedxml-0.7.1.dist-info/top_level.txt",
+      "bytes": 11,
+      "sha256": "4061daf74179d2954a856485944448d23b522ada83886c9f7995fb750359000c",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco/functools/__init__.py",
+      "bytes": 19785,
+      "sha256": "4885def75d339ba8c0dfbf74bfeb3e0fa8c04b3bbe2ffcc7ddb54946fb94bda8",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco/functools/__init__.pyi",
+      "bytes": 4033,
+      "sha256": "e39672f83f02473c507183449da2c165820db3ca90180cbe46b35e08cbba693d",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco/functools/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/METADATA",
+      "bytes": 2920,
+      "sha256": "6ed3cae5b8eef084c3c7b2385a0a8ac4c8155ab7c729212bea099bee69d5bd6c",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/RECORD",
+      "bytes": 1066,
+      "sha256": "038cf1e4e9cb0ef3a5d0fac0b6bc38f921945102381eb52ae658f7d83568bb3b",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/WHEEL",
+      "bytes": 91,
+      "sha256": "2b6eb4118ce7cd7b09601406aa623c553c4476265836f0d9c16f5c061f7efcc0",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/licenses/LICENSE",
+      "bytes": 1076,
+      "sha256": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/scm_file_list.json",
+      "bytes": 573,
+      "sha256": "5160f58cd78734c836ddbc90c3bdc5bd4b858f2faf2c2ff2a7c3b544e5b98dff",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/scm_version.json",
+      "bytes": 160,
+      "sha256": "615da69c49c73d114f0be7a6047fd101bf94a06e3abcaaddcb2358f6be75b878",
+      "mode": "0644"
+    },
+    {
+      "path": "jaraco_functools-4.6.0.dist-info/top_level.txt",
+      "bytes": 7,
+      "sha256": "d099cddcb7d71f82c845f5cbf9014e18227341664edc42f1e11d5dfe5a2ea103",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/__init__.py",
+      "bytes": 1928,
+      "sha256": "c717a93bd8bb0c7b2a910ae004476e2ed7e8cf6402b93ebf81b2f85d237585b5",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/_identifier.py",
+      "bytes": 1958,
+      "sha256": "ff361cb4d2b346a964fe6bab4cd973ae3bb514524bed56bf223aaa77b8a2da55",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/async_utils.py",
+      "bytes": 2834,
+      "sha256": "bcaf8f76cba8ace3275929c4913de25094489139d880ed93e8c9c6c43807239a",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/bccache.py",
+      "bytes": 14061,
+      "sha256": "821d2ab3daee9675e8d0f857e634c9cb6507cc8f3016743ade8fefc3b9e1cd18",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "bytes": 74131,
+      "sha256": "f51a42425e57f3c0479652623ec1cf876f791e1d2e029bf0149350baeb542de3",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/constants.py",
+      "bytes": 1433,
+      "sha256": "18ca05c9d045fe476969128fa0ce5c97932f8aab9544b57266d7e9e7ed7a8e0d",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/debug.py",
+      "bytes": 6297,
+      "sha256": "0a71ea0831ddf81546bed8bff19b13a259d7361037102b18fba9ffda9c14f07c",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/defaults.py",
+      "bytes": 1267,
+      "sha256": "6e805c4b0efc87e969db461b697489b2a900236b8dfe60ff4ed0b27697aae705",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/environment.py",
+      "bytes": 61513,
+      "sha256": "f6786b3fb0a1f8d6c65f4d30bf2af8cb2fae84d1ead8e09ceb48201ab9e2fdf9",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/exceptions.py",
+      "bytes": 5071,
+      "sha256": "8a81de1eb5b009635a5d7d629c798755b96f73885a3bb017b230a9dc67d6bf1d",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/ext.py",
+      "bytes": 31875,
+      "sha256": "e4f1797877e1f265c02315c71d1076c576d7a218bca44de71d23b16baeae4bb1",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/filters.py",
+      "bytes": 55212,
+      "sha256": "3d0fc481df67f634a0b671906321782b98f69d8c21508ba584f9f28a691dafe9",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/idtracking.py",
+      "bytes": 10555,
+      "sha256": "fa5979948a7bde930bdc4ad46222098fbb5d996c5c1ff2250efdf203f862658a",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/lexer.py",
+      "bytes": 29786,
+      "sha256": "2d88988a8e9bafe4dea7d9cf72ea565ec3c4b6396ec37a75994fa534155151f9",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/loaders.py",
+      "bytes": 24055,
+      "sha256": "c08ae7c63bdc6ea8795705b6f0d4a47e8b620eaf2a342c4839215b1948922c1e",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/meta.py",
+      "bytes": 4397,
+      "sha256": "3930cf91a16f5361e0bf1fba6a4cfbd79e05f012166919af25c045bf0a291f0c",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/nativetypes.py",
+      "bytes": 4210,
+      "sha256": "ec620600b54981dc8bf34a1925d4146947f04ade6ada549265b5edd1d35ffcce",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/nodes.py",
+      "bytes": 34579,
+      "sha256": "9b50eecdcafaaa1648f0943a57226050d8a78c07f96d0ce28d29839ccb2f531f",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/optimizer.py",
+      "bytes": 1651,
+      "sha256": "ac99c246543ba59b04126321b100e00bfa4ac831f13f94cf4bacd53c6b2072ef",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/parser.py",
+      "bytes": 40383,
+      "sha256": "94b385cb7b0498773921a1074621f5b1056721dda6a14433872789653b5d637d",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/runtime.py",
+      "bytes": 34249,
+      "sha256": "80393e1af76b8895ea82c19b1e0adc2933f4629eb33d7ce1ceb2290851f78c05",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/sandbox.py",
+      "bytes": 15009,
+      "sha256": "330d9a8ad958d88f256bb15885c5f6606f41b5461c2e70f41a1ddddbd7035ab6",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/tests.py",
+      "bytes": 5926,
+      "sha256": "54bb018551675a0f8fc52073d4c8519cd5a03f5a2f5e4de778ed452d031e0bd4",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/utils.py",
+      "bytes": 24129,
+      "sha256": "ad1a77a3d7bb64a4b87f2ad645b10bc8b729b8655315c9e8a1a39ad6ac7f1489",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2/visitor.py",
+      "bytes": 3557,
+      "sha256": "11c9cbd4f2307ffe1154238cc6c44db91f005c76d2d6a7c074c384da780a273e",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2-3.1.6.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2-3.1.6.dist-info/METADATA",
+      "bytes": 2871,
+      "sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2-3.1.6.dist-info/RECORD",
+      "bytes": 3619,
+      "sha256": "9b5a86efc4f4a4d9fce05c6586c1d7d36358add798cfd99135247a2e4908ab09",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2-3.1.6.dist-info/WHEEL",
+      "bytes": 82,
+      "sha256": "ff6a3334508b59cf776cae1628708ef9e0d410d0e5a3e76073d714deaa2460ee",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2-3.1.6.dist-info/entry_points.txt",
+      "bytes": 58,
+      "sha256": "38bf39818535783f1cb8f9629227c59e05e97818dac65eab209f0a902ff7afe2",
+      "mode": "0644"
+    },
+    {
+      "path": "jinja2-3.1.6.dist-info/licenses/LICENSE.txt",
+      "bytes": 1475,
+      "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/__init__.py",
+      "bytes": 946,
+      "sha256": "7586302c431fa74d40acb83b5f8e94b5905e61ce47bed294da672c8e44a8743d",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/__main__.py",
+      "bytes": 705,
+      "sha256": "60247e00b5601a40f262c3fa45a7bddc5cf49c6a83b641e2d99288ca63dbc723",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/host.py",
+      "bytes": 1512,
+      "sha256": "233bd2a40904d8d25bd35bd5cb868dd8847bb6e3a3695916c3808de0952b9dc4",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/lib.py",
+      "bytes": 36260,
+      "sha256": "416753da2dadf012cdb60ea2f4d9c81f21ab0ba0e0443025cc534e6b26685fb9",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/parser.py",
+      "bytes": 37711,
+      "sha256": "41e539a013fad1a8c7278fa6eb62357acfb46cdff4987cc224af29e15993c7a7",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/tool.py",
+      "bytes": 5344,
+      "sha256": "3c2256e4f8ff3366b3391c97089c99d95c786a8f5428232811d6e61eafcba48b",
+      "mode": "0644"
+    },
+    {
+      "path": "json5/version.py",
+      "bytes": 703,
+      "sha256": "0d9676150d0adf2883541b15cb93798ce6cd587d66f76ab53ef3d493d3dcd39c",
+      "mode": "0644"
+    },
+    {
+      "path": "json5-0.17.3.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "json5-0.17.3.dist-info/METADATA",
+      "bytes": 27161,
+      "sha256": "2d8a0b940c06271b7b5c612b5ad2c9aa01ac01d3d255e6184b3472a42b91b724",
+      "mode": "0644"
+    },
+    {
+      "path": "json5-0.17.3.dist-info/RECORD",
+      "bytes": 1535,
+      "sha256": "a22a21ae43d0a6c198259a922b1c8325bea671e81f0cda134320496acf6c39e0",
+      "mode": "0644"
+    },
+    {
+      "path": "json5-0.17.3.dist-info/WHEEL",
+      "bytes": 91,
+      "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+      "mode": "0644"
+    },
+    {
+      "path": "json5-0.17.3.dist-info/entry_points.txt",
+      "bytes": 44,
+      "sha256": "1d619a5976f674362306c6a139b9d786045c9902699457d2df6a53f4d4e13aac",
+      "mode": "0644"
+    },
+    {
+      "path": "json5-0.17.3.dist-info/licenses/LICENSE",
+      "bytes": 14728,
+      "sha256": "e2127cbdb467d31a1cbbc3d41b24c7fda12f92fae47dda1b565e7e0b2bc37c7c",
+      "mode": "0644"
+    },
+    {
+      "path": "json5-0.17.3.dist-info/top_level.txt",
+      "bytes": 6,
+      "sha256": "e25aac985a11720fb52b48547ae21bc5804e77ee34060c3ca45f41759c240bb9",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe/__init__.py",
+      "bytes": 13354,
+      "sha256": "1f512743b0ba6e96c1d7a9450e425889e9978eb3d2d15e72dd57c8c47f518686",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe/_native.py",
+      "bytes": 210,
+      "sha256": "8522ecf099b3e5aa9acae7a780927791d4f93f0369056a4aae6412762a67742f",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe/_speedups.c",
+      "bytes": 4327,
+      "sha256": "b77b42ea8555efe6e6294aaf08ee69552932f86f000885e958c689c2436d2638",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe/_speedups.cpython-310-x86_64-linux-gnu.so",
+      "bytes": 35816,
+      "sha256": "c471c9098f3de9a428471769401edd4d1dc37af2fa2b44593233788d3f3b2cde",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe/_speedups.pyi",
+      "bytes": 41,
+      "sha256": "10d7756d87bb81b0547f6cb0c9858e194a675ce1cd27e7204cda9eb655bc8799",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe-3.0.4.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe-3.0.4.dist-info/METADATA",
+      "bytes": 2690,
+      "sha256": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe-3.0.4.dist-info/RECORD",
+      "bytes": 1116,
+      "sha256": "9896816e19d1365b67086b6ae7a90e5d530d34e0dd06ee226b695bbeac89f390",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe-3.0.4.dist-info/WHEEL",
+      "bytes": 190,
+      "sha256": "19601a57dbc05e3d2e550552a4d2b517efcf28556daadd29a904dff2a0914f86",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt",
+      "bytes": 1475,
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+      "mode": "0644"
+    },
+    {
+      "path": "markupsafe-3.0.4.dist-info/top_level.txt",
+      "bytes": 11,
+      "sha256": "ab2d0f9637b9209bafb020637a32728430a310075c0cb2bfd9a81571ec7c67a5",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools/__init__.py",
+      "bytes": 149,
+      "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools/__init__.pyi",
+      "bytes": 43,
+      "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools/more.py",
+      "bytes": 170350,
+      "sha256": "f2ad17370b06905e981b524213395f0dee3d072e9c3ddab3d65e671f324e5ace",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools/more.pyi",
+      "bytes": 27689,
+      "sha256": "77441f72cc3933318087faa9575614ca62e0a4a56b250e5a7dcbeec238c49f0d",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools/recipes.py",
+      "bytes": 45752,
+      "sha256": "6aff1f84b0a70b96c102e3b92a70539255f1489765fc54140b1c1478f95b4828",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools/recipes.pyi",
+      "bytes": 7056,
+      "sha256": "16c6e6956207ca8871d6a2ac4899246d03b858c7456fc4efbcfcce17d6cc2b4e",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools-11.1.0.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools-11.1.0.dist-info/METADATA",
+      "bytes": 41425,
+      "sha256": "15588fd819d6d7f9d0ddc7b5283502d3512c5d1edadce573b78c1f0734055df0",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools-11.1.0.dist-info/RECORD",
+      "bytes": 1172,
+      "sha256": "02441bf5a6c05925e86b9ad4342a7a4c07e82136be6c44d587903b10cd53cc41",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools-11.1.0.dist-info/WHEEL",
+      "bytes": 82,
+      "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+      "mode": "0644"
+    },
+    {
+      "path": "more_itertools-11.1.0.dist-info/licenses/LICENSE",
+      "bytes": 1053,
+      "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+      "mode": "0644"
+    },
+    {
+      "path": "pyyaml-6.0.3.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "mode": "0644"
+    },
+    {
+      "path": "pyyaml-6.0.3.dist-info/METADATA",
+      "bytes": 2351,
+      "sha256": "03c3b415ed38d09faedc49360e930769b40c58f68585e6de00e2e4916a858d34",
+      "mode": "0644"
+    },
+    {
+      "path": "pyyaml-6.0.3.dist-info/RECORD",
+      "bytes": 2706,
+      "sha256": "cb890276e02f3e482232f5c91a958e43830ffe7d7f9c26109ce7d6249607c735",
+      "mode": "0644"
+    },
+    {
+      "path": "pyyaml-6.0.3.dist-info/WHEEL",
+      "bytes": 190,
+      "sha256": "0d9978c98babbe25c9250b229471f5a80cc2443b1dcfefa836d0d9fa152b6549",
+      "mode": "0644"
+    },
+    {
+      "path": "pyyaml-6.0.3.dist-info/licenses/LICENSE",
+      "bytes": 1101,
+      "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+      "mode": "0644"
+    },
+    {
+      "path": "pyyaml-6.0.3.dist-info/top_level.txt",
+      "bytes": 11,
+      "sha256": "ae98f42153138ac02387fd6f1b709c7fdbf98e9090c00cfa703d48554e597614",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/__init__.py",
+      "bytes": 973,
+      "sha256": "0632df7dd1313bc5c4a0757a7d77c7026ff36c576a39fd2fc310ba8845077267",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dav_error.py",
+      "bytes": 10576,
+      "sha256": "8297763f81783f00d82e8c8213b57430f2c5d0a4a82b1b1e6a7b97f4787019e8",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dav_provider.py",
+      "bytes": 61752,
+      "sha256": "f0ebff0af821fb368b2b7acecea8424751054837a2cb8b81aee1c535934a4ef3",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dc/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dc/base_dc.py",
+      "bytes": 8156,
+      "sha256": "84443ccf7dd5ecb7a4934662866bc06b17e6459dfac8f96042bb2a55af124976",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dc/nt_dc.py",
+      "bytes": 8071,
+      "sha256": "44e484ddc01228c797284b6548b6bf74759dfcffebae8e0801f11a2167cf99b7",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dc/pam_dc.py",
+      "bytes": 2426,
+      "sha256": "49f080720ab0306555c59e37a20250acac57cdc4349c505caa42a21990abaab3",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dc/simple_dc.py",
+      "bytes": 4771,
+      "sha256": "4c96936eb8fbcc4aecacf950d82f20b5f736e870c6f97306967127f783d4f589",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/default_conf.py",
+      "bytes": 5070,
+      "sha256": "d8fce47b507d8ba187f9838e1384df82039f56952a7b57d866af7a41a2ce67eb",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dir_browser/__init__.py",
+      "bytes": 61,
+      "sha256": "2f011db885af69d236880dd7beb9359a064a817933b8d0282e067b6e76cdccf3",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dir_browser/_dir_browser.py",
+      "bytes": 12925,
+      "sha256": "eee737ec65e7d1d1583fa6b3158f11f7724143061e617965ff8b2b1d2d7dafd6",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dir_browser/htdocs/favicon.ico",
+      "bytes": 12602,
+      "sha256": "ed50e2facad39039d06d6a2f858fb8f93ad4eaefa3f64d6871260d29f276d515",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dir_browser/htdocs/logo.png",
+      "bytes": 890,
+      "sha256": "4b0fb440200468c36ed851ded27258b59b6be524482ea37b9a745ac97ec615cd",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dir_browser/htdocs/script.js",
+      "bytes": 2762,
+      "sha256": "e70f2d467fab518faec846785605c12d6361fe5b20ac279ca8b67ccc1ce28367",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dir_browser/htdocs/style.css",
+      "bytes": 1047,
+      "sha256": "f2840b5cb81f737bc15cb28500f4b98aeecede1f1c3eea0a1d14aff06f43041a",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/dir_browser/htdocs/template.html",
+      "bytes": 2967,
+      "sha256": "2fcd28a268693d2ec0fedee8bf059d0e096a333ca74830683e48f9a30e27b63e",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/error_printer.py",
+      "bytes": 4627,
+      "sha256": "1e04a2c2f9f8b3779dde6f7cd838cc0c353e4d5c67aa474fdd4539b9e1a0a592",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/fs_dav_provider.py",
+      "bytes": 18492,
+      "sha256": "7c31ade47977f030b18f8b6c7c62a3a87fbd2955d6d24f62454b5420ed4bb5e1",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/http_authenticator.py",
+      "bytes": 23863,
+      "sha256": "6f308c91737590a403a342b7b9c1501185a4a13dfeb42b710d0d7df837d81eff",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/lock_man/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/lock_man/lock_manager.py",
+      "bytes": 18757,
+      "sha256": "9bf4f0fc5ac467399f76b77f785a252dcb80814a788d02e09bdc5d4ea70a6700",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/lock_man/lock_storage.py",
+      "bytes": 13799,
+      "sha256": "419781a0c1c428d9fc80afd378ad27e4c74716c08b021c2e1abb6fa8937622bd",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/lock_man/lock_storage_redis.py",
+      "bytes": 8585,
+      "sha256": "4f4df24bc174e4dcc7ef983ebecf7d42ef5554f724f6e27ffcbd77f6f15c6d76",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/mw/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/mw/base_mw.py",
+      "bytes": 1536,
+      "sha256": "7961a1b2e5efa9e6c89588ca3637f00a4bf2a657eee3f8a7a4619eeeb01fcb11",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/mw/cors.py",
+      "bytes": 5005,
+      "sha256": "1d21d1e6bca680bf56aa4c219821f9d4a7350198a56ea8c990fb4dcd05c5ee22",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/mw/debug_filter.py",
+      "bytes": 8138,
+      "sha256": "357db8165d134445b0ea5373899ab2a4e15c3aaf68a3a66cd1dfc39976e58a1d",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/prop_man/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/prop_man/couch_property_manager.py",
+      "bytes": 8309,
+      "sha256": "3b7ba9d852f5a5f91574d25b8626188f31dc663b876e7013ddb7d9f70a6a4677",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/prop_man/mongo_property_manager.py",
+      "bytes": 7130,
+      "sha256": "2112818ef67ea89cabf397fdfe6da8e70ac80f52bcd2a6bf3a6c7addcd24045d",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/prop_man/property_manager.py",
+      "bytes": 11665,
+      "sha256": "31f5fbf268d9cd4e90a99b96de95bd1c7bf530d6b2ffb733474117a4d0fa42d6",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/request_resolver.py",
+      "bytes": 8817,
+      "sha256": "ca86b7b272b13d80bebb6e9e3f7dddb0696d97eefe68c4539e86a4bf62059be0",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/request_server.py",
+      "bytes": 66300,
+      "sha256": "54d696fc4337306cd752c8833994ca5c0a85c68dff8f3da03b2251511dc4dda5",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/rw_lock.py",
+      "bytes": 10356,
+      "sha256": "6600bb2fa64be9a74bd0b23226f251d6d5858e3a11d878a126b21e1c2697969c",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/samples/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/samples/dav_provider_tools.py",
+      "bytes": 6434,
+      "sha256": "bcc41932e41a704c59716f229f79f2bdd7594769fa81e189d6ed33ea4ec5f603",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/samples/hg_dav_provider.py",
+      "bytes": 23093,
+      "sha256": "950f03a00bf36237a520c14b066f0251c23cb64c647abac80422f15088acf8a3",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/samples/mongo_dav_provider.py",
+      "bytes": 5564,
+      "sha256": "4b656a615575aa97d09a3e0fdee82370421faf23b1bfd58af3b08b4844ce042d",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/samples/mysql_dav_provider.py",
+      "bytes": 21540,
+      "sha256": "cea4137ff563dc4d715f68d0792075b705589941e2e4f41f47e25c177f04d58a",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/samples/virtual_dav_provider.py",
+      "bytes": 25207,
+      "sha256": "28d1b1fc35aa5b52943b070f7c2e65886688e4da2fff341acce32964671acd82",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/server/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/server/ext_wsgiutils_server.py",
+      "bytes": 14787,
+      "sha256": "23f05aa3c8c8b1a52cfc96836f237a77800748d6cd37d2ace63776ddb11919cf",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/server/run_reloading_server.py",
+      "bytes": 1402,
+      "sha256": "f35fa7af359b90d42a724358cd91176cfffe1dd2ca4707a284b2b632453d026d",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/server/server_cli.py",
+      "bytes": 26733,
+      "sha256": "94886f75c94042f6f9295c67eb1cc9a74b377f0ad17a3b89a2f0aafe8356064d",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/server/server_sample.py",
+      "bytes": 1875,
+      "sha256": "79960137a72aaa5c214a82a182df6babc2a9ba5ff6f7b320154bc6b8eca90756",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/stream_tools.py",
+      "bytes": 5131,
+      "sha256": "0cf93c55c2f4e917485d306d5a52ee55067d6cbe515f186d62d2b3579148cb76",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/util.py",
+      "bytes": 61165,
+      "sha256": "02df4c6a5656cb60997c0adf665af2e20e3b3bf83c2064cb941e5c9047af16ae",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/wsgidav_app.py",
+      "bytes": 25468,
+      "sha256": "e58d0823ebee2d00f831901bdc7a63b4baa591af7b548cf1a73ee22b1f4dbfd4",
+      "mode": "0644"
+    },
+    {
+      "path": "wsgidav/xml_tools.py",
+      "bytes": 4134,
+      "sha256": "c22b85f50020927c456b2846f70db07f4a7619f227098e2360c5177214faa758",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/__init__.py",
+      "bytes": 12311,
+      "sha256": "b19dfcc333d6a75dfd73073901164507252f271b41d3b5f7d85510033a0547a7",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/_yaml.cpython-310-x86_64-linux-gnu.so",
+      "bytes": 2508080,
+      "sha256": "12590fe11e786938f966436d459e083ba6a2f252e9abbac634521364c58d467d",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/composer.py",
+      "bytes": 4883,
+      "sha256": "fcaa37d16afa783594794a5ab94193dcb720f503c19ce3d59539c8311189f453",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/constructor.py",
+      "bytes": 28639,
+      "sha256": "90d8247da78b524c10618fd0e857f54f3d97570fe91b5c5513d024ef3faf88b0",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/cyaml.py",
+      "bytes": 3851,
+      "sha256": "e99ac01bd7c062f7557b614aff0d21997a06ed962ca185306a91bc0a20bbd87d",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/dumper.py",
+      "bytes": 2837,
+      "sha256": "3cb72d66563064ba7b5e679477046ebf89d8399d940670c8532f3e94a7cb17ea",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/emitter.py",
+      "bytes": 43006,
+      "sha256": "8e086d694ede170837d5b1b407b45979aff6f40762f422a65eafd08e04290a44",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/error.py",
+      "bytes": 2533,
+      "sha256": "021f73fada072546c4f63f8cf18a7181244ce4280b09cc15cc980b2d1176171a",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/events.py",
+      "bytes": 2445,
+      "sha256": "e74fd392c810884e2ea7e94aa3f57e9c1cbeb402319083d0c58e6a0e1282787c",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/loader.py",
+      "bytes": 2061,
+      "sha256": "5156becc8aa6905482218abf3e04869b835226db4763645fff3438fdbd5f1cdd",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/nodes.py",
+      "bytes": 1440,
+      "sha256": "80f28d8fca4a09d87677882bde021820d9cf39a3b11a12405226211919cf13ce",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/parser.py",
+      "bytes": 25495,
+      "sha256": "8a55a9e6fbe0a07146cef3990c8b45a068c3e83e369e1959ad9ca30306b4a09a",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/reader.py",
+      "bytes": 6794,
+      "sha256": "d1d9b38ab3a20c6e17a38d519ee412ecaf6b918df18c78956ac7c330d4ea08dc",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/representer.py",
+      "bytes": 14190,
+      "sha256": "22e58ff9c016f6c1ca1274b4802a926bcf78935060e1c813c5a0f021c6d143e6",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/resolver.py",
+      "bytes": 9004,
+      "sha256": "f4bf9561f9b89961f1503d558385fbae30d12bfed565de9bf76c33abb63620a6",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/scanner.py",
+      "bytes": 51279,
+      "sha256": "60433788b652690c17710460da5d91e0c753d3318fd85f5e1e42862a71f25906",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/serializer.py",
+      "bytes": 4165,
+      "sha256": "0a1b85826854d35863e31808f0668abfabdf33606e8f06bd8bb7761401e3edc0",
+      "mode": "0644"
+    },
+    {
+      "path": "yaml/tokens.py",
+      "bytes": 2573,
+      "sha256": "953408cd2570f0c83dc2fe39f7e4e388e41eeb05738aa69196a5f6ffcf6ba79e",
+      "mode": "0644"
+    }
+  ],
+  "source_integrity": {
+    "record_hashed_files_verified": 228,
+    "record_mismatches": 0,
+    "record_note": "pip --target relocates ../../bin/{wsgidav,cheroot,pyjson5} RECORD entries to this target/bin; original byte hashes match after this relocation. RECORD files and original dependency contents are preserved unchanged.",
+    "symlinks": 0
+  }
+}

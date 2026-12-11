@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE lmms-config-file>
+<lmms version="1.3.0-alpha" configversion="3">
+  <app language="en" configured="1" openlastproject="0" />
+  <audioengine audiodev="PulseAudio" mididev="ALSA-Sequencer (Advanced Linux Sound Architecture)" framesperaudiobuffer="256" />
+  <audiopa device="default" channels="2" />
+  <paths workingdir="/home/qa/work/" vstdir="/home/qa/work/plugins/vst/" ladspadir="/home/qa/work/plugins/ladspa/" sf2dir="/home/qa/work/samples/soundfonts/" gigdir="/home/qa/work/samples/gig/" stkdir="/usr/share/stk/rawwaves/" theme="data:/themes/default/" />
+  <ui vstembedmethod="xembed" />
+</lmms>

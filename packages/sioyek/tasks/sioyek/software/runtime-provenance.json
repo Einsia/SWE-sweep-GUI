@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "app": "sioyek",
+  "install_mode": "bundled_prebuilt_runtime",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "67af33cee2b6ec80837c3a559a44b69b014d1e78d111ce31d29a12adef3381ae",
+  "runtime_archive_bytes": 149605452,
+  "source_commit": "0e50b31b8f641e39c8dfd345222b2e410de454c3",
+  "source_archive_sha256": "e760dea93a0e1e4dc6fac57dd97d063b2a6e064f737c2f8cb5b01cfae791a289",
+  "mupdf_commit": "b605215666105cb401648a4fac507d2c2c895dea",
+  "zlib_commit": "21767c654d31d2dccdde4330529775c6c5fd5389",
+  "qt_version": "6.7.2",
+  "target_os": "Ubuntu 22.04",
+  "target_arch": "x86_64",
+  "key_files_sha256": {
+    "runtime/sioyek": "9b82c24cafa79f02d6bbf5937064024aee9e08befe17f2e785524a09d0e9233b",
+    "qt/6.7.2/gcc_64/lib/libQt6Core.so.6.7.2": "f96a309d6214ad0ed481ed979921fed63cf6e81a6e518cfaab3c3f3acbaef2ca",
+    "qt/6.7.2/gcc_64/plugins/platforms/libqxcb.so": "a78e705bd87655592c91b56fe280d9120d2d30f60044058b9faa2f54c0af8157"
+  },
+  "launcher_sha256": "e153ebc6bf6180c36344da1cdb9267c9bd57e77c713397d2aa2a12b02742f57b"
+}

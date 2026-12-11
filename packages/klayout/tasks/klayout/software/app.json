@@ -1,0 +1,11 @@
+{
+  "app": "klayout",
+  "name": "KLayout",
+  "entrypoint": "/opt/swe-gui/bin/klayout",
+  "source_commit": "ddb72b41085d8cd203d9a21e8c08f4828e309e8e",
+  "source_runtime_sha256": "3bd7895d9fe70c5820c94a9c9ee351c120b3313776041adf07019286f7a52802",
+  "observed_binary_sha256": "7d19dfa8efa1918fa16c3f942ef9e97d7c27491225649a2f3419d18d26a82e59",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz"
+}

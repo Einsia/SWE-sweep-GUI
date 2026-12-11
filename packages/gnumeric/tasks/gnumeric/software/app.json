@@ -1,0 +1,14 @@
+{
+  "app": "gnumeric",
+  "source_commit": "7ddb03a369c15a4bfc6f074a1c1595cefac30e9e",
+  "entrypoint": "/opt/swe-gui/bin/gnumeric",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source": {
+    "repository": "https://gitlab.gnome.org/GNOME/gnumeric",
+    "commit": "7ddb03a369c15a4bfc6f074a1c1595cefac30e9e"
+  },
+  "runtime_asset": "assets/runtime-bundle.tar.gz",
+  "runtime_asset_sha256": "3efd17942a602feb574cad413cf6b292cd6bfaa77a5d7b9ab2565583fd913184"
+}

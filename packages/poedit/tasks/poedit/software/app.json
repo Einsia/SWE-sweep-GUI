@@ -1,0 +1,11 @@
+{
+  "app": "poedit",
+  "name": "Poedit",
+  "entrypoint": "/opt/swe-gui/bin/poedit",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "c4fe890ef72c8c8cbc6b9b8cc1784dba10447798",
+  "runtime_archive_sha256": "edcb665153d9aa47afaed37a0863ea9f7b04fd2b5002542973982afad1d45918",
+  "expected_binary_sha256": "ce3564b304d09ba2f23904066a5a7e83b82b93c1e2d1342eb7bdc219e9116d28"
+}

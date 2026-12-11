@@ -1,0 +1,14 @@
+{
+  "app": "copyq",
+  "name": "CopyQ",
+  "entrypoint": "/opt/swe-gui/bin/copyq",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "6c30e5cafdee7d1bae0c6a1b0d7f9bf90da89fcc",
+  "version_observed_in_prior_fixed_build": "13.0.0",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "7b5b54a940ad66659c78207cc444727d8808436d505f94ba65ba23b45ef613d0",
+  "copyq_executable_sha256": "e6cca7c04d9c91a916af5613daede20fdfa146ead90e91e5c7c8d6c8ef856c00",
+  "build_receipt_sha256": "dc05a4a17fdc837f0ba958f4cd5e9a4838f4464fd7b99c743ab2a8b6018c6b25"
+}

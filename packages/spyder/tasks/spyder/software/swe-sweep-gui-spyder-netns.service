@@ -1,0 +1,21 @@
+[Unit]
+Description=Spyder private-network launcher
+Requires=swe-sweep-gui-spyder-netns.socket
+After=display-manager.service swe-sweep-gui-spyder-netns.socket
+
+[Service]
+Type=simple
+User=qa
+Group=qa
+WorkingDirectory=/opt/swe-gui
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/run/user/1001/gdm/Xauthority
+Environment=XDG_RUNTIME_DIR=/run/user/1001
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+Environment=HOME=/home/qa
+Environment=TMPDIR=/tmp
+Environment=PYTHONSAFEPATH=1
+ExecStart=/usr/bin/python3 /opt/swe-gui/bin/spyder-broker
+PrivateNetwork=yes
+NoNewPrivileges=yes
+Restart=no

@@ -1,0 +1,12 @@
+{
+  "app": "orange",
+  "entrypoint": "/opt/swe-gui/bin/orange",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "install_mode": "bundled_prebuilt_runtime",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "ecf2f4cf71e68930d50f93852e026ab124dd15255299d02a2989874230fb5313",
+  "runtime_provenance": "runtime-provenance.json",
+  "source_commit": "52df1662b15fd869a5a32668740da5729785d33f"
+}

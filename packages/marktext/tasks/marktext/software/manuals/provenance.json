@@ -1,0 +1,9 @@
+{
+  "app": "marktext",
+  "revision": "7485a8cac7fb38879f966b78faf3cd6b80711471",
+  "source": "Package quick reference for pinned MarkText source",
+  "limitations": [
+    "Partial package quick reference.",
+    "CommonMark and GitHub Flavored Markdown support is documented in the pinned upstream README."
+  ]
+}

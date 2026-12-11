@@ -1,0 +1,62 @@
+{
+  "app": "sqlitebrowser",
+  "name": "DB Browser for SQLite",
+  "entrypoint": "/opt/swe-gui/bin/sqlitebrowser",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "install_prefix": "/opt/swe-gui/apps/sqlitebrowser",
+  "private_build_dir": "/var/lib/swe-gui/build/sqlitebrowser",
+  "source": {
+    "repository": "https://github.com/sqlitebrowser/sqlitebrowser",
+    "commit": "ff830e7f5f0fed2f8c93baa74a4fe6745c2a1e65",
+    "tree": "7b14624510ebc8ad196c7e33b1afc701168a105e"
+  },
+  "target": {
+    "os": "Ubuntu 22.04.3 LTS x86_64",
+    "desktop": "Xorg",
+    "qt": "5.15.3",
+    "sqlite": "3.37.2"
+  },
+  "dependencies": {
+    "direct_runtime_apt": [
+      "libqt5network5",
+      "libqt5xml5",
+      "libsqlite3-0",
+      "libqt5printsupport5",
+      "libqt5widgets5",
+      "libqt5gui5",
+      "libqt5core5a",
+      "libstdc++6",
+      "libgcc-s1",
+      "libc6",
+      "libgl1-mesa-dri",
+      "libglx-mesa0",
+      "python3",
+      "ca-certificates"
+    ],
+    "build_apt": [
+      "build-essential",
+      "cmake",
+      "qtbase5-dev",
+      "qttools5-dev",
+      "qttools5-dev-tools",
+      "libsqlite3-dev",
+      "sqlite3"
+    ]
+  },
+  "build": {
+    "type": "native-cmake",
+    "configuration": "Release",
+    "sqlcipher": false,
+    "bundled_qscintilla": true,
+    "bundled_qcustomplot": true,
+    "bundled_qhexedit": true,
+    "performed_during_install": false
+  },
+  "manuals_archive": "manuals.tar.gz",
+  "install_mode": "bundled_prebuilt_runtime",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_provenance": "runtime-provenance.json",
+  "payload_prefix": "/opt/swe-gui/app",
+  "install_prefix_alias_target": "/opt/swe-gui/app"
+}

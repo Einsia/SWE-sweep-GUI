@@ -1,0 +1,7 @@
+{
+  "software": "Gephi",
+  "source_commit": "f126e99c90a934f43087b47da4e2fb99e402faf2",
+  "source": "package README for the pinned application",
+  "revision": "f126e99c90a934f43087b47da4e2fb99e402faf2",
+  "limitation": "The frozen archive contains only the project README. Its online links are not a frozen full user manual and are unavailable to the blind agent."
+}

@@ -1,0 +1,10 @@
+{
+  "app": "pitivi",
+  "entrypoint": "/opt/swe-gui/bin/pitivi",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "6029e58828066b4bc38d7ace63bf94e72f7521ab",
+  "version": "2023.03.1",
+  "runtime_archive_sha256": "64c7b2321bda50efbfe5bc058ac84a7a1d0285ec110ad80902d1cbaba6f5ba77"
+}

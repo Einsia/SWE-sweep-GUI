@@ -1,0 +1,13 @@
+{
+  "app": "thunar",
+  "name": "Thunar",
+  "entrypoint": "/opt/swe-gui/bin/thunar",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "22054efea2d583c8101245169ca28275174d4986",
+  "runtime_archive_sha256": "2e169756f4a95439007c18831a4fc02394ef98c08a41667f566dcaea090d20ff",
+  "gui_runtime_archive_sha256": "883fa7882975dea9060cfdf70e26c0ef36595842afde7c18d4876c886120ef8f",
+  "source_runtime_archive_sha256": "6c9a20e53c72cce26368c120c2f28eb1b8c54f5e173f33fe1fd393cf9c8b09bf",
+  "binary_sha256": "52a7cc5f6e408b1c5a6a97abf270e82328905a6b244c79eacc1e4fc58d80ba13"
+}

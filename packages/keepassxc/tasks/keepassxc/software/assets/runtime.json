@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "commit_sha": "f218280c07eb25d5a3b7d3419b846d0ed4de472d",
+  "observed_commit_sha": "f218280c07eb25d5a3b7d3419b846d0ed4de472d",
+  "public_runtime": {
+    "sha256": "149bf9cba48e9ee8b6644f743b32db469cffbe2ced65dc161ba7f7631117af6d"
+  },
+  "source_receipt_sha256": "046f99ae0db44d34f2a7d60e6eecfd400dfc48ea3d3efccb8e3bfad08893ae44"
+}

@@ -1,0 +1,20 @@
+{
+  "app": "logseq",
+  "name": "Logseq",
+  "entrypoint": "/opt/swe-gui/bin/logseq",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "e25a41abd746f21337df34fb6e9dadecc4b790f4",
+  "version": "2.0.1",
+  "runtime_archive_sha256": "88cd832372ab869338e9da6a58146ba24964008b36ac9dbecef9cbd2574a0b60",
+  "binary_sha256": "2a331028d06f7a1db2db9e6dfffdf816af0bb3bb998223aa51365847b7ad8d77",
+  "loopback_ipc": {
+    "mode": "owned_dynamic_graph_daemon",
+    "host": "127.0.0.1",
+    "max_endpoints": 16,
+    "max_lease_ms": 2000,
+    "root_dir": "/home/qa/logseq",
+    "launch_cgroup": "/system.slice/system-sweguilogseq.slice"
+  }
+}

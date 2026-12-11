@@ -1,0 +1,9 @@
+Zotero quick reference (incomplete)
+====================================
+
+Zotero organizes references in a local library. Use the File menu or the
+collection toolbar to create a collection, give it a name, and select it in
+the library pane. Collections can contain ordinary reference items and notes.
+The supplied collection.txt gives a harmless example name for this check.
+
+This short reference is not a complete Zotero user manual.

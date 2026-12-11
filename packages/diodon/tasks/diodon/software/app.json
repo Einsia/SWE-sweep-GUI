@@ -1,0 +1,17 @@
+{
+  "app": "diodon",
+  "name": "Diodon",
+  "entrypoint": "/opt/swe-gui/bin/diodon",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "6d8bac769e158c051ade8de867764b90fcfea916",
+  "source_archive_sha256": "001ae7ca5aaaba86af6a91e2ee4e926fa6e9dc31e0e3d827c411da63d28983bc",
+  "version": "1.13.0",
+  "build_scope": "Ubuntu 22.04, Meson release build, Unity Scope disabled",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-6d8bac76.tar.gz",
+  "runtime_archive_sha256": "491451a07a1bee5c88f696d7775e261a7a22f828029370f8cf7b04f19c18f6c6",
+  "runtime_provenance": "provenance/runtime.json",
+  "dependency_note": "Requires Ubuntu runtime dependencies including Zeitgeist 1.0.3-4ubuntu1. Application and four GTK helper binaries are bundled."
+}

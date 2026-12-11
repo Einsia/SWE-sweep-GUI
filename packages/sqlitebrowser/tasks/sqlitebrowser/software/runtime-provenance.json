@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "app": "sqlitebrowser",
+  "install_mode": "bundled_prebuilt_runtime",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "c47a425ffcb0534ec23aa129fe50c18f745624e00eefd9316fd4ba9889bf62f0",
+  "runtime_archive_bytes": 6945081,
+  "runtime_archive_members": 75,
+  "payload_prefix": "/opt/swe-gui/app",
+  "install_interface_prefix": "/opt/swe-gui/apps/sqlitebrowser",
+  "source_repository": "https://github.com/sqlitebrowser/sqlitebrowser",
+  "source_commit": "ff830e7f5f0fed2f8c93baa74a4fe6745c2a1e65",
+  "source_tree": "7b14624510ebc8ad196c7e33b1afc701168a105e",
+  "software_version": "3.13.99",
+  "qt_version": "5.15.3",
+  "sqlite_version": "3.37.2",
+  "key_files_sha256": {
+    "share/applications/sqlitebrowser.desktop": "10801090be1083f689d8909e6a2735cfd6906f89283e69e3a7b5281fbecd476c",
+    "share/metainfo/sqlitebrowser.desktop.appdata.xml": "a97851f38aa5d965dbda17ddb0ad6613d83eabcdff3bec54163341093a599882",
+    "share/icons/hicolor/scalable/apps/sqlitebrowser.svg": "62a00ab4ca904775999884d6f0446ff69eb31cbd22862f4f735c0a8e9fc80c04",
+    "share/icons/hicolor/256x256/apps/sqlitebrowser.png": "c20dd600382bcd5ae4c56e6ae802b93996e16e0d1c9b0a064901497c4e189a8b",
+    "bin/sqlitebrowser": "dc63152efcec8b1d4a2e7708a30f5b60c0ec71765a614158f87ee97d76f54c57"
+  },
+  "launcher_sha256": "f2c064daeca6afbad3c3a1150055723dc6f62c2d0c5b168a25b01f3c7420abbf",
+  "desktop_sha256": "084c23b3f4587ab94d8c210d5fcd998af8f711fbfecf715dff398e5fd55a1017",
+  "elf_static": {
+    "class": "ELF64",
+    "machine": "x86_64",
+    "type": "PIE",
+    "build_id": "a9cde73fffa7a8a8530b4b14431e776b1b21f421",
+    "rpath": [],
+    "runpath": [],
+    "needed": [
+      "libQt5Network.so.5",
+      "libQt5Xml.so.5",
+      "libsqlite3.so.0",
+      "libQt5PrintSupport.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ]
+  },
+  "build_configuration": {
+    "install_prefix": "/opt/swe-gui/app",
+    "cmake_configuration": "Release",
+    "cmake_command": "cmake -S \"$SOURCE_DIR\" -B \"$work\" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=\"$INSTALL_PREFIX\" -DQT_MAJOR=Qt5 -DBUILD_STABLE_VERSION=ON -DENABLE_TESTING=OFF -Dsqlcipher=OFF -DFORCE_INTERNAL_QSCINTILLA=ON -DFORCE_INTERNAL_QCUSTOMPLOT=ON -DFORCE_INTERNAL_QHEXEDIT=ON",
+    "dependency_packages": {
+      "ca-certificates": "20260816ubuntu0.22.04.2",
+      "libc6:amd64": "2.35-0ubuntu3.6",
+      "libgcc-s1:amd64": "12.3.0-1ubuntu1~22.04",
+      "libgl1-mesa-dri:amd64": "23.0.4-0ubuntu1~22.04.1",
+      "libglx-mesa0:amd64": "23.0.4-0ubuntu1~22.04.1",
+      "libqt5core5a:amd64": "5.15.3+dfsg-2ubuntu0.2",
+      "libqt5gui5:amd64": "5.15.3+dfsg-2ubuntu0.2",
+      "libqt5network5:amd64": "5.15.3+dfsg-2ubuntu0.2",
+      "libqt5printsupport5:amd64": "5.15.3+dfsg-2ubuntu0.2",
+      "libqt5widgets5:amd64": "5.15.3+dfsg-2ubuntu0.2",
+      "libqt5xml5:amd64": "5.15.3+dfsg-2ubuntu0.2",
+      "libsqlite3-0:amd64": "3.37.2-2ubuntu0.8",
+      "libstdc++6:amd64": "12.3.0-1ubuntu1~22.04",
+      "python3": "3.10.6-1~22.04"
+    }
+  }
+}

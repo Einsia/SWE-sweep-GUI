@@ -1,0 +1,11 @@
+{
+  "app": "imagej",
+  "name": "ImageJ",
+  "entrypoint": "/opt/swe-gui/bin/imagej",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "5a2d47f3443d0f6e2e132c7907432c18baeb9319",
+  "version": "1.54n",
+  "runtime_jar_sha256": "b5d4b580410e36c9a8f7b9015a32ca4630eb0116f5e105a853f8b837f37b5a93"
+}

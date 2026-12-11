@@ -1,0 +1,1 @@
+Test Back In Time at the installed fixed version and report distinct, reproducible bugs with substantial user impact. Use disposable files in /home/qa/work to exercise local backup profiles, backup browsing, restore, and profile settings. Follow the full task instructions and record actual observations.

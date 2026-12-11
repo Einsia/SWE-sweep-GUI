@@ -1,0 +1,12 @@
+{
+  "app": "gitcola",
+  "name": "Git Cola",
+  "source_commit": "f2108bb2b317de67d07febe89be2128ce1e25020",
+  "version": "4.19.0",
+  "entrypoint": "/opt/swe-gui/bin/gitcola",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "ffe447abdfb6744a6ebda5bb0dd88ea563827448bfb7ee374b2a4eb9747c1ae8"
+}

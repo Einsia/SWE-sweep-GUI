@@ -1,0 +1,14 @@
+{
+  "app": "lmms",
+  "entrypoint": "/opt/swe-gui/bin/lmms",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "install_mode": "bundled_prebuilt_runtime",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "9c37413e4ca4a37a255e928b35ec92bdcaa17c03d91f092df878cf75ff5e2a1f",
+  "runtime_provenance": "runtime-provenance.json",
+  "source_commit": "e36463ce77ca39cd61f2582d729b50e7316c7978",
+  "install_prefix": "/opt/swe-gui/app",
+  "compatibility_alias": "/opt/swe-gui/apps/lmms"
+}

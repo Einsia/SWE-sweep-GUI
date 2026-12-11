@@ -1,0 +1,27 @@
+[Version]
+AppVersion=5f486d3
+Version=353
+
+[Color Management]
+InputProfile=(embedded)
+WorkingProfile=ProPhoto
+OutputProfile=RTv4_sRGB
+OutputProfileIntent=Relative
+OutputBPC=false
+
+[Locallab]
+Enabled=true
+Selspot=0
+Name_0=Tone mapping normalization candidate
+Isvisible_0=true
+SpotMethod_0=full
+Shape_0=RECT
+Loc_0=1000;1000;1000;1000;
+CenterX_0=0
+CenterY_0=0
+Activ_0=true
+Exptonemap_0=true
+Equiltm_0=false
+
+[MetaData]
+Mode=2

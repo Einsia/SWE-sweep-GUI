@@ -1,0 +1,63 @@
+{
+  "schema_version": "logseq-docs-snapshot-1",
+  "software_commit": "e25a41abd746f21337df34fb6e9dadecc4b790f4",
+  "software_commit_date_utc": "2026-05-27T10:30:51Z",
+  "docs_repository": "logseq/docs",
+  "docs_commit": "08f855f24d66e4509b7ea808554c13b4649e6ee1",
+  "docs_commit_date_utc": "2026-05-16T14:00:34Z",
+  "upstream_files": [
+    {
+      "path": "upstream/assets/create-page-brackets_1641571530729_0.gif",
+      "source_url": "https://github.com/logseq/docs/blob/08f855f24d66e4509b7ea808554c13b4649e6ee1/assets/create-page-brackets_1641571530729_0.gif",
+      "bytes": 197680,
+      "git_blob_sha1": "f2e41221e2cb6ad9df06312ebb2bc3cc421f3775",
+      "sha256": "23c2fc29275ed578bd76bb12e31f9b5e08c9eef8b3322234c1bf54273375d24d"
+    },
+    {
+      "path": "upstream/assets/create-page-hashtag_1641571576887_0.gif",
+      "source_url": "https://github.com/logseq/docs/blob/08f855f24d66e4509b7ea808554c13b4649e6ee1/assets/create-page-hashtag_1641571576887_0.gif",
+      "bytes": 79372,
+      "git_blob_sha1": "4522d4abf2bba9da3d32573ffe08db266fc1499b",
+      "sha256": "ab1ff03c4d3c7a94ffa7b3cd5a2da2d5d225c88d73401f3d8f82e6b90c2230db"
+    },
+    {
+      "path": "upstream/assets/new-page_1641571660386_0.png",
+      "source_url": "https://github.com/logseq/docs/blob/08f855f24d66e4509b7ea808554c13b4649e6ee1/assets/new-page_1641571660386_0.png",
+      "bytes": 135621,
+      "git_blob_sha1": "5aac743edb0d1b900b5317228f568f84df48e926",
+      "sha256": "0288a8eb355eef38d0693bc2ed4f2320631360bb8ea499298f1aaaf50aec32f8"
+    },
+    {
+      "path": "upstream/pages/Getting started with the Journals page.md",
+      "source_url": "https://github.com/logseq/docs/blob/08f855f24d66e4509b7ea808554c13b4649e6ee1/pages/Getting%20started%20with%20the%20Journals%20page.md",
+      "bytes": 1262,
+      "git_blob_sha1": "539f1224cb8c434ba6448015e34a2042501f458e",
+      "sha256": "65c51a854d54883c3d035da64b1660672b6e7f628e43cc3b8cc49e82a90a3687"
+    },
+    {
+      "path": "upstream/pages/How to create pages in Logseq.md",
+      "source_url": "https://github.com/logseq/docs/blob/08f855f24d66e4509b7ea808554c13b4649e6ee1/pages/How%20to%20create%20pages%20in%20Logseq.md",
+      "bytes": 2790,
+      "git_blob_sha1": "979fc341670309b7d12a285c7f8dfebda7b6b999",
+      "sha256": "16774794de338a90ce9e7c35d1cd6bb56921e9595050537667787ebc9a713d64"
+    }
+  ],
+  "author_written_files": [
+    {
+      "path": "README.md",
+      "bytes": 985,
+      "sha256": "0e33d05b73d3bb779e599dc2687cd14286c9a73f3da117157d9b2e3182e352a4"
+    },
+    {
+      "path": "workflow-note.txt",
+      "bytes": 384,
+      "sha256": "193361ebb923e894a5feedf199e4f84628c6147a60c4ba807ab19f06d35498d5"
+    }
+  ],
+  "limitations": [
+    "Official docs are a partial subset from a separate repository and precede the selected application commit by 11 days.",
+    "Official page-creation text shows the older New Page label; the selected build uses Create Page.",
+    "The upstream CLI page and bundled CLI agent skill are excluded because this installed desktop package exposes no CLI executable.",
+    "Author-written workflow guidance is explicitly separate from the original upstream pages."
+  ]
+}

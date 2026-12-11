@@ -1,0 +1,1 @@
+Test the installed Logisim Evolution application at the provided fixed build. Find as many distinct, reproducible bugs with substantial user impact as possible within the available testing budget. Submit the English HTML Bug QA Report required by the system instructions.

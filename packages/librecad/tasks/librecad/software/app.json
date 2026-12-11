@@ -1,0 +1,12 @@
+{
+  "app": "librecad",
+  "name": "LibreCAD",
+  "source_commit": "6d898caa77547ea03f49af5e0f5dced0811280bd",
+  "entrypoint": "/opt/swe-gui/bin/librecad",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "version": "2.2.2.6-alpha",
+  "runtime_archive_sha256": "105d0555ec663c0590f3fb646695e3a4cd95a7397a26250f34ef6f57a8aabc7e",
+  "binary_sha256": "69ec0ae828981a8ebde5e3c16114e3bd3bb4f61d8b13760d426daded8b98d2bc"
+}

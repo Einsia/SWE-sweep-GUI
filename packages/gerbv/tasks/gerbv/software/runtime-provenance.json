@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "app": "gerbv",
+  "source_commit": "16af535a6b3c8112d415cfaa2ac926de907581d5",
+  "version": "gerbv version v2.13.0",
+  "platform": "Ubuntu 22.04 x86_64",
+  "runtime_archive": "assets/runtime-linux-x86_64.tar.gz",
+  "runtime_archive_sha256": "5dc4b64c3e69af05745434a888234ab3a6ae46a9d7c90b816de7e335f3e29aae",
+  "binary_sha256": {
+    "bin/gerbv": "acbe6f5823d8a86e4956ec4533cb19fef5c721d58f201d297ace6969ed625f43"
+  },
+  "source_runtime_archive_sha256": "052abfdb088ec43a66f086f884c293da87799bca89561778c2847512bd22af81",
+  "runtime_packages": [
+    "libgtk2.0-0",
+    "libglib2.0-0",
+    "libcairo2",
+    "libgdk-pixbuf-2.0-0",
+    "libstdc++6"
+  ],
+  "source_archive_sha256": "a5fd02745bf6430e3959e351c09316041eddf2899a91647c3dc216ead640b460"
+}

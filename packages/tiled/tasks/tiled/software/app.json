@@ -1,0 +1,14 @@
+{
+  "app": "tiled",
+  "name": "Tiled",
+  "entrypoint": "/opt/swe-gui/bin/tiled",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "d29ff96287aefe024e8ee514fa878ad4dc98a2e8",
+  "frozen_runtime_sha256": "9bc1efe05338927fcbdbce8d12da087c2544032543658013dcad92abd7b750cb",
+  "binary_sha256": "7fcd0cb366fd6dec23da1fca6c64ef8f71c397350ffd5b6373a487d85da2fb54",
+  "observed_version": "1.12.2",
+  "build_source": "bundled build",
+  "build_receipt_sha256": "b79be7b5d27d163ee1331311a77e1b17e9d784b895ee1fc000a6d9f6a95a1bbc"
+}

@@ -1,0 +1,1206 @@
+{
+  "repo_id": "Einsia/SWE-sweep-GUI",
+  "repo_type": "dataset",
+  "applications": {
+    "antares": [
+      {
+        "path": "packages/antares/tasks/antares/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/antares/tasks/antares/software/assets/sample-data.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/antares/tasks/antares/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "appflowy": [
+      {
+        "path": "packages/appflowy/tasks/appflowy/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/appflowy/tasks/appflowy/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "authpass": [
+      {
+        "path": "packages/authpass/tasks/authpass/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/authpass/tasks/authpass/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "backintime": [
+      {
+        "path": "packages/backintime/tasks/backintime/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/backintime/tasks/backintime/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "beekeeperstudio": [
+      {
+        "path": "packages/beekeeperstudio/tasks/beekeeperstudio/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/beekeeperstudio/tasks/beekeeperstudio/software/assets/sample-data.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/beekeeperstudio/tasks/beekeeperstudio/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "bespokesynth": [
+      {
+        "path": "packages/bespokesynth/tasks/bespokesynth/software/assets/public-materials.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/bespokesynth/tasks/bespokesynth/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/bespokesynth/tasks/bespokesynth/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "bleachbit": [
+      {
+        "path": "packages/bleachbit/tasks/bleachbit/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/bleachbit/tasks/bleachbit/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "caja": [
+      {
+        "path": "packages/caja/tasks/caja/software/assets/pinned-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/caja/tasks/caja/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "carla": [
+      {
+        "path": "packages/carla/tasks/carla/software/assets/runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/carla/tasks/carla/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "catfish": [
+      {
+        "path": "packages/catfish/tasks/catfish/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/catfish/tasks/catfish/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "clementine": [
+      {
+        "path": "packages/clementine/tasks/clementine/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/clementine/tasks/clementine/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "copyq": [
+      {
+        "path": "packages/copyq/tasks/copyq/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/copyq/tasks/copyq/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "cqeditor": [
+      {
+        "path": "packages/cqeditor/tasks/cqeditor/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/cqeditor/tasks/cqeditor/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "czkawka": [
+      {
+        "path": "packages/czkawka/tasks/czkawka/software/assets/czkawka_gui",
+        "executable": true
+      },
+      {
+        "path": "packages/czkawka/tasks/czkawka/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "darktable": [
+      {
+        "path": "packages/darktable/tasks/darktable/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/darktable/tasks/darktable/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "diodon": [
+      {
+        "path": "packages/diodon/tasks/diodon/software/assets/runtime-6d8bac76.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/diodon/tasks/diodon/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "doublecmd": [
+      {
+        "path": "packages/doublecmd/tasks/doublecmd/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/doublecmd/tasks/doublecmd/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "dupeguru": [
+      {
+        "path": "packages/dupeguru/tasks/dupeguru/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/dupeguru/tasks/dupeguru/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "engrampa": [
+      {
+        "path": "packages/engrampa/tasks/engrampa/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/engrampa/tasks/engrampa/software/fixtures/archives/locale-de.zip",
+        "executable": false
+      },
+      {
+        "path": "packages/engrampa/tasks/engrampa/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "featherpad": [
+      {
+        "path": "packages/featherpad/tasks/featherpad/software/assets/runtime-e8fd9e5.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/featherpad/tasks/featherpad/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "focuswriter": [
+      {
+        "path": "packages/focuswriter/tasks/focuswriter/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/focuswriter/tasks/focuswriter/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "fritzing": [
+      {
+        "path": "packages/fritzing/tasks/fritzing/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/fritzing/tasks/fritzing/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "fsearch": [
+      {
+        "path": "packages/fsearch/tasks/fsearch/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/fsearch/tasks/fsearch/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "ganttproject": [
+      {
+        "path": "packages/ganttproject/tasks/ganttproject/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/ganttproject/tasks/ganttproject/software/dependencies/webdav-python310-offline.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/ganttproject/tasks/ganttproject/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "geany": [
+      {
+        "path": "packages/geany/tasks/geany/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/geany/tasks/geany/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "gephi": [
+      {
+        "path": "packages/gephi/tasks/gephi/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/gephi/tasks/gephi/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "gerbv": [
+      {
+        "path": "packages/gerbv/tasks/gerbv/software/assets/runtime-linux-x86_64.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/gerbv/tasks/gerbv/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "gimagereader": [
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5concurrent5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5core5a_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5dbus5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5gui5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5network5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5printsupport5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5widgets5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/pinned-qt/libqt5xml5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/assets/runtime-43baf895.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/gimagereader/tasks/gimagereader/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "gitcola": [
+      {
+        "path": "packages/gitcola/tasks/gitcola/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/gitcola/tasks/gitcola/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "gnumeric": [
+      {
+        "path": "packages/gnumeric/tasks/gnumeric/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/gnumeric/tasks/gnumeric/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "godot": [
+      {
+        "path": "packages/godot/tasks/godot/software/assets/godot",
+        "executable": true
+      },
+      {
+        "path": "packages/godot/tasks/godot/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "gtkwave": [
+      {
+        "path": "packages/gtkwave/tasks/gtkwave/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/gtkwave/tasks/gtkwave/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "handbrake": [
+      {
+        "path": "packages/handbrake/tasks/handbrake/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/handbrake/tasks/handbrake/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "hydrogen": [
+      {
+        "path": "packages/hydrogen/tasks/hydrogen/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/hydrogen/tasks/hydrogen/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "ilastik": [
+      {
+        "path": "packages/ilastik/tasks/ilastik/software/assets/example-materials.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/ilastik/tasks/ilastik/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/ilastik/tasks/ilastik/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "imagej": [
+      {
+        "path": "packages/imagej/tasks/imagej/software/assets/opt/swe-gui/app/lib/ij.jar",
+        "executable": false
+      },
+      {
+        "path": "packages/imagej/tasks/imagej/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "jabref": [
+      {
+        "path": "packages/jabref/tasks/jabref/software/assets/jabkit-177f0db5.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/jabref/tasks/jabref/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/jabref/tasks/jabref/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "keepassxc": [
+      {
+        "path": "packages/keepassxc/tasks/keepassxc/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/keepassxc/tasks/keepassxc/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "klayout": [
+      {
+        "path": "packages/klayout/tasks/klayout/software/assets/runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/klayout/tasks/klayout/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "koreader": [
+      {
+        "path": "packages/koreader/tasks/koreader/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/koreader/tasks/koreader/software/assets/python3-pyftpdlib_1.5.4-2build1_all.deb",
+        "executable": false
+      },
+      {
+        "path": "packages/koreader/tasks/koreader/software/fixtures/reader-dict-en-en.zip",
+        "executable": false
+      },
+      {
+        "path": "packages/koreader/tasks/koreader/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "librecad": [
+      {
+        "path": "packages/librecad/tasks/librecad/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/librecad/tasks/librecad/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "libresprite": [
+      {
+        "path": "packages/libresprite/tasks/libresprite/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/libresprite/tasks/libresprite/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "litexl": [
+      {
+        "path": "packages/litexl/tasks/litexl/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/litexl/tasks/litexl/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "lmms": [
+      {
+        "path": "packages/lmms/tasks/lmms/software/manuals.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/lmms/tasks/lmms/software/runtime-bundle.tar.gz",
+        "executable": false
+      }
+    ],
+    "logisim": [
+      {
+        "path": "packages/logisim/tasks/logisim/software/assets/logisim-evolution.jar",
+        "executable": false
+      },
+      {
+        "path": "packages/logisim/tasks/logisim/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "logseq": [
+      {
+        "path": "packages/logseq/tasks/logseq/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/logseq/tasks/logseq/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "losslesscut": [
+      {
+        "path": "packages/losslesscut/tasks/losslesscut/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/losslesscut/tasks/losslesscut/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "luminancehdr": [
+      {
+        "path": "packages/luminancehdr/tasks/luminancehdr/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/luminancehdr/tasks/luminancehdr/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "marktext": [
+      {
+        "path": "packages/marktext/tasks/marktext/software/assets/marktext-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/marktext/tasks/marktext/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "meshlab": [
+      {
+        "path": "packages/meshlab/tasks/meshlab/software/assets/meshlab-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/meshlab/tasks/meshlab/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "milkytracker": [
+      {
+        "path": "packages/milkytracker/tasks/milkytracker/software/assets/runtime-linux-x86_64.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/milkytracker/tasks/milkytracker/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "mousepad": [
+      {
+        "path": "packages/mousepad/tasks/mousepad/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/mousepad/tasks/mousepad/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "muse": [
+      {
+        "path": "packages/muse/tasks/muse/software/assets/observed-enabled-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/muse/tasks/muse/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/muse/tasks/muse/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "mypaint": [
+      {
+        "path": "packages/mypaint/tasks/mypaint/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/mypaint/tasks/mypaint/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "napari": [
+      {
+        "path": "packages/napari/tasks/napari/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/napari/tasks/napari/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "naps2": [
+      {
+        "path": "packages/naps2/tasks/naps2/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/naps2/tasks/naps2/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "natron": [
+      {
+        "path": "packages/natron/tasks/natron/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/natron/tasks/natron/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "nemo": [
+      {
+        "path": "packages/nemo/tasks/nemo/software/assets/pinned-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/nemo/tasks/nemo/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "nomacs": [
+      {
+        "path": "packages/nomacs/tasks/nomacs/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/nomacs/tasks/nomacs/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "novelwriter": [
+      {
+        "path": "packages/novelwriter/tasks/novelwriter/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/novelwriter/tasks/novelwriter/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "openboardview": [
+      {
+        "path": "packages/openboardview/tasks/openboardview/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openboardview/tasks/openboardview/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "openjump": [
+      {
+        "path": "packages/openjump/tasks/openjump/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openjump/tasks/openjump/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "openmodelica": [
+      {
+        "path": "packages/openmodelica/tasks/openmodelica/software/assets/msl-public-4.0.0-4.1.0.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openmodelica/tasks/openmodelica/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openmodelica/tasks/openmodelica/software/assets/runtime-static-libs.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openmodelica/tasks/openmodelica/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "openscad": [
+      {
+        "path": "packages/openscad/tasks/openscad/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openscad/tasks/openscad/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "openshot": [
+      {
+        "path": "packages/openshot/tasks/openshot/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openshot/tasks/openshot/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "openvsp": [
+      {
+        "path": "packages/openvsp/tasks/openvsp/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/openvsp/tasks/openvsp/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "orange": [
+      {
+        "path": "packages/orange/tasks/orange/software/manuals.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/orange/tasks/orange/software/runtime-bundle.tar.gz",
+        "executable": false
+      }
+    ],
+    "paraview": [
+      {
+        "path": "packages/paraview/tasks/paraview/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/paraview/tasks/paraview/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "pdfarranger": [
+      {
+        "path": "packages/pdfarranger/tasks/pdfarranger/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/pdfarranger/tasks/pdfarranger/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "pencil2d": [
+      {
+        "path": "packages/pencil2d/tasks/pencil2d/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "pgmodeler": [
+      {
+        "path": "packages/pgmodeler/tasks/pgmodeler/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/pgmodeler/tasks/pgmodeler/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "pitivi": [
+      {
+        "path": "packages/pitivi/tasks/pitivi/software/assets/runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/pitivi/tasks/pitivi/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "pixelorama": [
+      {
+        "path": "packages/pixelorama/tasks/pixelorama/software/assets/pixelorama-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/pixelorama/tasks/pixelorama/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "poedit": [
+      {
+        "path": "packages/poedit/tasks/poedit/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/poedit/tasks/poedit/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "pulseview": [
+      {
+        "path": "packages/pulseview/tasks/pulseview/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/pulseview/tasks/pulseview/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "pwsafe": [
+      {
+        "path": "packages/pwsafe/tasks/pwsafe/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/pwsafe/tasks/pwsafe/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "qalculateqt": [
+      {
+        "path": "packages/qalculateqt/tasks/qalculateqt/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/qalculateqt/tasks/qalculateqt/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "qdirstat": [
+      {
+        "path": "packages/qdirstat/tasks/qdirstat/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/qdirstat/tasks/qdirstat/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "qownnotes": [
+      {
+        "path": "packages/qownnotes/tasks/qownnotes/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/qownnotes/tasks/qownnotes/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "qtractor": [
+      {
+        "path": "packages/qtractor/tasks/qtractor/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/qtractor/tasks/qtractor/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "qupath": [
+      {
+        "path": "packages/qupath/tasks/qupath/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/qupath/tasks/qupath/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "qview": [
+      {
+        "path": "packages/qview/tasks/qview/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/qview/tasks/qview/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "rawtherapee": [
+      {
+        "path": "packages/rawtherapee/tasks/rawtherapee/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/rawtherapee/tasks/rawtherapee/software/fixtures/rawtherapee-x3f/AST05226.ARW",
+        "executable": false
+      },
+      {
+        "path": "packages/rawtherapee/tasks/rawtherapee/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "retext": [
+      {
+        "path": "packages/retext/tasks/retext/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/retext/tasks/retext/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "sasview": [
+      {
+        "path": "packages/sasview/tasks/sasview/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sasview/tasks/sasview/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "scribus": [
+      {
+        "path": "packages/scribus/tasks/scribus/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/scribus/tasks/scribus/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "shotcut": [
+      {
+        "path": "packages/shotcut/tasks/shotcut/software/assets/pinned-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/shotcut/tasks/shotcut/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "sigil": [
+      {
+        "path": "packages/sigil/tasks/sigil/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sigil/tasks/sigil/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "simplescreenrecorder": [
+      {
+        "path": "packages/simplescreenrecorder/tasks/simplescreenrecorder/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/simplescreenrecorder/tasks/simplescreenrecorder/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "sioyek": [
+      {
+        "path": "packages/sioyek/tasks/sioyek/software/manuals.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sioyek/tasks/sioyek/software/runtime-bundle.tar.gz",
+        "executable": false
+      }
+    ],
+    "sirikali": [
+      {
+        "path": "packages/sirikali/tasks/sirikali/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sirikali/tasks/sirikali/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "slicer": [
+      {
+        "path": "packages/slicer/tasks/slicer/software/assets/slicer-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/slicer/tasks/slicer/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "spyder": [
+      {
+        "path": "packages/spyder/tasks/spyder/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/spyder/tasks/spyder/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "sqlectron": [
+      {
+        "path": "packages/sqlectron/tasks/sqlectron/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sqlectron/tasks/sqlectron/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "sqlitebrowser": [
+      {
+        "path": "packages/sqlitebrowser/tasks/sqlitebrowser/software/manuals.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sqlitebrowser/tasks/sqlitebrowser/software/runtime-bundle.tar.gz",
+        "executable": false
+      }
+    ],
+    "sunflower": [
+      {
+        "path": "packages/sunflower/tasks/sunflower/software/assets/public-materials.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sunflower/tasks/sunflower/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/sunflower/tasks/sunflower/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "synfig": [
+      {
+        "path": "packages/synfig/tasks/synfig/software/manuals.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/synfig/tasks/synfig/software/runtime-bundle.tar.gz",
+        "executable": false
+      }
+    ],
+    "texstudio": [
+      {
+        "path": "packages/texstudio/tasks/texstudio/software/assets/fixed-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/texstudio/tasks/texstudio/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "texworks": [
+      {
+        "path": "packages/texworks/tasks/texworks/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/texworks/tasks/texworks/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "thorium": [
+      {
+        "path": "packages/thorium/tasks/thorium/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/thorium/tasks/thorium/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "thunar": [
+      {
+        "path": "packages/thunar/tasks/thunar/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/thunar/tasks/thunar/software/assets/ubuntu-gui-libs.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/thunar/tasks/thunar/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "tiled": [
+      {
+        "path": "packages/tiled/tasks/tiled/software/assets/frozen-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/tiled/tasks/tiled/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "timeshift": [
+      {
+        "path": "packages/timeshift/tasks/timeshift/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/timeshift/tasks/timeshift/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "vcvrack": [
+      {
+        "path": "packages/vcvrack/tasks/vcvrack/software/assets/fundamental-runtime.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/vcvrack/tasks/vcvrack/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/vcvrack/tasks/vcvrack/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "wxmaxima": [
+      {
+        "path": "packages/wxmaxima/tasks/wxmaxima/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/wxmaxima/tasks/wxmaxima/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "xarchiver": [
+      {
+        "path": "packages/xarchiver/tasks/xarchiver/software/assets/public-runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/xarchiver/tasks/xarchiver/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "xfce4taskmanager": [
+      {
+        "path": "packages/xfce4taskmanager/tasks/xfce4taskmanager/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/xfce4taskmanager/tasks/xfce4taskmanager/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "xournalpp": [
+      {
+        "path": "packages/xournalpp/tasks/xournalpp/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/xournalpp/tasks/xournalpp/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "zettlr": [
+      {
+        "path": "packages/zettlr/tasks/zettlr/software/assets/LanguageTool-6.6.zip",
+        "executable": false
+      },
+      {
+        "path": "packages/zettlr/tasks/zettlr/software/assets/OpenJDK17U-jre_x64_linux_hotspot_17.0.21.1_2.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/zettlr/tasks/zettlr/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/zettlr/tasks/zettlr/software/manuals.tar.gz",
+        "executable": false
+      }
+    ],
+    "zotero": [
+      {
+        "path": "packages/zotero/tasks/zotero/software/assets/runtime-bundle.tar.gz",
+        "executable": false
+      },
+      {
+        "path": "packages/zotero/tasks/zotero/software/manuals.tar.gz",
+        "executable": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+$date
+  2026-11-16
+$end
+$version
+  SWESweepGUI waveform
+$end
+$timescale 1ns $end
+$scope module top $end
+$var wire 1 ! clk $end
+$var wire 1 " data $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+0"
+#5
+1!
+#10
+0!
+1"
+#15
+1!

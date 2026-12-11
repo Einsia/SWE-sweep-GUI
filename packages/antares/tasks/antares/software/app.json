@@ -1,0 +1,12 @@
+{
+  "app": "antares",
+  "name": "Antares SQL",
+  "entrypoint": "/opt/swe-gui/bin/antares",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "fcd7e404ba2611c2b4336d49e1635c5f0a826e8c",
+  "version": "0.7.34",
+  "runtime_archive_sha256": "3b45c50edfa9057fb0837738ed11b5889c0dbc13173b4c3b9f37f5cbffda0698",
+  "installed_app_asar_sha256": "a3b24705402417fa0fa2caa384d6fe303d835d98b6f7a270f4c2c446d816a2b1"
+}

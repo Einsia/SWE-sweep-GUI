@@ -1,0 +1,94 @@
+{
+  "schema": "swe-sweep-gui-signed-runtime-debs-1",
+  "source": "Ubuntu jammy-updates/universe amd64",
+  "source_repository": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/",
+  "inrelease_date": "Sun, 22 Nov 2026 12:50:35 UTC",
+  "signing_key_fingerprint": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "inrelease_sha256": "e6ab14ba4a941fce81181fae54d70951bff765b742fb50932b86c9cb8445f97a",
+  "signed_index_path": "universe/binary-amd64/Packages",
+  "signed_index_sha256": "deea6669740ada38d8e1cc89cfb8a26553de0b30f4a548281c4d0f884f39cc0a",
+  "signed_index_size": 7311212,
+  "signed_index_storage": "provenance/pinned-qt/Packages.xz (locally compressed; signature validates uncompressed bytes)",
+  "packages": {
+    "libqt5concurrent5": {
+      "Package": "libqt5concurrent5",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5concurrent5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "36254",
+      "SHA256": "cc3535d4925022187903d6ce31a7ac542316f2ea90a8afba31c68e4c1762a46e",
+      "local_payload": "assets/pinned-qt/libqt5concurrent5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5concurrent5_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    },
+    "libqt5core5a": {
+      "Package": "libqt5core5a",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5core5a_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "2005522",
+      "SHA256": "0bcbdb0e6753d5a5340de8b6396294c20690618f7379206a3b61bd138064a102",
+      "local_payload": "assets/pinned-qt/libqt5core5a_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5core5a_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    },
+    "libqt5dbus5": {
+      "Package": "libqt5dbus5",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5dbus5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "222086",
+      "SHA256": "60e26e47c6d71a3895928ff1d904f54096c5ec2e17ea6e2738a6e76036164097",
+      "local_payload": "assets/pinned-qt/libqt5dbus5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5dbus5_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    },
+    "libqt5gui5": {
+      "Package": "libqt5gui5",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5gui5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "3721752",
+      "SHA256": "8198c2a7b3872edcd1f3b8829038e0dd1be73ba4a56753f7d38bb7ddab7ae248",
+      "local_payload": "assets/pinned-qt/libqt5gui5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5gui5_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    },
+    "libqt5network5": {
+      "Package": "libqt5network5",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5network5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "730608",
+      "SHA256": "7bb865e3d20fe33d4a57f3cefbf21c5ca56554b5253c69e3181f8ca6b4d83b09",
+      "local_payload": "assets/pinned-qt/libqt5network5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5network5_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    },
+    "libqt5printsupport5": {
+      "Package": "libqt5printsupport5",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5printsupport5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "214456",
+      "SHA256": "b3ce7558b589344b25996e0e670d3280a606755b36b6c710715240aeb084cf53",
+      "local_payload": "assets/pinned-qt/libqt5printsupport5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5printsupport5_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    },
+    "libqt5widgets5": {
+      "Package": "libqt5widgets5",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5widgets5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "2561196",
+      "SHA256": "ea808d2b290a0f26b540938673796ea293250175536b4bc6d6b4ec38b90a4c54",
+      "local_payload": "assets/pinned-qt/libqt5widgets5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5widgets5_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    },
+    "libqt5xml5": {
+      "Package": "libqt5xml5",
+      "Version": "5.15.3+dfsg-2ubuntu0.2",
+      "Architecture": "amd64",
+      "Filename": "pool/universe/q/qtbase-opensource-src/libqt5xml5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "Size": "124318",
+      "SHA256": "b4c2172591f315bc07b9018cabd92ef365844f4e179731b24ac29cbc92ff5424",
+      "local_payload": "assets/pinned-qt/libqt5xml5_5.15.3+dfsg-2ubuntu0.2_amd64.deb",
+      "ubuntu_url": "http://us-west-2.ec2.archive.ubuntu.com/ubuntu/pool/universe/q/qtbase-opensource-src/libqt5xml5_5.15.3+dfsg-2ubuntu0.2_amd64.deb"
+    }
+  }
+}

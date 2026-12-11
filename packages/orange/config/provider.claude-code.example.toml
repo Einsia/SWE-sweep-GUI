@@ -1,0 +1,8 @@
+# Anthropic Messages-compatible HTTPS service. Credentials stay in a key file.
+# This is the base URL before /v1/messages; a gateway path prefix is permitted.
+[anthropic]
+base_url = "https://api.anthropic.com"
+auth_mode = "api_key"
+# Use auth_mode = "auth_token" for a gateway requiring Bearer authorization.
+# For models that do not accept thinking / output_config fields:
+# disable_thinking = true

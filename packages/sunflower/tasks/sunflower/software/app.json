@@ -1,0 +1,12 @@
+{
+  "app": "sunflower",
+  "name": "Sunflower",
+  "entrypoint": "/opt/swe-gui/bin/sunflower",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "6cd3fa6fb7c1eb28bb81665a01115c44da377b6c",
+  "version": "0.6.64",
+  "runtime_archive_sha256": "a0b7d1c58d68dfd51afdfa0db470e57fcba5d385a073ca9cb391620f9eb20446",
+  "materials_archive_sha256": "0aefae9c759873e4b418105f81c40ed602efbc6ccbde3e3ebcba4dbf1a362e8d"
+}

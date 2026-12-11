@@ -1,0 +1,11 @@
+{
+  "app": "xarchiver",
+  "name": "Xarchiver",
+  "entrypoint": "/opt/swe-gui/bin/xarchiver",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "9ab29503a104d0f2ca07a5c7b8d9d8c8c43ce004",
+  "runtime_archive_sha256": "f8f1251732689b1eac19eb92a99a70b0af8a54b3b7677e77f42be476e248f14e",
+  "expected_binary_sha256": "80c74d799bcf307d8d11f7cde12c3448424d54f91bd10df665c0b7c622290300"
+}

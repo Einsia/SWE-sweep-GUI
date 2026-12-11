@@ -1,0 +1,14 @@
+{
+  "task_id": "klayout",
+  "reference_count": 15,
+  "paths": {
+    "reference_report": "reference/report.md",
+    "agent_system": "system.md",
+    "agent_instruction": "instruction.md",
+    "agent_report_template": "report_template.html",
+    "software": "software",
+    "manuals": "software/manuals.tar.gz",
+    "judge_prompt": "../../runtime/judge/prompt.md"
+  },
+  "evidence_included": false
+}

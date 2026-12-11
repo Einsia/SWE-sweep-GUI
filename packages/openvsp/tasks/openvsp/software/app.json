@@ -1,0 +1,18 @@
+{
+  "app": "openvsp",
+  "name": "OpenVSP",
+  "source_commit": "a894bc009622e6bc67e5b4b82c2a22b22b7b221b",
+  "version": "3.53.0",
+  "entrypoint": "/opt/swe-gui/bin/openvsp",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/fixed-runtime.tar.gz",
+  "runtime_archive_sha256": "a9b867a1739987c7c0a14c3a9ee69d40474cfaa93fd102cd0145c34bb9374878",
+  "vsp_binary_sha256": "11b32ac19a8eaf13eff0cb1ca4176a80a7acf5aa860002a17b6fdc87c9f74c55",
+  "source": {
+    "repo": "OpenVSP/OpenVSP",
+    "commit": "a894bc009622e6bc67e5b4b82c2a22b22b7b221b",
+    "runtime_provenance": "fixed source commit public runtime"
+  }
+}

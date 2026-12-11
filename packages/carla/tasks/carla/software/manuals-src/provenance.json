@@ -1,0 +1,10 @@
+{
+  "app": "carla",
+  "source_commit": "6157a6e85dd667db60d2eea29b253cbacbf1d3e7",
+  "source": "package guide for pinned source",
+  "entries": {
+    "linux-README": "upstream source README",
+    "workflow.md": "package workflow guide",
+    "operations.md": "package operating guide"
+  }
+}

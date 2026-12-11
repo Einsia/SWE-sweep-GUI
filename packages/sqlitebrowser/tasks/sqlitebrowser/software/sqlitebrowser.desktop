@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=DB Browser for SQLite
+Comment=Edit SQLite databases
+Exec=/opt/swe-gui/bin/sqlitebrowser %f
+Icon=/opt/swe-gui/apps/sqlitebrowser/share/icons/hicolor/256x256/apps/sqlitebrowser.png
+Terminal=false
+Type=Application
+Categories=Development;Utility;Database;
+MimeType=application/vnd.db4s-project+xml;application/sqlitebrowser;application/x-sqlitebrowser;application/vnd.sqlite3;application/geopackage+sqlite3;application/x-sqlite2;application/x-sqlite3;text/csv;
+StartupWMClass=sqlitebrowser

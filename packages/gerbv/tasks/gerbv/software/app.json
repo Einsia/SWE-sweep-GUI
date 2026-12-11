@@ -1,0 +1,14 @@
+{
+  "app": "gerbv",
+  "name": "Gerbv",
+  "source_commit": "16af535a6b3c8112d415cfaa2ac926de907581d5",
+  "entrypoint": "/opt/swe-gui/bin/gerbv",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "build_basis": "Selected repair-build recipe: CMake 3.28.4, Ninja, Release, install RPATH $ORIGIN/../lib on Ubuntu 22.04 x86_64",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-linux-x86_64.tar.gz",
+  "runtime_archive_sha256": "5dc4b64c3e69af05745434a888234ab3a6ae46a9d7c90b816de7e335f3e29aae",
+  "binary_sha256": "acbe6f5823d8a86e4956ec4533cb19fef5c721d58f201d297ace6969ed625f43"
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "app": "ilastik",
+  "source_commit": "2edff03909280350d1f8810599a2c2049428c668",
+  "volumina_commit": "15e9d32571a47a0f7438944d1f7f912db36a9658",
+  "runtime_archive_sha256": "ec41794d71fd65c802f1ceeb0e601f399bd65e07b0f1ab6f7c6e7b917031ccc4",
+  "dependency_lock_sha256": "da836dd6356fb8482746c4841177aeaa0a71fd16d77d939d3921e31d5311c701",
+  "installed_artifacts": [
+    {
+      "path": "/opt/swe-gui/app/env/bin/python",
+      "sha256": "53f0f1583bdd32cd2fe4347d9be9b1b378f6673e91ec3d3e235dd1af129983d6"
+    },
+    {
+      "path": "/opt/swe-gui/app/env/lib/python3.11/site-packages/ilastik/__main__.py",
+      "sha256": "87f2b0b59be7c86f5c352e2f2c1206337167d7fd87a6fa70ffcb3175010804c3"
+    },
+    {
+      "path": "/opt/swe-gui/app/env/lib/python3.11/site-packages/ilastik/applets/featureSelection/opFeatureSelection.py",
+      "sha256": "ce490f11d13ad9343d2eaf8d11d8ba7c3473eb9f9dd53f26d2551aebe5434bcd"
+    }
+  ],
+  "compatibility_dependency": {
+    "source_commit": "c55b08415b4bdbb526f58c747cdc5d7b9bedfeb7",
+    "source_archive_sha256": "c4f511dc7a4ec67c133ba68b626fd691cb0193cf433b689463cabb52d95f40d0",
+    "wheel_sha256": "d9227a80498fde144499807283f9b662c209f63086dfb1ee7e9be7c3530e2694",
+    "method": "Pure Python files and declared plugin data copied byte-for-byte from the existing pinned compatibility archive; no source/build backend executed.",
+    "application_source_modified": false
+  },
+  "ordinary_materials": {
+    "pc.ilp": "127a5106da1b8d6dda579df0dca3d48750a01746dd1752cc676d5d814b39588f",
+    "2d_cells_apoptotic_1channel.png": "6ba57dfdb1bfa35e805bf3fa88e0c297e5a1f4d7304caaf933041f319043236a"
+  }
+}

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b65npbqu13jg6"]
+
+[ext_resource type="Script" uid="uid://c0xwnb6v2knm6" path="res://csg_sphere_3d.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node3D" unique_id=545185868]
+
+[node name="InvisibleOriginal" type="CSGSphere3D" parent="." unique_id=2071162698]
+script = ExtResource("1_ig7tw")
+
+[node name="Trail3D" type="Trail3D" parent="InvisibleOriginal" unique_id=2068217755]
+custom_aabb = AABB(-0.3, -0.3, -0.3, 0.6, 0.6, 0.6)
+limit_mode = 1
+max_length = 3.0
+
+[node name="ScaledDuplicate" type="CSGSphere3D" parent="." unique_id=998232916]
+visible = false
+transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, 0, 0, 0)
+script = ExtResource("1_ig7tw")
+
+[node name="Trail3D2" type="Trail3D" parent="ScaledDuplicate" unique_id=208755743]
+custom_aabb = AABB(-0.3, -0.3, -0.3, 0.6, 0.6, 0.6)
+limit_mode = 1
+max_length = 3.0
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2087456287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.075053)

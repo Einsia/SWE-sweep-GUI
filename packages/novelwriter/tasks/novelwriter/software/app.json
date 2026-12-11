@@ -1,0 +1,15 @@
+{
+  "app": "novelwriter",
+  "name": "novelWriter",
+  "source_commit": "1f81dabef4dc1214057b4d9fcb604bd8fa5c59b0",
+  "entrypoint": "/opt/swe-gui/bin/novelwriter",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "055fb7d010fdab6225b9999eb4bc98e195f9c3940fb34ab6926bf70bad635904",
+  "runtime_provenance": "provenance/runtime.json",
+  "version": "26.3b1",
+  "network_required": true
+}

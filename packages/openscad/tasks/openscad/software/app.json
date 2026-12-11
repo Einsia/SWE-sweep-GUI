@@ -1,0 +1,13 @@
+{
+  "app": "openscad",
+  "name": "OpenSCAD",
+  "entrypoint": "/opt/swe-gui/bin/openscad",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "bf28796bd10dfef69026e6e5c79fe7b993d531b1",
+  "version": "OpenSCAD 2026.11.17",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "a5acae2c83100bd7be212becf483366a4b4bc2617b0da4544b54f1023ce66752",
+  "binary_sha256": "45cfa342376042a0278a9b5b881d2e2f6f7e108fad4f41f2d67f8305701d2f33"
+}

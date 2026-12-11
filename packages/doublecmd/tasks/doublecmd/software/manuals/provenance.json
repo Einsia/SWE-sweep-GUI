@@ -1,0 +1,11 @@
+{
+  "application": "Double Commander",
+  "application_commit": "9c6ba82b55005ef32f54080bd7f7173a69651aba",
+  "documentation_revision": "English copy and move manual",
+  "source": "upstream documentation snapshot",
+  "chapter": "doc/en/copymove.html",
+  "limitations": [
+    "The English chapter is partial and independently versioned from the application.",
+    "Cross-chapter links are incomplete."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "app": "muse",
+  "name": "MusE Sequencer",
+  "source_commit": "8d1030d2fe2c57eae4d6316e79d86d4a147778e6",
+  "version": "4.3.0",
+  "entrypoint": "/opt/swe-gui/bin/muse",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "94fedd4c3eb8556c548e74f9f74dc73a5114766c8e055c8d60a1ebc2b1459043",
+  "observed_enabled_archive": "assets/observed-enabled-bundle.tar.gz",
+  "observed_enabled_archive_sha256": "b7bb51dc233b5718d5baef8cd28b454501fe30904c7fec0d9af69e8f37d09481",
+  "build_source": "bundled build",
+  "runtime_configuration": "Ubuntu 22.04.3 x86_64, Xorg, Qt 5.15.3; base FluidSynth/LV2/DSSI disabled"
+}

@@ -1,0 +1,12 @@
+{
+  "app": "cqeditor",
+  "name": "CQ-editor",
+  "source_commit": "06648c3f17a1ea74af3f757a5d4a62bbfd0ebb6b",
+  "entrypoint": "/opt/swe-gui/bin/cqeditor",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_bundle_sha256": "239d4ae19287b024d995b76979bc0a255dab320ca891fa0478924f6fbbd54aac",
+  "expected_version": "0.8.dev0",
+  "platform": "Ubuntu 22.04 x86_64, Xorg"
+}

@@ -1,0 +1,10 @@
+{
+  "app": "darktable",
+  "entrypoint": "/opt/swe-gui/bin/darktable",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "03eff7533cec65d96d755ee6832cdf53013d4937",
+  "runtime_archive_sha256": "c8190f4e73589ef0a7deb0fb2887656e705d0aea9d8aead86993f7b23572753b",
+  "binary_sha256": "d21d12883852624e57b297038b0d0442b86da0a6a9fe468f5b1ce5811650804d"
+}

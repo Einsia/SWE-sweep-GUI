@@ -1,0 +1,7 @@
+{
+  "software": "KLayout",
+  "source": "README-source.md is the upstream project README; QUICKSTART.md is a package desktop guide",
+  "revision": "ddb72b41085d8cd203d9a21e8c08f4828e309e8e",
+  "completeness": "Project README and short task-authored desktop guide; full GUI/API manual not archived",
+  "observed_version": "0.30.12"
+}

@@ -1,0 +1,10 @@
+{
+  "app": "retext",
+  "source_commit": "171426dcbcbdbaca7b9ef406b77ebcd2fbd9e2e1",
+  "revision": "171426dcbcbdbaca7b9ef406b77ebcd2fbd9e2e1",
+  "documents": [
+    {"path": "project-README.md", "source": "ReText repository README.md at selected commit"},
+    {"path": "configuration.md", "source": "ReText repository configuration.md at selected commit"}
+  ],
+  "limitations": ["Partial offline reference; full Wiki is not bundled."]
+}

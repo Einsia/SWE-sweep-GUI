@@ -1,0 +1,13 @@
+{
+  "app": "qownnotes",
+  "name": "QOwnNotes",
+  "entrypoint": "/opt/swe-gui/bin/qownnotes",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "a3e5effab39c776a22d39015c058e60cea710629",
+  "version": "26.10.14",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "785335507a8ae4420ca9acf0ec3f1de2242eabedb8211b31784a6899da905ef9",
+  "binary_sha256": "d3f684e6daa4fcd7affafad2cdf6fdf9b36a5a4b82cc5842ca48b1c098c51284"
+}

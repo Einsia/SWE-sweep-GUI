@@ -1,0 +1,7 @@
+NAPS2 quick reference for the selected source revision
+
+Use Import to add existing image or PDF pages. Arrange the pages in the
+main window, then save them as a PDF or export them as images. The sample
+image is an ordinary page for import and inspection without a scanner.
+
+This author-written quick reference is incomplete.

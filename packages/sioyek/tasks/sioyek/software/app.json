@@ -1,0 +1,17 @@
+{
+  "app": "sioyek",
+  "entrypoint": "/opt/swe-gui/bin/sioyek",
+  "install_script": "install.sh",
+  "source_commit": "0e50b31b8f641e39c8dfd345222b2e410de454c3",
+  "source_archive_sha256": "e760dea93a0e1e4dc6fac57dd97d063b2a6e064f737c2f8cb5b01cfae791a289",
+  "mupdf_commit": "b605215666105cb401648a4fac507d2c2c895dea",
+  "zlib_commit": "21767c654d31d2dccdde4330529775c6c5fd5389",
+  "qt_version": "6.7.2",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "install_mode": "bundled_prebuilt_runtime",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "67af33cee2b6ec80837c3a559a44b69b014d1e78d111ce31d29a12adef3381ae",
+  "runtime_provenance": "runtime-provenance.json",
+  "binary_sha256": "9b82c24cafa79f02d6bbf5937064024aee9e08befe17f2e785524a09d0e9233b"
+}

@@ -1,0 +1,13 @@
+{
+  "app": "texworks",
+  "name": "TeXworks",
+  "entrypoint": "/opt/swe-gui/bin/texworks",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "eb727aa73d94084ab0f172643dad586da8ada983",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "8087d1c8c471c80a2c37722a3e93da5cf90ecc379bea56386770fd9fb60e499a",
+  "binary_sha256": "8058a1a30f2c4c5bb2175f7435be27f30e9ad3912bc6c880ba9b25e6dffe92ef",
+  "version": "0.7 (personal)"
+}

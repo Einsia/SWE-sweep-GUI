@@ -1,0 +1,13 @@
+[Unit]
+Description=Attach the disposable Timeshift snapshot target
+After=local-fs.target
+Before=display-manager.service
+RequiresMountsFor=/opt/swe-gui /var/lib/swe-gui/timeshift
+
+[Service]
+Type=oneshot
+ExecStart=/opt/swe-gui/apps/timeshift/ensure-device.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

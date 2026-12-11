@@ -1,0 +1,13 @@
+GanttProject quick reference (incomplete)
+=========================================
+
+Open a plan with File > Open, or create one with File > New. The task table
+lists work items alongside the Gantt chart. Use the New Task command to add a
+task, then edit its name, dates and duration in the task properties. Drag a
+task in the chart to adjust its schedule. Save the plan with File > Save.
+
+The supplied sample.gan is an ordinary project plan with tasks, milestones,
+resources and dependencies. Open it to inspect the task hierarchy and switch
+between the Gantt and resource views.
+
+This is a short usage reference, not a complete GanttProject manual.

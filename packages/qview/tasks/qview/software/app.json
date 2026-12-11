@@ -1,0 +1,16 @@
+{
+  "app": "qview",
+  "name": "qView",
+  "source_commit": "1055d7ddc145fa465c110f9d884740750cef43b1",
+  "entrypoint": "/opt/swe-gui/bin/qview",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "version": "7.0",
+  "build": "Ubuntu 22.04 x86_64, Qt 5.15.3, CMake Release",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "b56d35aa58e4138d76ba027b53f833e48f5bb7ee07fe0645f51938715f5cd9fb",
+  "binary_sha256": "ebbb56c36989471672ef0f2d8501ac438b32915154858e2ed1daf467482e02e5",
+  "runtime_dependencies_source": "Ubuntu 22.04 apt repositories"
+}

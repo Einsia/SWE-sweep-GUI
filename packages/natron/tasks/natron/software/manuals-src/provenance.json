@@ -1,0 +1,7 @@
+{
+  "software": "Natron",
+  "revision": "f605382aa1daa41af761fadbbdb68f9b65ad9554",
+  "source": "Documentation/source/plugins/fr.inria.built-in.Roto.rst in selected Natron source tree",
+  "coverage": "Roto node reference only",
+  "limitation": "This is a partial offline manual snapshot."
+}

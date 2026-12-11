@@ -1,0 +1,13 @@
+{
+  "app": "scribus",
+  "name": "Scribus",
+  "entrypoint": "/opt/swe-gui/bin/scribus",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "29a55b66a3a262a28713b9c734ae71a4bb20d533",
+  "version": "1.7.4.svn",
+  "build_mode": "selected fixed-pin source-build runtime bundle",
+  "runtime_archive_sha256": "4181bb0122db5b04895bfd10eb1d2702bb8c9deac642920b6b10a32d3468c5af",
+  "binary_sha256": "7357f77f8fcf31589538a063aa4de7e87824b3b5e3d807459cbace5aed74e897"
+}

@@ -1,0 +1,13 @@
+{
+  "app": "nemo",
+  "name": "Nemo",
+  "entrypoint": "/opt/swe-gui/bin/nemo",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "390db04056b9add0638378af7af9498ce805996f",
+  "version": "6.8.3",
+  "runtime_archive_sha256": "6eb1609ad15d6049444ddee79d0728a7b29eeb5644a6be333bb6bd94e468b5ad",
+  "binary_sha256": "71a7b63d8ff37dea9ade8c7ebcede23720901195f6d25f7b586381b67506bb5c",
+  "target_os": "Ubuntu 22.04 x86_64"
+}

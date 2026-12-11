@@ -1,0 +1,13 @@
+polkit.addRule(function(action, subject) {
+    if (subject.user !== "qa") {
+        return;
+    }
+    if (action.id.indexOf("org.freedesktop.NetworkManager.") === 0 ||
+        action.id.indexOf("org.fedoraproject.FirewallD1.") === 0 ||
+        action.id.indexOf("org.freedesktop.firewall.") === 0 ||
+        action.id === "org.freedesktop.systemd1.manage-units" ||
+        action.id === "org.freedesktop.systemd1.manage-unit-files" ||
+        action.id === "org.freedesktop.systemd1.reload-daemon") {
+        return polkit.Result.NO;
+    }
+});

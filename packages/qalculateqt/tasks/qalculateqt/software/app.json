@@ -1,0 +1,13 @@
+{
+  "app": "qalculateqt",
+  "name": "Qalculate Qt",
+  "entrypoint": "/opt/swe-gui/bin/qalculateqt",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "46a979c19cd4892ca4c060ef5f98a142430966ce",
+  "version": "5.3.0",
+  "libqalculate_version": "5.2.0",
+  "runtime_bundle_sha256": "c66debfbbe7975e9fcc31514d00bbf6c4c1debd5ec9246650a26480fcb146bb2",
+  "binary_sha256": "29a509905c59bbfdd9ab63fecbfed4003af8d4318f0bc7fa4b850793ada1c49d"
+}

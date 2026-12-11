@@ -1,0 +1,12 @@
+{
+  "app": "sirikali",
+  "name": "SiriKali",
+  "entrypoint": "/opt/swe-gui/bin/sirikali",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "ef486c909da22b80048c0975b06b73611ebe5496",
+  "version": "1.8.6",
+  "runtime_archive_sha256": "8ad0e3aeefef23d334346d78470e5990f270ecdf396a5b56bebf850dcbebce85",
+  "binary_sha256": "56da2ce8d066b43851db38688e2db680d632ecb507ee9fd1196dcdf02c38e78c"
+}

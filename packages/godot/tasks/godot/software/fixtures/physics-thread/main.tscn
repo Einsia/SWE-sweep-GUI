@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://chtmd1runcd00"]
+
+[ext_resource type="Script" uid="uid://dnk30iwdx6uie" path="res://main.gd" id="1_ig7tw"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7dm0k"]
+
+[node name="Root" type="Node3D" unique_id=870357034]
+script = ExtResource("1_ig7tw")
+
+[node name="Body" type="RigidBody3D" parent="." unique_id=1639297562]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1040101953]
+shape = SubResource("SphereShape3D_7dm0k")

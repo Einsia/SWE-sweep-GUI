@@ -1,0 +1,11 @@
+{
+  "app": "nomacs",
+  "entrypoint": "/opt/swe-gui/bin/nomacs",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "206fd116c47de916d93b4aeadc246643e0982340",
+  "version": "Image Lounge 3.23.4",
+  "runtime_archive_sha256": "fe1612ffa195ed4fb539d2320231a863d80582149b2198ea5163e5c8b3c1fbff",
+  "binary_sha256": "accb532fdf07aaf56239c4894dcc1c4914aa63a352051c2fd1e3fa2d80ee56ea"
+}

@@ -1,0 +1,10 @@
+{
+  "app": "fsearch",
+  "name": "FSearch",
+  "source_commit": "4ac34625b921187e685a9da3dcb0a67e8b3cbe08",
+  "entrypoint": "/opt/swe-gui/bin/fsearch",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "version": "0.3"
+}

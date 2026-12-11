@@ -1,0 +1,20 @@
+{
+  "app": "featherpad",
+  "name": "FeatherPad",
+  "entrypoint": "/opt/swe-gui/bin/featherpad",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "e8fd9e5672869e318972f89ba0813006fee77383",
+  "source_archive_sha256": "7195d214d498a283cdd8c3d7d56abaa1081909cbe651950134f5f7309f8bc6c2",
+  "version": "1.6.3",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-e8fd9e5.tar.gz",
+  "runtime_archive_sha256": "50b9eb1f1c11625272519342c44d8289185e454b7b474ef99337cc9f6e2d5a47",
+  "runtime_provenance": "provenance/runtime.json",
+  "remaining_source_builds": [],
+  "dependency_note": "Application and Qt 6 input plugin are precompiled. Installation requires only pinned Ubuntu runtime packages and copies the payloads; no compiler, CMake, qmake or SDK is required.",
+  "auxiliary_build_required": false,
+  "plugin_asset": "assets/libfcitx5platforminputcontextplugin.so",
+  "plugin_sha256": "b45df25acf81d34a1bc2669cc7986c22986a72cc06749316657dc2367502adf9"
+}

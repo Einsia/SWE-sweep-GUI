@@ -1,0 +1,13 @@
+{
+  "app": "focuswriter",
+  "name": "FocusWriter",
+  "version": "1.9.0",
+  "source_commit": "a9c49541f93eaac6d3d6958aeb29b412c7523a32",
+  "entrypoint": "/opt/swe-gui/bin/focuswriter",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "6611d70993ee6353f627d3a4f146c7a9787167cc7f6dcff0eda22349835999be",
+  "binary_sha256": "22500327b14ce12218452eefc6f914bc489fc218f24487119d45cb2fe2f564ba"
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "swe-sweep-gui-runtime-payload-1",
+  "app": "slicer",
+  "source_commit": "feb57a512b51d7eec11a1edb46e00897528e7aa9",
+  "runtime_archive": "assets/slicer-runtime.tar.gz",
+  "runtime_archive_sha256": "7b6bd5834d4ecc169c65adde92a93c243d10b46bc95df52d55231bdcc76a5392",
+  "runtime_archive_bytes": 386857355,
+  "build_environment": "Ubuntu 22.04 x86_64, official SuperBuild Release",
+  "version": "5.13.0-2026-11-04",
+  "binary_sha256": "9f7e1b117ef707811a107a67f3eef7ddcef9b43c419189cf6c9a7a8864ffee47",
+  "launcher_sha256": "4ae4a2ce8a2221e0b8a2e9047fbac1d698352df39f5159ce7b322d800085b6ef"
+}

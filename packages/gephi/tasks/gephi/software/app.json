@@ -1,0 +1,11 @@
+{
+  "app": "gephi",
+  "name": "Gephi",
+  "entrypoint": "/opt/swe-gui/bin/gephi",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "f126e99c90a934f43087b47da4e2fb99e402faf2",
+  "version": "0.11.3-SNAPSHOT",
+  "runtime_archive_sha256": "2fd57655dc043d6dd89ffb3b88413b713cc056b970b1ef380e102bb785f07ea8"
+}

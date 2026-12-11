@@ -1,0 +1,11 @@
+{
+  "app": "texstudio",
+  "name": "TeXstudio",
+  "source_commit": "29e4e86698219bed7552e3b72fb4d9391e8a4779",
+  "version": "TeXstudio 4.9.8 (0.0.0++)",
+  "entrypoint": "/opt/swe-gui/bin/texstudio",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/fixed-runtime.tar.gz"
+}

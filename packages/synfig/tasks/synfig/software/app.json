@@ -1,0 +1,17 @@
+{
+  "app": "synfig",
+  "entrypoint": "/opt/swe-gui/bin/synfig",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "751779eedc3ec18c47e4d2d9f0265b86d3e45afd",
+  "source_url": "https://github.com/synfig/synfig",
+  "build_system": "prebuilt CMake/Ninja Release",
+  "target_gui": "synfigstudio",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_sha256": "933721bd8c440cb999d10cf54457c761bf3592b4fb318929314b00bf65cd56ba",
+  "gui_binary_sha256": "880635907a8f94d043c9ee531454b74514d393b5648690778e2156a73e6cda1d",
+  "runtime_install_prefix": "/opt/swe-gui/app",
+  "runtime_provenance": "runtime-provenance.json"
+}

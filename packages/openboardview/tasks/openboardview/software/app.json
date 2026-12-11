@@ -1,0 +1,13 @@
+{
+  "app": "openboardview",
+  "name": "OpenBoardView",
+  "entrypoint": "/opt/swe-gui/bin/openboardview",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "3bb464e879da454d12385f6bcb09f13787e9e39f",
+  "version": "9.95.2",
+  "runtime_asset": "assets/public-runtime-bundle.tar.gz",
+  "runtime_asset_sha256": "3aeb6d2b8b280e772e1d44a8f9a3d96ce84c3e73b9ffa64c932fe6022df6a95c",
+  "binary_sha256": "4ee60b033550cf400f480676f2fc4c935176f2280f9f4020db135224c21e628a"
+}

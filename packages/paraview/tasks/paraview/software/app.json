@@ -1,0 +1,11 @@
+{
+  "app": "paraview",
+  "name": "ParaView",
+  "entrypoint": "/opt/swe-gui/bin/paraview",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "dab9405d4862f6d35958fc906e76ab47cc4db214",
+  "runtime_archive_sha256": "81ce1f9d9830016cbf05c46831d5fba9be30e4bf538f5223aea5c7dc096583d6",
+  "version": "6.2.20260928"
+}

@@ -1,0 +1,2 @@
+# Runtime assets are downloaded from Hugging Face and excluded by .gitignore.
+# This code checkout does not require Git LFS.

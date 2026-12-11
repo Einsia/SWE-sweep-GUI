@@ -1,0 +1,10 @@
+{
+  "region": "us-west-2",
+  "source_ami": "ami-REPLACE_WITH_EXACT_CANONICAL_UBUNTU_2204_X86_64_AMI",
+  "subnet_id": "subnet-REPLACE",
+  "security_group_id": "sg-REPLACE",
+  "key_name": "existing-ec2-keypair-name",
+  "ssh_private_key": "/absolute/path/to/private-key.pem",
+  "ssh_host": "private",
+  "instance_type": "t3.2xlarge"
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "app": "napari",
+  "source_commit": "26e0edadd41d2b4ae6eaebcb041a58ab964ae39c",
+  "runtime_archive_sha256": "e6e49fb8267cccb26d55bf7e9987046723d031020b83547cced8c88fb1857614",
+  "dependency_manifest_sha256": "ff73200b0127edb0e27bb3a56150fd9bf82257520dcbcdf4740e36159e259d6a",
+  "installed_artifacts": [
+    {
+      "path": "/opt/swe-gui/app/venv/bin/napari",
+      "sha256": "dee36f798f4df0181866c4b63d89ae89944d83e0252a9fe6ed57dc559f60d1da"
+    },
+    {
+      "path": "/opt/swe-gui/app/venv/lib/python3.12/site-packages/napari/__init__.py",
+      "sha256": "450a47e7b594799359a6efab1dd899ddcf9963d72381c635f3ecd45afcb1f8e2"
+    }
+  ]
+}

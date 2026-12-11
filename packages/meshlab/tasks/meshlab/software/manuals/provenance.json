@@ -1,0 +1,7 @@
+{
+  "app": "meshlab",
+  "source_commit": "af818f4ac74401eea19f1af7b8ad3ef315311033",
+  "source": "package guide for pinned source",
+  "revision": "fixed source checkout at assigned pin",
+  "limitations": "Project documentation snapshot; incomplete GUI filter coverage."
+}

@@ -1,0 +1,11 @@
+{
+  "app": "rawtherapee",
+  "name": "RawTherapee",
+  "source_commit": "5f486d3678b34c74ba0c63571c17babe20935019",
+  "entrypoint": "/opt/swe-gui/bin/rawtherapee",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "build_method": "verified fixed-pin public runtime bundle",
+  "runtime_archive_sha256": "dd82e25eec586164bd000946171e94c6629ee7101e1907f26785d29610f08b64"
+}

@@ -1,0 +1,11 @@
+{
+  "software": "ImageJ",
+  "revision": "5a2d47f3443d0f6e2e132c7907432c18baeb9319",
+  "source": "public documentation from fixed source commit",
+  "source_archive_sha256": "3a67eddf4777b04c3dc5c334a98855e05059ede4a8aa645c1404ca8a895cf23e",
+  "files": [
+    "functions.html",
+    "LICENSE.txt"
+  ],
+  "limitations": "Partial macro function reference; no full GUI manual"
+}

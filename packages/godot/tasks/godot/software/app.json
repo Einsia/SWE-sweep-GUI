@@ -1,0 +1,11 @@
+{
+  "app": "godot",
+  "name": "Godot Engine",
+  "entrypoint": "/opt/swe-gui/bin/godot",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "b7666f8f69de15e8af8a56e55d0ff2853a67ff86",
+  "binary_sha256": "590fb2d57cef25b61fb9d2892ae599842b4b80b6b0a766eef770824b7b62d67c",
+  "observed_version": "4.8.beta.custom_build.b7666f8f6"
+}

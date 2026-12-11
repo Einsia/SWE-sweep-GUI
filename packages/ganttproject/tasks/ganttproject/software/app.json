@@ -1,0 +1,18 @@
+{
+  "app": "ganttproject",
+  "name": "GanttProject",
+  "source_commit": "522cbe9b1519c118ded5d5c18711c7b46cffbb67",
+  "version": "3.4.3396",
+  "entrypoint": "/opt/swe-gui/bin/ganttproject",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "sample_project": "assets/sample.gan",
+  "loopback_ipc": {
+    "tcp_ports": [
+      8899
+    ],
+    "purpose": "Local WebDAV input fixtures"
+  }
+}

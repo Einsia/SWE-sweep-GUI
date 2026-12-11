@@ -1,0 +1,13 @@
+{
+  "app": "vcvrack",
+  "name": "VCV Rack Free",
+  "entrypoint": "/opt/swe-gui/bin/vcvrack",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "0a805b5399ffaa825cebcebf8e0d99e70d1c4042",
+  "version": "2.6.4-21-g0a805b53",
+  "runtime_bundle_sha256": "4950774193179181eb12ba99c657608e75dcf408c441c3a52dd482e3317bbb11",
+  "binary_sha256": "19e6ff34c0b74317142971878e3c750267222fe74b4e2c8414b517953e473238",
+  "fundamental_plugin_sha256": "e1e970fd10c4f217293553daa1177616348d5af25ce27f313de9ce4d79dcd9d5"
+}

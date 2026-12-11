@@ -1,0 +1,12 @@
+{
+  "app": "sqlectron",
+  "name": "SQLectron",
+  "source_commit": "5893714299c1e91aae0185f965223d80377558e9",
+  "version": "1.39.0",
+  "entrypoint": "/opt/swe-gui/bin/sqlectron",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/fixed-runtime.tar.gz",
+  "ordinary_input": "assets/sample-database.bin"
+}

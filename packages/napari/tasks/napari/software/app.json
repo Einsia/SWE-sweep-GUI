@@ -1,0 +1,18 @@
+{
+  "app": "napari",
+  "name": "napari",
+  "source_commit": "26e0edadd41d2b4ae6eaebcb041a58ab964ae39c",
+  "source_archive_sha256": "d5bb8c406abb34aaffa8196e8d1f87d819d5302ab2228f6e595329f1a30022bd",
+  "entrypoint": "/opt/swe-gui/bin/napari",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "e6e49fb8267cccb26d55bf7e9987046723d031020b83547cced8c88fb1857614",
+  "runtime_prefix": "/opt/swe-gui/app",
+  "runtime_install_network_requirements": [
+    "Ubuntu apt runtime libraries and python3-pip",
+    "Pinned optional Zarr overlay dependencies from configured Python package index"
+  ]
+}

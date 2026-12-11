@@ -1,0 +1,17 @@
+{
+  "source_commit": "8d1030d2fe2c57eae4d6316e79d86d4a147778e6",
+  "files": [
+    {
+      "path": "documentation.pdf",
+      "source": "selected source tree src/doc/pdf/documentation.pdf via public-materials.tar.gz",
+      "revision": "original MusE 2 manual, 2013",
+      "limitation": "Older than pinned MusE 4.3.0 interface"
+    },
+    {
+      "path": "workflow.md",
+      "source": "package workflow guide",
+      "revision": "fixed source commit",
+      "limitation": "Incomplete workflow guide"
+    }
+  ]
+}

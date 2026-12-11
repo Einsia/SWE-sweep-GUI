@@ -1,0 +1,11 @@
+{
+  "software": "Logseq",
+  "source_commit": "e25a41abd746f21337df34fb6e9dadecc4b790f4",
+  "origin": "official Logseq documentation snapshot",
+  "snapshot": "SNAPSHOT.json",
+  "limitations": [
+    "Official pages precede the packaged application commit by 11 days.",
+    "The page creation page calls the current Create Page control New Page.",
+    "This is a partial offline documentation set."
+  ]
+}

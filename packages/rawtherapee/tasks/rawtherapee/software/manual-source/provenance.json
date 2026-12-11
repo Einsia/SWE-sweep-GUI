@@ -1,0 +1,13 @@
+{
+  "app": "rawtherapee",
+  "software_commit": "5f486d3678b34c74ba0c63571c17babe20935019",
+  "manual_source": "RawTherapee/RawPedia",
+  "manual_revision": "e6f1e343b9d3057e5c02e6f91a7abda458a61760",
+  "revision_date_utc": "2026-10-03T22:08:02Z",
+  "scope": "Three English RawPedia pages and a package workflow guide",
+  "limitations": [
+    "The manual predates the selected software commit by two days.",
+    "Linked pages and images are not included; this is an incomplete offline manual."
+  ],
+  "original_provenance": "PROVENANCE.json"
+}

@@ -1,0 +1,11 @@
+{
+  "app": "appflowy",
+  "name": "AppFlowy",
+  "source_commit": "8d0d968e9b37e35b17fb661fa8ed294a08de6d66",
+  "entrypoint": "/opt/swe-gui/bin/appflowy",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive_sha256": "47f5a39ea59c48828948aec15cbeeba963a8b89cdb6a25c6e2f2a679ee08e617",
+  "runtime_executable_sha256": "d62d5d11b02cb8e7f5f79dced783894bb956790faf8063c7a95a9f8043b0c76a"
+}

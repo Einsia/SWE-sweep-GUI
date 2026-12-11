@@ -1,0 +1,8 @@
+{
+  "software": "Mousepad",
+  "source_commit": "a42ae98d10a0d26bdaff6481ac143e32784445b7",
+  "manual_revision": "package offline workflow note",
+  "source": "package guide for pinned source",
+  "additional_basis": "The fixed runtime appdata identifies Mousepad as a plain text editor.",
+  "limitation": "Task-authored orientation, not an upstream manual or a contract for unlisted workflows."
+}

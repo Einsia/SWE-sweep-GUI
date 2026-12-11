@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE CARLA-PROJECT>
+<CARLA-PROJECT VERSION='2.0'>
+ <Plugin>
+  <Info>
+   <Type>INTERNAL</Type>
+   <Name>QA Tone</Name>
+   <Label>audiofile</Label>
+  </Info>
+  <Data>
+   <Active>Yes</Active>
+   <CustomData>
+    <Type>http://kxstudio.sf.net/ns/carla/string</Type>
+    <Key>file</Key>
+    <Value>/opt/swe-gui/materials/tone.wav</Value>
+   </CustomData>
+  </Data>
+ </Plugin>
+</CARLA-PROJECT>

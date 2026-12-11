@@ -1,0 +1,6 @@
+{
+  "source": "openjump-gis/openjump docs/manuals-en/JUMP User Guide.pdf",
+  "revision": "3270477871b65312ddd81b06d64057747f4f8c28",
+  "sha256": "ef3cbcab0ffb189a3dc7fa0de000b8208312602c203502cc12d31d4a6fdf2a2f",
+  "coverage": "Legacy JUMP user guide; newer OpenJUMP features are incompletely documented."
+}

@@ -1,0 +1,13 @@
+{
+  "app": "mousepad",
+  "name": "Mousepad",
+  "entrypoint": "/opt/swe-gui/bin/mousepad",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "a42ae98d10a0d26bdaff6481ac143e32784445b7",
+  "runtime_archive_sha256": "1fedcd1ff94729951815ebee51df5838e40617f6efc9df1d7fffd20df22f708c",
+  "binary_sha256": "0626540176d582d321fec00f90132302e56d5b7a5092c3a538eacaa7e8793430",
+  "build_identity": "fixed source commit runtime",
+  "version": "0.7.0-dev-a42ae98"
+}

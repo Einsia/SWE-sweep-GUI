@@ -1,0 +1,14 @@
+{
+  "app": "zotero",
+  "name": "Zotero",
+  "source_commit": "620d1b96b91d2bba69feeefb6f1bdfcf4b67adf3",
+  "entrypoint": "/opt/swe-gui/bin/zotero",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_bundle": "assets/runtime-bundle.tar.gz",
+  "runtime_bundle_sha256": "d7072f38259a1eddccb3c3144c08793aaa8bc9c5360973288fa460892c32af79",
+  "executable_sha256": "606b986cb850244f38e4847024f367c3f4748e7b2971d298b771613b21acbb18",
+  "version": "8.0.SOURCE.620d1b9",
+  "build_id": "20261117111644"
+}

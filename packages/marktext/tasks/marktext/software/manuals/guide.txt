@@ -1,0 +1,7 @@
+MarkText quick reference (incomplete)
+=====================================
+
+Open a Markdown file through File > Open or by passing its path when starting
+MarkText. Edit the document in the main pane and use Ctrl+S to save it.
+
+This is a short usage reference, not a complete MarkText manual.

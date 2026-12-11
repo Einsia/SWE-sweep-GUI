@@ -1,0 +1,12 @@
+{
+  "app": "xfce4taskmanager",
+  "name": "Xfce Task Manager",
+  "source_commit": "cd447f3d14056fef94d780d927f3ca179d1c5c95",
+  "version": "1.6.0-dev",
+  "entrypoint": "/opt/swe-gui/bin/xfce4taskmanager",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive_sha256": "ec4f30553d8b0478f6a4f2f090ea40ce2100df18f1fba45ef53e5a292a9b20b7",
+  "binary_sha256": "0e576e8708dea4ae6ec8277f4e7a67c4bcabc44f30e2730519deadccf6c6466c"
+}

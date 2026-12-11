@@ -1,0 +1,12 @@
+{
+  "app": "qupath",
+  "entrypoint": "/opt/swe-gui/bin/qupath",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "4657a94c5e67054ef99901115ad66448047124df",
+  "version": "0.8.0-SNAPSHOT",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "69d5d81494d433da83c79167cabe3346e2c8e9be00775515b85ab434f509fd85",
+  "build_receipt_sha256": "e5313c80ca4f06c0df288a42a36175ce75fb7246387cbc5f22d98634590d1caf"
+}

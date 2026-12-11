@@ -1,0 +1,11 @@
+{
+  "app": "bespokesynth",
+  "name": "Bespoke Synth",
+  "entrypoint": "/opt/swe-gui/bin/bespokesynth",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "a99ef727934f0937f43b37e2de551b4fcee367c3",
+  "runtime_archive_sha256": "8b38560a995bd8a2242821a65a58badde3929e81049307f10b025a612a70c723",
+  "binary_sha256": "8917c889a2579a040bc2eee6451acc6f86085e95221b7a783ad07dc50dbea924"
+}

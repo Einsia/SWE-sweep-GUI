@@ -1,0 +1,12 @@
+{
+  "app": "mypaint",
+  "name": "MyPaint",
+  "entrypoint": "/opt/swe-gui/bin/mypaint",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "e1c9305a0f98a43e2cb0de970beadd5e49346319",
+  "version": "2.1.0-alpha+git.e1c9305",
+  "runtime_archive_sha256": "b2d0e2eb301761136b28bf2a676400aa9faa90e811c042ba3360b786b7670522",
+  "libmypaint_commit": "0303431e717c25ff55a8a984a608de41cab91b3e"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "app": "retext",
+  "source_commit": "171426dcbcbdbaca7b9ef406b77ebcd2fbd9e2e1",
+  "version": "8.1.0",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "d25318e0995bdff9461775671c86ae05c53602b576118286a0eed04e3e5ba641",
+  "runtime_archive_bytes": 100286234,
+  "runtime_install_root": "/opt/swe-gui/app",
+  "compatibility_link": "/opt/swe-gui/apps/retext",
+  "target_os": "Ubuntu 22.04 x86_64",
+  "python_major_minor": "3.10",
+  "bundled_python_dependencies": {
+    "setuptools": "59.6.0",
+    "PyQt6_sip": "13.13.1",
+    "PyQt6": "6.12.1",
+    "docutils": "0.23",
+    "PyYAML": "6.0.3",
+    "python-markdown-math": "0.9",
+    "pip": "22.0.2",
+    "Markups": "4.1.1",
+    "Pygments": "2.21.0",
+    "Markdown": "3.10.3",
+    "ReText": "8.1.0",
+    "PyQt6-Qt6": "6.12.0"
+  },
+  "runtime_identity_files": {
+    "venv/lib/python3.10/site-packages/ReText/window.py": "809160917dd45c48b8d6ace5722edc8f3141eafc0e46d900f95c487ba0b64030",
+    "venv/bin/retext": "db43fd0c98e3dc1410ea975651a54ef39b96468b2ed3a61c24e6755f0dace24e"
+  },
+  "network_required_for_system_dependencies": true
+}

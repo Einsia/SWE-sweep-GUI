@@ -1,0 +1,12 @@
+{
+  "app": "geany",
+  "name": "Geany",
+  "source_commit": "4c1191ac442e1bcceb60d7c2497e0baf5d5f4fa9",
+  "entrypoint": "/opt/swe-gui/bin/geany",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "c3ea3d14da078d4cf582da4436369cd181b16f2f4b078770c89e22f44b097691",
+  "version": "Geany 2.1"
+}

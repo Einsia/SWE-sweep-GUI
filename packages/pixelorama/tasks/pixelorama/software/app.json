@@ -1,0 +1,14 @@
+{
+  "app": "pixelorama",
+  "name": "Pixelorama",
+  "entrypoint": "/opt/swe-gui/bin/pixelorama",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "e2529b4e21a63d56ce0b1c5c7e91da6bfbe00957",
+  "version": "v1.2.5-dev",
+  "runtime_archive": "assets/pixelorama-runtime.tar.gz",
+  "runtime_archive_sha256": "2ebb3aae6d3d7eab76cf195bf9e78722bc304c8ea6a62ecbf1cb9510c1f4beee",
+  "binary_sha256": "2cb27aee3f7fdf763d0ae16972f6975606959a071f4cd33f6ef1429eb8385049",
+  "pck_sha256": "1a28c4a282533f5cbf227579945a5bcd9e7baf9cf3a692b81f9cecaa59aa64fe"
+}

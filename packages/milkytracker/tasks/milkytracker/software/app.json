@@ -1,0 +1,15 @@
+{
+  "app": "milkytracker",
+  "name": "MilkyTracker",
+  "entrypoint": "/opt/swe-gui/bin/milkytracker",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "ec05806e83c760bc92a3c779d81b0245cc5f4e7c",
+  "source_archive_sha256": "e530a5012fa1b93a28ea10f23ad09c95ba474d1357f19cadbc52befca1dc9da7",
+  "observed_version": "1.05.01",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-linux-x86_64.tar.gz",
+  "runtime_archive_sha256": "eb47cf95b8d5343a0c1906f3a31d3596fc374091e3024457447b9efb20a3141e",
+  "binary_sha256": "2a8d267129ff5209e000c0ec2b9454647645dc594b838f378b8dcea696fa216e"
+}

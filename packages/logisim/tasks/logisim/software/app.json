@@ -1,0 +1,11 @@
+{
+  "app": "logisim",
+  "name": "Logisim Evolution",
+  "entrypoint": "/opt/swe-gui/bin/logisim",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "b2fc1e3c35ca0a0d03c285b15a91e937330c3fa2",
+  "version": "v4.2.0dev",
+  "binary_sha256": "f6fd9a7b878037e123ca2e1151d04abf4e67d01cc999645effcbb2c922c5f465"
+}

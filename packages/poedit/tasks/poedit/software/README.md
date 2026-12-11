@@ -1,0 +1,3 @@
+# Poedit fixed runtime
+
+This package installs the public runtime archive from the successful fixed source build at `c4fe890ef72c8c8cbc6b9b8cc1784dba10447798`. The archive and binary hashes are checked before a successful receipt is written. The installed files live under `/opt/swe-gui/apps/poedit`; a checked compatibility link at the binary's compiled `/opt/swe-gui/app` prefix keeps its data and wx paths reachable. Installation excludes wxWidgets headers and build tooling bundled in the archive from the account-visible tree. Installation uses the controller's guest `apt-build` source. `manuals.tar.gz` contains the partial offline PO guide and upstream command-line man page.

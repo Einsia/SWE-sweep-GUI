@@ -1,0 +1,12 @@
+{
+  "root_dir": "/home/qa/logseq",
+  "executable": "/opt/swe-gui/apps/logseq/runtime/logseq",
+  "executable_sha256": "2a331028d06f7a1db2db9e6dfffdf816af0bb3bb998223aa51365847b7ad8d77",
+  "app_asar": "/opt/swe-gui/apps/logseq/runtime/resources/app.asar",
+  "app_asar_sha256": "0350b241d78397839fb0edba2a566ccb17677e8ea4c90b5b9bf4b7eff1b24b51",
+  "worker_script": "/opt/swe-gui/apps/logseq/runtime/resources/app.asar/js/db-worker-node.js",
+  "revision": "e25a41a",
+  "qa_uid": 1001,
+  "allowed_repos": ["logseq_db_Demo", "logseq_db_OFF011SealedFresh", "logseq_db_OFF011ContentProof"],
+  "launch_cgroup": "/system.slice/system-sweguilogseq.slice"
+}

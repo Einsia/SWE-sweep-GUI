@@ -1,0 +1,15 @@
+{
+  "app": "pdfarranger",
+  "name": "PDF Arranger",
+  "entrypoint": "/opt/swe-gui/bin/pdfarranger",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "594f7d91a7e63483b312f831514ec8c89bf36522",
+  "version": "1.14.0",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "e670279d9d6bf4ce5d356858098695088651af4b2cc2a110870bb2ea1e961106",
+  "runtime_provenance": "provenance/runtime.json",
+  "network_required": true
+}

@@ -1,0 +1,11 @@
+{
+  "app": "bleachbit",
+  "name": "BleachBit",
+  "entrypoint": "/opt/swe-gui/bin/bleachbit",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "895433b0370c849f52bdda3f545bd583cfe904d9",
+  "observed_version": "6.0.2",
+  "runtime_archive_sha256": "8dfd4513a6ef8ddf6a0e200ee1020f020f02dffead4fcfb3828e189167bc48bb"
+}

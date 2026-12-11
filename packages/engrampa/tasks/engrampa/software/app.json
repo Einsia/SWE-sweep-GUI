@@ -1,0 +1,18 @@
+{
+  "app": "engrampa",
+  "name": "Engrampa",
+  "source_commit": "bd3658c2d4a24f2841ba1cdb1fa9aeff490df74f",
+  "version": "1.28.2",
+  "source": {
+    "repo": "mate-desktop/engrampa",
+    "commit": "bd3658c2d4a24f2841ba1cdb1fa9aeff490df74f"
+  },
+  "entrypoint": "/opt/swe-gui/bin/engrampa",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "d8747a7c5b6643b48eb7160ba4a2231bad499501ecbc2f444c87d41f3c2564b3",
+  "build_receipt_sha256": "8023c9d55a448752319da37c03f8d8de04201970f9d6e06dd813bd115015d93e",
+  "installation_method": "Fixed source commit runtime; installed binary identity is checked during installation"
+}

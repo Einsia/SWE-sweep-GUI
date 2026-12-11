@@ -1,0 +1,15 @@
+{
+  "app": "caja",
+  "name": "Caja",
+  "entrypoint": "/opt/swe-gui/bin/caja",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "5382d8fcdf08ac2c833858370ac0176158e37ffe",
+  "observed_version": "MATE caja 1.29.1",
+  "runtime_archive": "assets/pinned-runtime.tar.gz",
+  "runtime_archive_sha256": "9e90ecc9fa28f2713ebfd07c954ee5acf83c7f9806f69a25b653dd37d374ed1e",
+  "source_runtime_archive_sha256": "97405fd91db87ad0328d6a01e338467e98ae9887ff5222be7afddd27c804238b",
+  "binary_sha256": "716ce9b03abbfefc0454040cc431e56804276c39993dc93387d7c0b642ac7e0e",
+  "build_receipt_sha256": "d4420714c4183278b9e78db729e2f6376e12f22176b93b5bf57c4e1d5e6ffbb6"
+}

@@ -1,0 +1,14 @@
+{
+  "app": "catfish",
+  "name": "Catfish",
+  "entrypoint": "/opt/swe-gui/bin/catfish",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "aeddd23ba23923a99525039275c905fd2c246611",
+  "source_archive_sha256": "1d172d58ad32930233ddf23c9e691fb0e8f143b756496d457c7f80ade1847300",
+  "source": {
+    "kind": "fixed_source_commit_runtime_bundle",
+    "commit": "aeddd23ba23923a99525039275c905fd2c246611"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "attempt": "bundled build",
+  "status": "passed",
+  "commit_sha": "f126e99c90a934f43087b47da4e2fb99e402faf2",
+  "observed_commit_sha": "f126e99c90a934f43087b47da4e2fb99e402faf2",
+  "runtime_archive_sha256": "2fd57655dc043d6dd89ffb3b88413b713cc056b970b1ef380e102bb785f07ea8"
+}

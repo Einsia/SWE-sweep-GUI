@@ -1,0 +1,14 @@
+{
+  "app": "timeshift",
+  "name": "Timeshift",
+  "entrypoint": "/opt/swe-gui/bin/timeshift",
+  "cli_entrypoint": "/opt/swe-gui/bin/timeshift-cli",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "b6060bf9b05604231417381477b39c423395bbb2",
+  "version": "26.09.0",
+  "runtime_archive_sha256": "d059658c2b79b21f99621ec218ed836f8b0bf3ac9ffa66f184b4478c29e87c27",
+  "timeshift_sha256": "06fdc3359132c9a04c26d6b42d2d84a655800f11bf7eabf7984cb0c78d8bacd1",
+  "timeshift_gtk_sha256": "f7737e4a4ec7146a691f9b43fa06d19d9f8560badfc20ab5b00111c510c29119"
+}

@@ -1,0 +1,12 @@
+{
+  "app": "qdirstat",
+  "name": "QDirStat",
+  "entrypoint": "/opt/swe-gui/bin/qdirstat",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "15ddc7c8aab1dd25a1db377fac50f84b7dbaf7fc",
+  "observed_version": "V1.9+",
+  "binary_sha256": "b63ba11d70267882af60aa41d9abae65f4780875b2f585d28b03f0912c4914e4",
+  "build_receipt_sha256": "0562578683fbdd7e803fed8f1bf3efd59bc57525c7abefaaa1ac5e9eaf7f6a9c"
+}

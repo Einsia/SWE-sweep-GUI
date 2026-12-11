@@ -1,0 +1,7 @@
+# Responses-compatible HTTPS service. API keys can be supplied from process environment.
+model_provider = "evaluation"
+
+[model_providers.evaluation]
+name = "Evaluation provider"
+base_url = "https://api.example.com/v1"
+wire_api = "responses"

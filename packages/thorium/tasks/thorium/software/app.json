@@ -1,0 +1,13 @@
+{
+  "app": "thorium",
+  "name": "Thorium Reader",
+  "entrypoint": "/opt/swe-gui/bin/thorium",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "346f83fb8a3ff62f7f3bb26feeec496ac62fec8e",
+  "version": "3.4.1-alpha.1",
+  "runtime_source": "selected public runtime bundle from bundled build bundled build",
+  "runtime_archive_sha256": "6c25a74152937b8d1d0bf4ca8af7a0d5115e14ece4e20cfa9fa194b3ad9ed5a3",
+  "executable_sha256": "c6bd294fa8d44e990ac1f9141f1fc31dfbeb41dc0c32041073b18663e6c938ca"
+}

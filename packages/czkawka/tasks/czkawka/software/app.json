@@ -1,0 +1,11 @@
+{
+  "app": "czkawka",
+  "name": "Czkawka",
+  "source_commit": "baead759c7d0e31832062418b56de9ae9770000d",
+  "entrypoint": "/opt/swe-gui/bin/czkawka",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "version": "GTK GUI 11.0.0",
+  "binary_sha256": "10bf8b238405e478695685c9a0881a190003ec4538387b0ffd37a9d641d5c663"
+}

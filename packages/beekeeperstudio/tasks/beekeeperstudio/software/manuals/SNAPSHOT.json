@@ -1,0 +1,26 @@
+{
+  "source_commit": "345593fb71e419fc9aac9aaa7068f126813a384e",
+  "scope": "Pinned source README and SQLite user guide plus package sample reference; partial user manual",
+  "readme_is_complete_manual": false,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "148dd3f4f6fd0754fa1b2ffb124e65008c24da4256f59775fb9d07866a20425b",
+      "source_path": "README.md",
+      "source_url": "https://github.com/beekeeper-studio/beekeeper-studio/blob/345593fb71e419fc9aac9aaa7068f126813a384e/README.md"
+    },
+    {
+      "path": "CONNECTING_SQLITE.md",
+      "sha256": "e6aabdae67c40db24ad340d9cbf051f2abc5c5118a59e2cd8544f96880c25c86",
+      "source_path": "docs/user_guide/connecting/sqlite.md",
+      "source_url": "https://github.com/beekeeper-studio/beekeeper-studio/blob/345593fb71e419fc9aac9aaa7068f126813a384e/docs/user_guide/connecting/sqlite.md"
+    },
+    {
+      "path": "LOCAL_SAMPLE.md",
+      "sha256": "060bdeb33547821eb98e8eeda9c54930708e235c0da55f1c3f3f9d95abeda71c",
+      "source_path": "manuals/LOCAL_SAMPLE.md",
+      "source_url": null,
+      "authorship": "package sample guidance"
+    }
+  ]
+}

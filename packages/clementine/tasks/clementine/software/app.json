@@ -1,0 +1,12 @@
+{
+  "app": "clementine",
+  "name": "Clementine",
+  "entrypoint": "/opt/swe-gui/bin/clementine",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "d5c24df3bc6b00bf26741d8bccf2689fdafa2062",
+  "runtime_archive_sha256": "bace6b093b073dba75545420d6c2aabefde1d8658ce97036cf8aa298402b1435",
+  "expected_binary_sha256": "44fc35f1355aa645dfccfbf7f69ab208fd7f3e1a94309d6af8f98f73b58d3fde",
+  "qt_version": "6.2.4"
+}

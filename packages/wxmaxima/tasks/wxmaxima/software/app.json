@@ -1,0 +1,34 @@
+{
+  "app": "wxmaxima",
+  "name": "wxMaxima",
+  "source_commit": "4a828c8311e1dc7f79bd506381dac417d0e9ed3e",
+  "version": "26.10.0",
+  "entrypoint": "/opt/swe-gui/bin/wxmaxima",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_sha256": "4d895da4dd2b98397d198fd2f3deadf89457b5b2ef3211aca4705e6ed3c3c63b",
+  "loopback_ipc": {
+    "tcp_ports": [
+      49152,
+      49153,
+      49154,
+      49155,
+      49156,
+      49157,
+      49158,
+      49159,
+      49160,
+      49161,
+      49162,
+      49163,
+      49164,
+      49165,
+      49166,
+      49167
+    ],
+    "purpose": "wxMaxima listens on a local TCP port for its Maxima backend; successive GUI processes choose the next available port."
+  },
+  "build_basis": "Fixed source commit runtime bundle"
+}

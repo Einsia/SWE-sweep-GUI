@@ -1,0 +1,6 @@
+{
+  "app": "qtractor",
+  "source": "upstream qtractor src/man1/qtractor.1",
+  "revision": "257def3e4cf7d0a3a132514fb9f1ee46426b7683",
+  "coverage": "partial command-line and settings manual"
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "app": "lmms",
+  "install_mode": "bundled_prebuilt_runtime",
+  "runtime_archive": "runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "9c37413e4ca4a37a255e928b35ec92bdcaa17c03d91f092df878cf75ff5e2a1f",
+  "runtime_archive_bytes": 22458860,
+  "source_commit": "e36463ce77ca39cd61f2582d729b50e7316c7978",
+  "source_archive_sha256": "46d0df7c55386d93610b3b0c4c9c724ffe730760965dc4f1b587945896d2f556",
+  "target_os": "Ubuntu 22.04",
+  "target_arch": "x86_64",
+  "qt_version": "5.15.3",
+  "compiler_version": "GCC 11.4.0",
+  "install_prefix": "/opt/swe-gui/app",
+  "compatibility_alias": "/opt/swe-gui/apps/lmms",
+  "build_flags": [
+    "CMAKE_BUILD_TYPE=Release",
+    "WANT_PULSEAUDIO=ON",
+    "WANT_VST=ON",
+    "WANT_VST_32=ON",
+    "WANT_VST_64=ON",
+    "WANT_LV2=ON",
+    "WANT_SUIL=ON",
+    "WANT_CARLA=ON"
+  ],
+  "submodule_receipt": [
+    {
+      "path": "doc/wiki",
+      "sha": "48d20dc93111c24175b767301d6fe4074e632aee",
+      "nested": {}
+    },
+    {
+      "path": "plugins/CarlaBase/carla",
+      "sha": "66afe24a08790732cc17d81d4b846a1e0cfa0118",
+      "nested": {
+        "source/native-plugins/external": "3c0026dad5d940abd52b9a8d73fcf271357a12fe"
+      }
+    },
+    {
+      "path": "plugins/FreeBoy/game-music-emu",
+      "sha": "21a064ea66a5cdf71910e207c4756095c266814f",
+      "nested": {}
+    },
+    {
+      "path": "plugins/LadspaEffect/calf/veal",
+      "sha": "0162621fa75cf90c319c704d646c734e1ed21e14",
+      "nested": {}
+    },
+    {
+      "path": "plugins/LadspaEffect/cmt/cmt",
+      "sha": "24599fb45b99fff6302136f13adb3817e5833e7d",
+      "nested": {}
+    },
+    {
+      "path": "plugins/LadspaEffect/swh/ladspa",
+      "sha": "0f54d2430febb4d5f02d13132dd91d7345e080b5",
+      "nested": {}
+    },
+    {
+      "path": "plugins/LadspaEffect/tap/tap-plugins",
+      "sha": "85640223047d49a305e90ba1b92303eb066ba474",
+      "nested": {}
+    },
+    {
+      "path": "plugins/OpulenZ/adplug",
+      "sha": "3ed6617ec00022dfab574c27710d9071a6032c87",
+      "nested": {}
+    },
+    {
+      "path": "plugins/Sid/resid/resid",
+      "sha": "ef72462f5fa0682d099413512b764ae479e77f9b",
+      "nested": {}
+    },
+    {
+      "path": "plugins/Xpressive/exprtk",
+      "sha": "f46bffcd6966d38a09023fb37ba9335214c9b959",
+      "nested": {}
+    },
+    {
+      "path": "plugins/ZynAddSubFx/zynaddsubfx",
+      "sha": "d958c3668cc163805d581e97eb4d742168b6aad9",
+      "nested": {
+        "instruments": "c5c912131b31df5fdf372d2f06a25aaf2375837f"
+      }
+    },
+    {
+      "path": "src/3rdparty/hiir/hiir",
+      "sha": "4a9a1e67fa6f8ce7688e1c0c8a2b017cecd206a3",
+      "nested": {}
+    },
+    {
+      "path": "src/3rdparty/jack2",
+      "sha": "ac334fabfb56989e9115ee6e2a77c1f6162d14fb",
+      "nested": {}
+    },
+    {
+      "path": "src/3rdparty/qt5-x11embed",
+      "sha": "022b39a1d496d72eb3e5b5188e5559f66afca957",
+      "nested": {
+        "3rdparty/ECM": "6604694848d8f313fe96e3b1a8d0b4ddd07eb51d"
+      }
+    },
+    {
+      "path": "src/3rdparty/ringbuffer",
+      "sha": "1c46ef34a28d4637b43fb6d5ebb31d38c05f4bd8",
+      "nested": {}
+    },
+    {
+      "path": "src/3rdparty/weakjack/weakjack",
+      "sha": "fd11655be3b2efd6082968ecfe53f9cfe88bda2b",
+      "nested": {}
+    }
+  ],
+  "key_files_sha256": {
+    "lib/lmms/optional/libcarla_native-plugin.so": "203e500efcc17e25455845bf91892c125e567e85de1a49dfbe3e10a11447bbda",
+    "lib/lmms/libcarlarack.so": "0d9f9856f6b21100edb13b5c74b98eb09a6ecf433b29aeeae60b9783cba0bab2",
+    "lib/lmms/libcarlabase.so": "03bc56d7c481a237251fff25c5274de2a4a84d897bb2f3bd32c67e273c39a67d",
+    "lib/lmms/libcarlapatchbay.so": "e3e66dd51be123dcfb6c3cff9891e713c8625ba64ef53f3408bac1298a56d17d",
+    "lib/lmms/libvstbase.so": "c2f194ab81190870d48296d0c226cd9128cd01cff8147dab4a6eeb2546769769",
+    "lib/lmms/liblv2effect.so": "a3222282bca2f0f8998fd43b58e90ae555fbd027d8092c83bd52fdf7e02efefe",
+    "lib/lmms/libvsteffect.so": "ad089d6b69c4529bdb4e65d79d647f66abb095a45db63d0971ef868f283147d7",
+    "lib/lmms/libtaptempo.so": "6ddc60f13e6342474edf80c40e07cd9a6468c790a9cfc14893e7c58ad3f72f06",
+    "lib/lmms/liblv2instrument.so": "dbc3ffd77ea3994a5c34fef2249ca1adca9637692421878cb61e2e1ea69be266",
+    "lib/lmms/NativeLinuxRemoteVstPlugin64": "7af7c7f1cda63677cdb6088452ae2edebfd13b772376c31a10fac30f0c7402f3",
+    "lib/lmms/libopulenz.so": "3551d469cb70c9b8a764e55d18a54b666e6be6fa2b1db8cc91fed511df437ef9",
+    "lib/lmms/libladspaeffect.so": "0c28afd3447e108a44e1a5c88e07e4c77cecf3a10e759e38b8593557a1e469db",
+    "lib/lmms/libvestige.so": "04a4775b5c3acd11ac5cbbc364f579959d05f4a166ca62cf9ee1503993a34e7c",
+    "bin/lmms": "d36381eb9305b97c03cc23b476aab9f212d410340ab9e7e3486cbf486eeb4b40"
+  },
+  "launcher_sha256": "ac4e6840dbca824577ec43e7458275aa62a05a23dc1032a014338cdcc3dbcf76"
+}

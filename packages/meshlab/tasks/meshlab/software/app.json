@@ -1,0 +1,13 @@
+{
+  "app": "meshlab",
+  "name": "MeshLab",
+  "source_commit": "af818f4ac74401eea19f1af7b8ad3ef315311033",
+  "entrypoint": "/opt/swe-gui/bin/meshlab",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/meshlab-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "373368156558fc842cfe6ca7f66bde1f93e25211f1bf0c6fa47f1d8585cfd2a5",
+  "binary_sha256": "fe2a4d23551c6f75ce7fdb8d96a7a0bdda69e098f0c066a38f67aab69d5371c6",
+  "version": "2025.07"
+}

@@ -1,0 +1,23 @@
+{
+  "app": "jabref",
+  "name": "JabRef",
+  "entrypoint": "/opt/swe-gui/bin/jabref",
+  "cli_entrypoint": "/opt/swe-gui/bin/jabkit",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "177f0db5cba9bb280b156124b8723c769e09f690",
+  "version": "100.0.0",
+  "build_mode": "verified_prebuilt_fixed_pin",
+  "runtime_archive_sha256": "f226323f3400a2c4cabfc1d4ce41fc09c7ce3f5fb3c69f5857a4735661ebc1d2",
+  "jabgui_jar_sha256": "7a7d5b90b3c3a789571df3b18ee60d69d60b9cae7f1cb45cd6bde274f5392a40",
+  "jabkit_archive_sha256": "02679e1330ab5472c79a7650bf8905aec6240cbf66c3703051cc08a7f7960c08",
+  "jabkit_jar_sha256": "e3038b26ac26810d6c896c1d88825cc010ceb6ce7a24992ed5d71817e0e47585",
+  "jabkit_jablib_sha256": "6682b88a10ae171ec6739b950de979ffafc4c20b2a0662681baff192c6e8cfa2",
+  "loopback_ipc": {
+    "tcp_ports": [
+      55432
+    ],
+    "purpose": "Embedded PostgreSQL input fixture"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "app": "qtractor",
+  "name": "Qtractor",
+  "entrypoint": "/opt/swe-gui/bin/qtractor",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "257def3e4cf7d0a3a132514fb9f1ee46426b7683",
+  "version": "1.6.5",
+  "qt_version": "6.7.2",
+  "runtime_archive_sha256": "f42b90c446a7b7a13d262979e1337941d423cba4e22cb8cdaff72e9a1f7d1998",
+  "binary_sha256": "55b216839dd974e27e7505b2c4c030c0cc48b7eaa0dea2220cca23a147d8d24f",
+  "install_mode": "verified_frozen_runtime"
+}

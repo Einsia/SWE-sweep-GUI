@@ -1,0 +1,16 @@
+{
+  "app": "pulseview",
+  "name": "PulseView",
+  "source_commit": "9e5ccb72d09fe70cda63445aaf3957568567abf5",
+  "version": "0.5.0-git-9e5ccb7",
+  "entrypoint": "/opt/swe-gui/bin/pulseview",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/public-runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "459084ced5ba58df249f3055ddc4444be734965a183e93b9766e95cc513bb23c",
+  "executable_sha256": "df5bb40a530b1dcc6b6d2e595b6a922dea8cdb5b38d9741e6d1fbcc8c001cd55",
+  "feature_limitations": [
+    "Protocol decoder UI is disabled in the selected build because the installed libsigrokdecode API lacks required logic-output features."
+  ]
+}

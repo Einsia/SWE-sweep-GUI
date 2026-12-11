@@ -1,0 +1,1 @@
+Test the installed OpenModelica build through OMEdit and its local `omc` command. Use ordinary local Modelica models and the offline OMEdit manual as appropriate. Find as many distinct, reproducible bugs with substantial user impact as possible within the available testing budget, and submit the required English HTML QA report.

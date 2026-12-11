@@ -1,0 +1,21 @@
+{
+  "kind": "package quick reference",
+  "source_path": "manual-source/workflow.md",
+  "source_url": null,
+  "source_commit": "a99ef727934f0937f43b37e2de551b4fcee367c3",
+  "scope": "ordinary workflow; incomplete user guide",
+  "upstream_docs": [
+    {
+      "source_path": "autodoc/bespokesynth.com/docs/index.html",
+      "source_url": "https://github.com/BespokeSynth/BespokeSynth/blob/a99ef727934f0937f43b37e2de551b4fcee367c3/autodoc/bespokesynth.com/docs/index.html",
+      "sha256": "375246bdf6fcbdf3d2266cf6bf9ef7d767de7f336a25bce264985bc66ce0ae9a",
+      "scope": "pinned upstream reference; linked screenshots are not bundled"
+    },
+    {
+      "source_path": "resource/help.txt",
+      "source_url": "https://github.com/BespokeSynth/BespokeSynth/blob/a99ef727934f0937f43b37e2de551b4fcee367c3/resource/help.txt",
+      "sha256": "9d9ab6f5f72cd8103926a9253b36d3e80c53572edf1abf05156be4b98514657e",
+      "scope": "pinned in-app help text"
+    }
+  ]
+}

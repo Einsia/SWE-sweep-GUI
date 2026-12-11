@@ -1,0 +1,11 @@
+{
+  "app": "spyder",
+  "name": "Spyder",
+  "source_commit": "a6d838686a13c6eb2a1e3eabb103ce3a6f99bda5",
+  "entrypoint": "/opt/swe-gui/bin/spyder",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "version": "6.2.0a4.dev0",
+  "runtime_archive_sha256": "a0d81a6e75453d185bf2a6ab919f3b73ae77c348f3d609cecd447095d48dd868"
+}

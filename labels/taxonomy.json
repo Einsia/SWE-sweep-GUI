@@ -1,0 +1,61 @@
+{
+  "dimensions": {
+    "contract": {
+      "cardinality": "exactly one",
+      "labels": {
+        "F01": "Input parsing & import",
+        "F02": "Output generation & export",
+        "F03": "Persistence & recovery",
+        "F04": "Editing, undo & cancel",
+        "F05": "State synchronization",
+        "F06": "Command interaction & target",
+        "F07": "Presentation, layout & feedback",
+        "F08": "Search, filter & sort",
+        "F09": "Computation semantics",
+        "F10": "Security & protection",
+        "F11": "Stability & resources"
+      }
+    },
+    "symptoms": {
+      "cardinality": "one to three",
+      "labels": {
+        "S1": "Crash, abnormal exit, or uncaught exception",
+        "S2": "Hang, slowdown, or resource anomaly",
+        "S3": "Wrong value, result, or content",
+        "S4": "Missing, extra, duplicate, or lost data, including inferred downstream data loss",
+        "S5": "Stale, inconsistent, or unpersisted state",
+        "S6": "No-op or wrong action/target",
+        "S7": "Visual, layout, or audio defect",
+        "S8": "Missing or misleading status/error feedback",
+        "S9": "Access, privacy, or protection breach"
+      }
+    },
+    "reproduction_path": {
+      "cardinality": "exactly one",
+      "labels": {
+        "M_GUI": "GUI only",
+        "M_MIXED": "GUI + CLI/scripts",
+        "M_BRIDGE": "Scripted GUI bridge",
+        "M_CLI_API": "CLI/API only"
+      }
+    },
+    "capabilities": {
+      "cardinality": "zero or more, each judged independently",
+      "labels": {
+        "B": "Input design",
+        "S": "State tracking",
+        "G": "GUI control",
+        "V": "Perceptual assessment",
+        "A": "Data verification",
+        "T": "Timing & performance",
+        "D": "Domain reasoning"
+      }
+    }
+  },
+  "domains": {
+    "ENG": "Engineering & scientific computing",
+    "MED": "Graphics & multimedia",
+    "OFF": "Office & documents",
+    "SYS": "System & data management"
+  }
+}

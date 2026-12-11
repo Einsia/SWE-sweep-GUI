@@ -1,0 +1,12 @@
+{
+  "app": "keepassxc",
+  "name": "KeePassXC",
+  "entrypoint": "/opt/swe-gui/bin/keepassxc",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "f218280c07eb25d5a3b7d3419b846d0ed4de472d",
+  "runtime_archive_sha256": "149bf9cba48e9ee8b6644f743b32db469cffbe2ced65dc161ba7f7631117af6d",
+  "runtime_kind": "selected fixed-pin public binary archive",
+  "target_os": "Ubuntu 22.04 x86_64"
+}

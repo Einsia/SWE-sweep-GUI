@@ -1,0 +1,13 @@
+{
+  "schema": "swe-sweep-gui-direct-runtime-provenance-1",
+  "source_url": "https://github.com/synfig/synfig",
+  "source_commit": "751779eedc3ec18c47e4d2d9f0265b86d3e45afd",
+  "source_runtime_archive": "public-runtime-bundle.tar.gz",
+  "source_runtime_sha256": "933721bd8c440cb999d10cf54457c761bf3592b4fb318929314b00bf65cd56ba",
+  "runtime_bytes": 12172038,
+  "installed_prefix": "/opt/swe-gui/app",
+  "gui_binary_sha256": "880635907a8f94d043c9ee531454b74514d393b5648690778e2156a73e6cda1d",
+  "cli_binary_sha256": "5cb49edb799a88613a89d9dd58840c1f8344f170e2db09c5ca01b18ded6fc668",
+  "binary_modification": false,
+  "post_install_resource_adjustment": "classic icon theme Inherits=Humanity,Adwaita"
+}

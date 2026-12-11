@@ -1,0 +1,6 @@
+Logseq garden-page workflow (author-written)
+===========================================
+
+In the selected desktop application, press Ctrl+K, enter the title from garden-note.txt, and choose Create Page. Type the supplied body in the page's first block. Return to the page through search to inspect it.
+
+This note accompanies the original upstream pages; it is not an upstream manual.

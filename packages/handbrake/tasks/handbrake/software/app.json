@@ -1,0 +1,11 @@
+{
+  "app": "handbrake",
+  "name": "HandBrake",
+  "entrypoint": "/opt/swe-gui/bin/handbrake",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "fcf9ddf49ede82f803d755cc5e2b039222d5d9ca",
+  "runtime_archive_sha256": "edf4d21ca9c4bf9bd91d4453a959b1626fe136fe9d74542cbc46bb8f87b55e55",
+  "build_scope": "Ubuntu 22.04.3 x86_64 source build; GTK enabled; x265, numa, NVENC, NVDEC, QSV, VCE and libdovi disabled"
+}

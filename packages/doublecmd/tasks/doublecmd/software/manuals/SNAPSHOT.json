@@ -1,0 +1,36 @@
+{
+  "software_commit": "9c6ba82b55005ef32f54080bd7f7173a69651aba",
+  "sources": [
+    {
+      "repository": "https://github.com/doublecmd/doublecmd.github.io",
+      "revision": "0cb97927f3e06f7885f519aa9e959414a975c37a",
+      "archive_sha256": "a4c93be432432ff90e61f9dfa8a197013f49fed264b0535f345ec2a4fac90558"
+    }
+  ],
+  "files": {
+    "pixmaps/common/dclogo2017.png": {
+      "sha256": "c3a21663033c07f211983edb2b7c2000e6192cbd6babea6fcc65ffb0ce359e46",
+      "bytes": 6773
+    },
+    "doc/en/doublecmd.css": {
+      "sha256": "b4098e5a21ed59b66e6dcbe18e6b22cc922812c7c857a3ba9971e0c36f8518a0",
+      "bytes": 5399
+    },
+    "doc/en/copymove.html": {
+      "sha256": "89b6e21167245f920f1150e5f652af42cc610b6462b0b0d59a81fb05fc18f0d0",
+      "bytes": 18938
+    },
+    "doc/en/images/imgDC/btemplate.png": {
+      "sha256": "1b1f252cc7ec03e141229290cc5508ff25a08c5a335cbec2a1db0ca281aa8a76",
+      "bytes": 715
+    },
+    "doc/en/images/imgDC/copymove1.png": {
+      "sha256": "1ea6a0ede1461e6f6f403e0f3c52cb68e4ae3c092b0b17031a8c39c69bcf4067",
+      "bytes": 15816
+    }
+  },
+  "coverage": "partial original upstream user documentation",
+  "limitations": [
+    "The original English copy/move chapter and its linked local images and stylesheet are included; independently versioned documentation may differ from the selected application. Other chapters and some cross-chapter hyperlinks are unavailable."
+  ]
+}

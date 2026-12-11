@@ -1,0 +1,13 @@
+{
+  "app": "losslesscut",
+  "name": "LosslessCut",
+  "entrypoint": "/opt/swe-gui/bin/losslesscut",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "61d13a7cce714963fca3de0d96aa396c434cd108",
+  "version": "3.70.2",
+  "runtime_archive_sha256": "de8b6cef9423b9bc00dd71e2af4554e506c6bbe3026c36f6709e537d0a6aec31",
+  "binary_sha256": "20ade1ca5fd2b86d29cccf9230063a1ef9771dacc89468fc1b229038b8c10673",
+  "app_asar_sha256": "19eede7efa61bb885020d9bd7e5e8a04b50571afc88a7462c50defce38d76188"
+}

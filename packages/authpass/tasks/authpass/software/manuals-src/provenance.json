@@ -1,0 +1,7 @@
+{
+  "app": "authpass",
+  "source_commit": "50f5d63f8a11d3800b09c33b9af6a7e89ee60793",
+  "source": "selected repair build source-revision/product-overview.md",
+  "source_sha256": "19e92e332d98feb2ca3fb0ed0b731bc8f9947ece124ec6626a944ca3b588dacc",
+  "scope": "partial fixed-source README product overview; full offline workflow guide unavailable"
+}

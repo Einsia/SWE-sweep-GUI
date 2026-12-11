@@ -1,0 +1,887 @@
+{
+  "name": "SWE-sweep-GUI",
+  "task_count": 110,
+  "reference_count": 2312,
+  "tasks": [
+    {
+      "task_id": "openscad",
+      "software_name": "OpenSCAD",
+      "domain": "ENG",
+      "reference_count": 21,
+      "package": "packages/openscad",
+      "source_commit": "bf28796bd10dfef69026e6e5c79fe7b993d531b1"
+    },
+    {
+      "task_id": "librecad",
+      "software_name": "LibreCAD",
+      "domain": "ENG",
+      "reference_count": 29,
+      "package": "packages/librecad",
+      "source_commit": "6d898caa77547ea03f49af5e0f5dced0811280bd"
+    },
+    {
+      "task_id": "logisim",
+      "software_name": "Logisim Evolution",
+      "domain": "ENG",
+      "reference_count": 29,
+      "package": "packages/logisim",
+      "source_commit": "b2fc1e3c35ca0a0d03c285b15a91e937330c3fa2"
+    },
+    {
+      "task_id": "klayout",
+      "software_name": "KLayout",
+      "domain": "ENG",
+      "reference_count": 15,
+      "package": "packages/klayout",
+      "source_commit": "ddb72b41085d8cd203d9a21e8c08f4828e309e8e"
+    },
+    {
+      "task_id": "meshlab",
+      "software_name": "MeshLab",
+      "domain": "ENG",
+      "reference_count": 28,
+      "package": "packages/meshlab",
+      "source_commit": "af818f4ac74401eea19f1af7b8ad3ef315311033"
+    },
+    {
+      "task_id": "gephi",
+      "software_name": "Gephi",
+      "domain": "ENG",
+      "reference_count": 21,
+      "package": "packages/gephi",
+      "source_commit": "f126e99c90a934f43087b47da4e2fb99e402faf2"
+    },
+    {
+      "task_id": "spyder",
+      "software_name": "Spyder",
+      "domain": "ENG",
+      "reference_count": 26,
+      "package": "packages/spyder",
+      "source_commit": "a6d838686a13c6eb2a1e3eabb103ce3a6f99bda5"
+    },
+    {
+      "task_id": "napari",
+      "software_name": "napari",
+      "domain": "ENG",
+      "reference_count": 24,
+      "package": "packages/napari",
+      "source_commit": "26e0edadd41d2b4ae6eaebcb041a58ab964ae39c"
+    },
+    {
+      "task_id": "openmodelica",
+      "software_name": "OpenModelica",
+      "domain": "ENG",
+      "reference_count": 16,
+      "package": "packages/openmodelica",
+      "source_commit": "85dbf75b79c578479f423867cfe6836a5848b5f7"
+    },
+    {
+      "task_id": "fritzing",
+      "software_name": "Fritzing",
+      "domain": "ENG",
+      "reference_count": 26,
+      "package": "packages/fritzing",
+      "source_commit": "30fb247092eff5f8eff17ccf4d7dd354652cccdb"
+    },
+    {
+      "task_id": "paraview",
+      "software_name": "ParaView",
+      "domain": "ENG",
+      "reference_count": 40,
+      "package": "packages/paraview",
+      "source_commit": "dab9405d4862f6d35958fc906e76ab47cc4db214"
+    },
+    {
+      "task_id": "slicer",
+      "software_name": "3D Slicer",
+      "domain": "ENG",
+      "reference_count": 25,
+      "package": "packages/slicer",
+      "source_commit": "feb57a512b51d7eec11a1edb46e00897528e7aa9"
+    },
+    {
+      "task_id": "qupath",
+      "software_name": "qupath",
+      "domain": "ENG",
+      "reference_count": 8,
+      "package": "packages/qupath",
+      "source_commit": "4657a94c5e67054ef99901115ad66448047124df"
+    },
+    {
+      "task_id": "gtkwave",
+      "software_name": "GTKWave",
+      "domain": "ENG",
+      "reference_count": 17,
+      "package": "packages/gtkwave",
+      "source_commit": "06a0d4418d1706453b36396ca9340597e90cde18"
+    },
+    {
+      "task_id": "cqeditor",
+      "software_name": "CQ-editor",
+      "domain": "ENG",
+      "reference_count": 16,
+      "package": "packages/cqeditor",
+      "source_commit": "06648c3f17a1ea74af3f757a5d4a62bbfd0ebb6b"
+    },
+    {
+      "task_id": "openvsp",
+      "software_name": "OpenVSP",
+      "domain": "ENG",
+      "reference_count": 8,
+      "package": "packages/openvsp",
+      "source_commit": "a894bc009622e6bc67e5b4b82c2a22b22b7b221b"
+    },
+    {
+      "task_id": "pulseview",
+      "software_name": "PulseView",
+      "domain": "ENG",
+      "reference_count": 11,
+      "package": "packages/pulseview",
+      "source_commit": "9e5ccb72d09fe70cda63445aaf3957568567abf5"
+    },
+    {
+      "task_id": "imagej",
+      "software_name": "ImageJ",
+      "domain": "ENG",
+      "reference_count": 30,
+      "package": "packages/imagej",
+      "source_commit": "5a2d47f3443d0f6e2e132c7907432c18baeb9319"
+    },
+    {
+      "task_id": "ilastik",
+      "software_name": "ilastik",
+      "domain": "ENG",
+      "reference_count": 28,
+      "package": "packages/ilastik",
+      "source_commit": "2edff03909280350d1f8810599a2c2049428c668"
+    },
+    {
+      "task_id": "sasview",
+      "software_name": "SasView",
+      "domain": "ENG",
+      "reference_count": 32,
+      "package": "packages/sasview",
+      "source_commit": "18c1064ea2703f8d10ade687913a55d5112056c8"
+    },
+    {
+      "task_id": "qalculateqt",
+      "software_name": "Qalculate Qt",
+      "domain": "ENG",
+      "reference_count": 15,
+      "package": "packages/qalculateqt",
+      "source_commit": "46a979c19cd4892ca4c060ef5f98a142430966ce"
+    },
+    {
+      "task_id": "openboardview",
+      "software_name": "OpenBoardView",
+      "domain": "ENG",
+      "reference_count": 8,
+      "package": "packages/openboardview",
+      "source_commit": "3bb464e879da454d12385f6bcb09f13787e9e39f"
+    },
+    {
+      "task_id": "gerbv",
+      "software_name": "Gerbv",
+      "domain": "ENG",
+      "reference_count": 10,
+      "package": "packages/gerbv",
+      "source_commit": "16af535a6b3c8112d415cfaa2ac926de907581d5"
+    },
+    {
+      "task_id": "openjump",
+      "software_name": "OpenJUMP",
+      "domain": "ENG",
+      "reference_count": 21,
+      "package": "packages/openjump",
+      "source_commit": "3270477871b65312ddd81b06d64057747f4f8c28"
+    },
+    {
+      "task_id": "wxmaxima",
+      "software_name": "wxMaxima",
+      "domain": "ENG",
+      "reference_count": 28,
+      "package": "packages/wxmaxima",
+      "source_commit": "4a828c8311e1dc7f79bd506381dac417d0e9ed3e"
+    },
+    {
+      "task_id": "godot",
+      "software_name": "Godot Engine",
+      "domain": "MED",
+      "reference_count": 18,
+      "package": "packages/godot",
+      "source_commit": "b7666f8f69de15e8af8a56e55d0ff2853a67ff86"
+    },
+    {
+      "task_id": "shotcut",
+      "software_name": "Shotcut",
+      "domain": "MED",
+      "reference_count": 30,
+      "package": "packages/shotcut",
+      "source_commit": "f364d007c20eef30fbac975e808f89a636f09a93"
+    },
+    {
+      "task_id": "darktable",
+      "software_name": "darktable",
+      "domain": "MED",
+      "reference_count": 25,
+      "package": "packages/darktable",
+      "source_commit": "03eff7533cec65d96d755ee6832cdf53013d4937"
+    },
+    {
+      "task_id": "openshot",
+      "software_name": "OpenShot",
+      "domain": "MED",
+      "reference_count": 15,
+      "package": "packages/openshot",
+      "source_commit": "40a2058a9b8173438af6802643d3cd48b594b31f"
+    },
+    {
+      "task_id": "rawtherapee",
+      "software_name": "RawTherapee",
+      "domain": "MED",
+      "reference_count": 4,
+      "package": "packages/rawtherapee",
+      "source_commit": "5f486d3678b34c74ba0c63571c17babe20935019"
+    },
+    {
+      "task_id": "pixelorama",
+      "software_name": "Pixelorama",
+      "domain": "MED",
+      "reference_count": 23,
+      "package": "packages/pixelorama",
+      "source_commit": "e2529b4e21a63d56ce0b1c5c7e91da6bfbe00957"
+    },
+    {
+      "task_id": "tiled",
+      "software_name": "Tiled",
+      "domain": "MED",
+      "reference_count": 9,
+      "package": "packages/tiled",
+      "source_commit": "d29ff96287aefe024e8ee514fa878ad4dc98a2e8"
+    },
+    {
+      "task_id": "handbrake",
+      "software_name": "HandBrake",
+      "domain": "MED",
+      "reference_count": 16,
+      "package": "packages/handbrake",
+      "source_commit": "fcf9ddf49ede82f803d755cc5e2b039222d5d9ca"
+    },
+    {
+      "task_id": "losslesscut",
+      "software_name": "LosslessCut",
+      "domain": "MED",
+      "reference_count": 32,
+      "package": "packages/losslesscut",
+      "source_commit": "61d13a7cce714963fca3de0d96aa396c434cd108"
+    },
+    {
+      "task_id": "synfig",
+      "software_name": "synfig",
+      "domain": "MED",
+      "reference_count": 13,
+      "package": "packages/synfig",
+      "source_commit": "751779eedc3ec18c47e4d2d9f0265b86d3e45afd"
+    },
+    {
+      "task_id": "hydrogen",
+      "software_name": "Hydrogen",
+      "domain": "MED",
+      "reference_count": 21,
+      "package": "packages/hydrogen",
+      "source_commit": "2c4a951f1aafc91134719b12b7772a4e373cd444"
+    },
+    {
+      "task_id": "libresprite",
+      "software_name": "LibreSprite",
+      "domain": "MED",
+      "reference_count": 13,
+      "package": "packages/libresprite",
+      "source_commit": "a53586cc6f48e5491a13589243a76976086b15e4"
+    },
+    {
+      "task_id": "natron",
+      "software_name": "Natron",
+      "domain": "MED",
+      "reference_count": 12,
+      "package": "packages/natron",
+      "source_commit": "f605382aa1daa41af761fadbbdb68f9b65ad9554"
+    },
+    {
+      "task_id": "mypaint",
+      "software_name": "MyPaint",
+      "domain": "MED",
+      "reference_count": 37,
+      "package": "packages/mypaint",
+      "source_commit": "e1c9305a0f98a43e2cb0de970beadd5e49346319"
+    },
+    {
+      "task_id": "pencil2d",
+      "software_name": "Pencil2D",
+      "domain": "MED",
+      "reference_count": 19,
+      "package": "packages/pencil2d",
+      "source_commit": "408563a37068daf7f1b4c6a9291daef039be8cb5"
+    },
+    {
+      "task_id": "vcvrack",
+      "software_name": "VCV Rack Free",
+      "domain": "MED",
+      "reference_count": 8,
+      "package": "packages/vcvrack",
+      "source_commit": "0a805b5399ffaa825cebcebf8e0d99e70d1c4042"
+    },
+    {
+      "task_id": "pitivi",
+      "software_name": "pitivi",
+      "domain": "MED",
+      "reference_count": 20,
+      "package": "packages/pitivi",
+      "source_commit": "6029e58828066b4bc38d7ace63bf94e72f7521ab"
+    },
+    {
+      "task_id": "qtractor",
+      "software_name": "Qtractor",
+      "domain": "MED",
+      "reference_count": 9,
+      "package": "packages/qtractor",
+      "source_commit": "257def3e4cf7d0a3a132514fb9f1ee46426b7683"
+    },
+    {
+      "task_id": "muse",
+      "software_name": "MusE Sequencer",
+      "domain": "MED",
+      "reference_count": 20,
+      "package": "packages/muse",
+      "source_commit": "8d1030d2fe2c57eae4d6316e79d86d4a147778e6"
+    },
+    {
+      "task_id": "bespokesynth",
+      "software_name": "Bespoke Synth",
+      "domain": "MED",
+      "reference_count": 15,
+      "package": "packages/bespokesynth",
+      "source_commit": "a99ef727934f0937f43b37e2de551b4fcee367c3"
+    },
+    {
+      "task_id": "carla",
+      "software_name": "carla",
+      "domain": "MED",
+      "reference_count": 5,
+      "package": "packages/carla",
+      "source_commit": "6157a6e85dd667db60d2eea29b253cbacbf1d3e7"
+    },
+    {
+      "task_id": "nomacs",
+      "software_name": "nomacs",
+      "domain": "MED",
+      "reference_count": 18,
+      "package": "packages/nomacs",
+      "source_commit": "206fd116c47de916d93b4aeadc246643e0982340"
+    },
+    {
+      "task_id": "qview",
+      "software_name": "qView",
+      "domain": "MED",
+      "reference_count": 21,
+      "package": "packages/qview",
+      "source_commit": "1055d7ddc145fa465c110f9d884740750cef43b1"
+    },
+    {
+      "task_id": "simplescreenrecorder",
+      "software_name": "SimpleScreenRecorder",
+      "domain": "MED",
+      "reference_count": 10,
+      "package": "packages/simplescreenrecorder",
+      "source_commit": "8bab65713a8cd668a76047fa32059d8df8c7d648"
+    },
+    {
+      "task_id": "luminancehdr",
+      "software_name": "Luminance HDR",
+      "domain": "MED",
+      "reference_count": 9,
+      "package": "packages/luminancehdr",
+      "source_commit": "e1c7cc3a9d9258133e54c6774e2fd2285fa4ea5f"
+    },
+    {
+      "task_id": "milkytracker",
+      "software_name": "MilkyTracker",
+      "domain": "MED",
+      "reference_count": 17,
+      "package": "packages/milkytracker",
+      "source_commit": "ec05806e83c760bc92a3c779d81b0245cc5f4e7c"
+    },
+    {
+      "task_id": "clementine",
+      "software_name": "Clementine",
+      "domain": "MED",
+      "reference_count": 21,
+      "package": "packages/clementine",
+      "source_commit": "d5c24df3bc6b00bf26741d8bccf2689fdafa2062"
+    },
+    {
+      "task_id": "xournalpp",
+      "software_name": "Xournal++",
+      "domain": "OFF",
+      "reference_count": 22,
+      "package": "packages/xournalpp",
+      "source_commit": "199ccc6e47d6d4aa162db617d4d7c4210ab8ee57"
+    },
+    {
+      "task_id": "pdfarranger",
+      "software_name": "PDF Arranger",
+      "domain": "OFF",
+      "reference_count": 10,
+      "package": "packages/pdfarranger",
+      "source_commit": "594f7d91a7e63483b312f831514ec8c89bf36522"
+    },
+    {
+      "task_id": "zettlr",
+      "software_name": "Zettlr",
+      "domain": "OFF",
+      "reference_count": 30,
+      "package": "packages/zettlr",
+      "source_commit": "4f0d60727dc061f2888b3961c6b35e5b528cef17"
+    },
+    {
+      "task_id": "zotero",
+      "software_name": "Zotero",
+      "domain": "OFF",
+      "reference_count": 24,
+      "package": "packages/zotero",
+      "source_commit": "620d1b96b91d2bba69feeefb6f1bdfcf4b67adf3"
+    },
+    {
+      "task_id": "jabref",
+      "software_name": "JabRef",
+      "domain": "OFF",
+      "reference_count": 32,
+      "package": "packages/jabref",
+      "source_commit": "177f0db5cba9bb280b156124b8723c769e09f690"
+    },
+    {
+      "task_id": "logseq",
+      "software_name": "Logseq",
+      "domain": "OFF",
+      "reference_count": 34,
+      "package": "packages/logseq",
+      "source_commit": "e25a41abd746f21337df34fb6e9dadecc4b790f4"
+    },
+    {
+      "task_id": "qownnotes",
+      "software_name": "QOwnNotes",
+      "domain": "OFF",
+      "reference_count": 17,
+      "package": "packages/qownnotes",
+      "source_commit": "a3e5effab39c776a22d39015c058e60cea710629"
+    },
+    {
+      "task_id": "marktext",
+      "software_name": "MarkText",
+      "domain": "OFF",
+      "reference_count": 30,
+      "package": "packages/marktext",
+      "source_commit": "7485a8cac7fb38879f966b78faf3cd6b80711471"
+    },
+    {
+      "task_id": "sigil",
+      "software_name": "Sigil",
+      "domain": "OFF",
+      "reference_count": 14,
+      "package": "packages/sigil",
+      "source_commit": "6a21ddbe124dd10d5a9d72d24e818259206e6f65"
+    },
+    {
+      "task_id": "appflowy",
+      "software_name": "AppFlowy",
+      "domain": "OFF",
+      "reference_count": 25,
+      "package": "packages/appflowy",
+      "source_commit": "8d0d968e9b37e35b17fb661fa8ed294a08de6d66"
+    },
+    {
+      "task_id": "texstudio",
+      "software_name": "TeXstudio",
+      "domain": "OFF",
+      "reference_count": 30,
+      "package": "packages/texstudio",
+      "source_commit": "29e4e86698219bed7552e3b72fb4d9391e8a4779"
+    },
+    {
+      "task_id": "poedit",
+      "software_name": "Poedit",
+      "domain": "OFF",
+      "reference_count": 28,
+      "package": "packages/poedit",
+      "source_commit": "c4fe890ef72c8c8cbc6b9b8cc1784dba10447798"
+    },
+    {
+      "task_id": "texworks",
+      "software_name": "TeXworks",
+      "domain": "OFF",
+      "reference_count": 25,
+      "package": "packages/texworks",
+      "source_commit": "eb727aa73d94084ab0f172643dad586da8ada983"
+    },
+    {
+      "task_id": "novelwriter",
+      "software_name": "novelWriter",
+      "domain": "OFF",
+      "reference_count": 30,
+      "package": "packages/novelwriter",
+      "source_commit": "1f81dabef4dc1214057b4d9fcb604bd8fa5c59b0"
+    },
+    {
+      "task_id": "gimagereader",
+      "software_name": "gImageReader",
+      "domain": "OFF",
+      "reference_count": 28,
+      "package": "packages/gimagereader",
+      "source_commit": "43baf89546cb0f7574836e6dce6e9f6403472567"
+    },
+    {
+      "task_id": "thorium",
+      "software_name": "Thorium Reader",
+      "domain": "OFF",
+      "reference_count": 30,
+      "package": "packages/thorium",
+      "source_commit": "346f83fb8a3ff62f7f3bb26feeec496ac62fec8e"
+    },
+    {
+      "task_id": "koreader",
+      "software_name": "KOReader",
+      "domain": "OFF",
+      "reference_count": 31,
+      "package": "packages/koreader",
+      "source_commit": "82ac90db7685d6be54949a975f5850e8cdd64962"
+    },
+    {
+      "task_id": "gnumeric",
+      "software_name": "gnumeric",
+      "domain": "OFF",
+      "reference_count": 119,
+      "package": "packages/gnumeric",
+      "source_commit": "7ddb03a369c15a4bfc6f074a1c1595cefac30e9e"
+    },
+    {
+      "task_id": "scribus",
+      "software_name": "Scribus",
+      "domain": "OFF",
+      "reference_count": 20,
+      "package": "packages/scribus",
+      "source_commit": "29a55b66a3a262a28713b9c734ae71a4bb20d533"
+    },
+    {
+      "task_id": "retext",
+      "software_name": "ReText",
+      "domain": "OFF",
+      "reference_count": 18,
+      "package": "packages/retext",
+      "source_commit": "171426dcbcbdbaca7b9ef406b77ebcd2fbd9e2e1"
+    },
+    {
+      "task_id": "focuswriter",
+      "software_name": "FocusWriter",
+      "domain": "OFF",
+      "reference_count": 30,
+      "package": "packages/focuswriter",
+      "source_commit": "a9c49541f93eaac6d3d6958aeb29b412c7523a32"
+    },
+    {
+      "task_id": "geany",
+      "software_name": "Geany",
+      "domain": "OFF",
+      "reference_count": 17,
+      "package": "packages/geany",
+      "source_commit": "4c1191ac442e1bcceb60d7c2497e0baf5d5f4fa9"
+    },
+    {
+      "task_id": "featherpad",
+      "software_name": "FeatherPad",
+      "domain": "OFF",
+      "reference_count": 8,
+      "package": "packages/featherpad",
+      "source_commit": "e8fd9e5672869e318972f89ba0813006fee77383"
+    },
+    {
+      "task_id": "litexl",
+      "software_name": "Lite XL",
+      "domain": "OFF",
+      "reference_count": 22,
+      "package": "packages/litexl",
+      "source_commit": "361ea79b2faf8b33db85214c333c66d6591aa678"
+    },
+    {
+      "task_id": "mousepad",
+      "software_name": "Mousepad",
+      "domain": "OFF",
+      "reference_count": 10,
+      "package": "packages/mousepad",
+      "source_commit": "a42ae98d10a0d26bdaff6481ac143e32784445b7"
+    },
+    {
+      "task_id": "naps2",
+      "software_name": "NAPS2",
+      "domain": "OFF",
+      "reference_count": 11,
+      "package": "packages/naps2",
+      "source_commit": "8acc63c4f349fa9d3a14e5a360bd27c736ceabdf"
+    },
+    {
+      "task_id": "ganttproject",
+      "software_name": "GanttProject",
+      "domain": "OFF",
+      "reference_count": 29,
+      "package": "packages/ganttproject",
+      "source_commit": "522cbe9b1519c118ded5d5c18711c7b46cffbb67"
+    },
+    {
+      "task_id": "keepassxc",
+      "software_name": "KeePassXC",
+      "domain": "SYS",
+      "reference_count": 16,
+      "package": "packages/keepassxc",
+      "source_commit": "f218280c07eb25d5a3b7d3419b846d0ed4de472d"
+    },
+    {
+      "task_id": "czkawka",
+      "software_name": "Czkawka",
+      "domain": "SYS",
+      "reference_count": 22,
+      "package": "packages/czkawka",
+      "source_commit": "baead759c7d0e31832062418b56de9ae9770000d"
+    },
+    {
+      "task_id": "copyq",
+      "software_name": "CopyQ",
+      "domain": "SYS",
+      "reference_count": 8,
+      "package": "packages/copyq",
+      "source_commit": "6c30e5cafdee7d1bae0c6a1b0d7f9bf90da89fcc"
+    },
+    {
+      "task_id": "dupeguru",
+      "software_name": "dupeGuru",
+      "domain": "SYS",
+      "reference_count": 10,
+      "package": "packages/dupeguru",
+      "source_commit": "70d956b4f8c26d2002663e871172b3697e52b2ba"
+    },
+    {
+      "task_id": "beekeeperstudio",
+      "software_name": "Beekeeper Studio Community",
+      "domain": "SYS",
+      "reference_count": 29,
+      "package": "packages/beekeeperstudio",
+      "source_commit": "345593fb71e419fc9aac9aaa7068f126813a384e"
+    },
+    {
+      "task_id": "pgmodeler",
+      "software_name": "pgModeler Community",
+      "domain": "SYS",
+      "reference_count": 16,
+      "package": "packages/pgmodeler",
+      "source_commit": "a6104f0740cfbecf1c53833a4356959b7cb57c67"
+    },
+    {
+      "task_id": "bleachbit",
+      "software_name": "BleachBit",
+      "domain": "SYS",
+      "reference_count": 32,
+      "package": "packages/bleachbit",
+      "source_commit": "895433b0370c849f52bdda3f545bd583cfe904d9"
+    },
+    {
+      "task_id": "fsearch",
+      "software_name": "FSearch",
+      "domain": "SYS",
+      "reference_count": 10,
+      "package": "packages/fsearch",
+      "source_commit": "4ac34625b921187e685a9da3dcb0a67e8b3cbe08"
+    },
+    {
+      "task_id": "doublecmd",
+      "software_name": "Double Commander",
+      "domain": "SYS",
+      "reference_count": 29,
+      "package": "packages/doublecmd",
+      "source_commit": "9c6ba82b55005ef32f54080bd7f7173a69651aba"
+    },
+    {
+      "task_id": "backintime",
+      "software_name": "Back In Time",
+      "domain": "SYS",
+      "reference_count": 16,
+      "package": "packages/backintime",
+      "source_commit": "3782b3d88be0f65511dfa488fac6b2570bc23d62"
+    },
+    {
+      "task_id": "gitcola",
+      "software_name": "Git Cola",
+      "domain": "SYS",
+      "reference_count": 21,
+      "package": "packages/gitcola",
+      "source_commit": "f2108bb2b317de67d07febe89be2128ce1e25020"
+    },
+    {
+      "task_id": "qdirstat",
+      "software_name": "QDirStat",
+      "domain": "SYS",
+      "reference_count": 21,
+      "package": "packages/qdirstat",
+      "source_commit": "15ddc7c8aab1dd25a1db377fac50f84b7dbaf7fc"
+    },
+    {
+      "task_id": "authpass",
+      "software_name": "AuthPass",
+      "domain": "SYS",
+      "reference_count": 6,
+      "package": "packages/authpass",
+      "source_commit": "50f5d63f8a11d3800b09c33b9af6a7e89ee60793"
+    },
+    {
+      "task_id": "nemo",
+      "software_name": "Nemo",
+      "domain": "SYS",
+      "reference_count": 31,
+      "package": "packages/nemo",
+      "source_commit": "390db04056b9add0638378af7af9498ce805996f"
+    },
+    {
+      "task_id": "timeshift",
+      "software_name": "Timeshift",
+      "domain": "SYS",
+      "reference_count": 8,
+      "package": "packages/timeshift",
+      "source_commit": "b6060bf9b05604231417381477b39c423395bbb2"
+    },
+    {
+      "task_id": "pwsafe",
+      "software_name": "Password Safe",
+      "domain": "SYS",
+      "reference_count": 10,
+      "package": "packages/pwsafe",
+      "source_commit": "34a97872cf0eececf65d2c757989cb6d97950d8d"
+    },
+    {
+      "task_id": "sqlectron",
+      "software_name": "SQLectron",
+      "domain": "SYS",
+      "reference_count": 32,
+      "package": "packages/sqlectron",
+      "source_commit": "5893714299c1e91aae0185f965223d80377558e9"
+    },
+    {
+      "task_id": "antares",
+      "software_name": "Antares SQL",
+      "domain": "SYS",
+      "reference_count": 34,
+      "package": "packages/antares",
+      "source_commit": "fcd7e404ba2611c2b4336d49e1635c5f0a826e8c"
+    },
+    {
+      "task_id": "sirikali",
+      "software_name": "SiriKali",
+      "domain": "SYS",
+      "reference_count": 8,
+      "package": "packages/sirikali",
+      "source_commit": "ef486c909da22b80048c0975b06b73611ebe5496"
+    },
+    {
+      "task_id": "sunflower",
+      "software_name": "Sunflower",
+      "domain": "SYS",
+      "reference_count": 21,
+      "package": "packages/sunflower",
+      "source_commit": "6cd3fa6fb7c1eb28bb81665a01115c44da377b6c"
+    },
+    {
+      "task_id": "xarchiver",
+      "software_name": "Xarchiver",
+      "domain": "SYS",
+      "reference_count": 9,
+      "package": "packages/xarchiver",
+      "source_commit": "9ab29503a104d0f2ca07a5c7b8d9d8c8c43ce004"
+    },
+    {
+      "task_id": "catfish",
+      "software_name": "Catfish",
+      "domain": "SYS",
+      "reference_count": 20,
+      "package": "packages/catfish",
+      "source_commit": "aeddd23ba23923a99525039275c905fd2c246611"
+    },
+    {
+      "task_id": "thunar",
+      "software_name": "Thunar",
+      "domain": "SYS",
+      "reference_count": 6,
+      "package": "packages/thunar",
+      "source_commit": "22054efea2d583c8101245169ca28275174d4986"
+    },
+    {
+      "task_id": "caja",
+      "software_name": "Caja",
+      "domain": "SYS",
+      "reference_count": 14,
+      "package": "packages/caja",
+      "source_commit": "5382d8fcdf08ac2c833858370ac0176158e37ffe"
+    },
+    {
+      "task_id": "engrampa",
+      "software_name": "Engrampa",
+      "domain": "SYS",
+      "reference_count": 10,
+      "package": "packages/engrampa",
+      "source_commit": "bd3658c2d4a24f2841ba1cdb1fa9aeff490df74f"
+    },
+    {
+      "task_id": "diodon",
+      "software_name": "Diodon",
+      "domain": "SYS",
+      "reference_count": 23,
+      "package": "packages/diodon",
+      "source_commit": "6d8bac769e158c051ade8de867764b90fcfea916"
+    },
+    {
+      "task_id": "xfce4taskmanager",
+      "software_name": "Xfce Task Manager",
+      "domain": "SYS",
+      "reference_count": 23,
+      "package": "packages/xfce4taskmanager",
+      "source_commit": "cd447f3d14056fef94d780d927f3ca179d1c5c95"
+    },
+    {
+      "task_id": "sioyek",
+      "software_name": "sioyek",
+      "domain": "OFF",
+      "reference_count": 12,
+      "package": "packages/sioyek",
+      "source_commit": "0e50b31b8f641e39c8dfd345222b2e410de454c3"
+    },
+    {
+      "task_id": "sqlitebrowser",
+      "software_name": "DB Browser for SQLite",
+      "domain": "SYS",
+      "reference_count": 31,
+      "package": "packages/sqlitebrowser",
+      "source_commit": "ff830e7f5f0fed2f8c93baa74a4fe6745c2a1e65"
+    },
+    {
+      "task_id": "lmms",
+      "software_name": "lmms",
+      "domain": "MED",
+      "reference_count": 45,
+      "package": "packages/lmms",
+      "source_commit": "e36463ce77ca39cd61f2582d729b50e7316c7978"
+    },
+    {
+      "task_id": "orange",
+      "software_name": "orange",
+      "domain": "ENG",
+      "reference_count": 23,
+      "package": "packages/orange",
+      "source_commit": "52df1662b15fd869a5a32668740da5729785d33f"
+    }
+  ]
+}

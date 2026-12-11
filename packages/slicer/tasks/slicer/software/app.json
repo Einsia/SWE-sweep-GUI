@@ -1,0 +1,14 @@
+{
+  "app": "slicer",
+  "name": "3D Slicer",
+  "entrypoint": "/opt/swe-gui/bin/slicer",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "feb57a512b51d7eec11a1edb46e00897528e7aa9",
+  "source_url": "https://github.com/Slicer/Slicer.git",
+  "build_recipe": "prebuilt runtime components of selected official SuperBuild; no source fetch or compilation during installation",
+  "install_mode": "runtime-bundle",
+  "runtime_archive": "assets/slicer-runtime.tar.gz",
+  "runtime_provenance": "runtime-payload.json"
+}

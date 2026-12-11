@@ -1,0 +1,10 @@
+{
+  "app": "koreader",
+  "name": "KOReader",
+  "source_commit": "82ac90db7685d6be54949a975f5850e8cdd64962",
+  "version": "82ac90db7685d6be54949a975f5850e8cdd64962 (desktop emulator build)",
+  "entrypoint": "/opt/swe-gui/bin/koreader",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz"
+}

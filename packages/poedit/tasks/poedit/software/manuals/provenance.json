@@ -1,0 +1,15 @@
+{
+  "software": "Poedit",
+  "version": "3.6.3",
+  "source_revision": "c4fe890ef72c8c8cbc6b9b8cc1784dba10447798",
+  "guide": {
+    "path": "guide.md",
+    "source": "Author-adapted offline user guide based on the selected Poedit revision and its visible UI labels",
+    "scope": "Partial local PO editing workflows; no online-account or complete format reference"
+  },
+  "upstream_manual": {
+    "text": "upstream/poedit.txt",
+    "man_page": "upstream/poedit.1",
+    "license": "upstream/COPYING"
+  }
+}

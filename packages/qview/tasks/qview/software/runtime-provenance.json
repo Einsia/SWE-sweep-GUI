@@ -1,0 +1,12 @@
+{
+  "app": "qview",
+  "version": "7.0",
+  "source_commit": "1055d7ddc145fa465c110f9d884740750cef43b1",
+  "source_url": "https://github.com/jurplel/qView.git",
+  "runtime_archive": "assets/runtime-bundle.tar.gz",
+  "runtime_archive_sha256": "b56d35aa58e4138d76ba027b53f833e48f5bb7ee07fe0645f51938715f5cd9fb",
+  "binary_path_in_archive": "bin/qview",
+  "binary_sha256": "ebbb56c36989471672ef0f2d8501ac438b32915154858e2ed1daf467482e02e5",
+  "source_archive_sha256": "110587492fd4a772c3184c56d1f84d281e0aff20c7ea45c8bd11778b7a7a33f8",
+  "dependency_policy": "Runtime libraries are installed from Ubuntu 22.04 apt repositories. They are not bundled or version locked."
+}

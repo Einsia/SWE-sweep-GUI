@@ -1,0 +1,1 @@
+Test the installed Luminance HDR application and report distinct, reproducible bugs with concrete user impact. Use the bundled help and ordinary image inputs, and preserve decisive screenshots or output files in the report directory.

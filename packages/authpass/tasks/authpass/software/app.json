@@ -1,0 +1,12 @@
+{
+  "app": "authpass",
+  "name": "AuthPass",
+  "entrypoint": "/opt/swe-gui/bin/authpass",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "source_commit": "50f5d63f8a11d3800b09c33b9af6a7e89ee60793",
+  "version": "1.9.13+167",
+  "runtime_archive_sha256": "b0ce6cd1c1c29dad1b557e5afda570f1089333970f7634148ccff070823e9662",
+  "binary_sha256": "fabce870b96131fc8429cfc2cf694e547abe8f568f2e420768c45b66dc82ee25"
+}

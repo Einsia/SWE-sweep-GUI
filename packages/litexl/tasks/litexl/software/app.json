@@ -1,0 +1,9 @@
+{
+  "app": "litexl",
+  "name": "Lite XL",
+  "source_commit": "361ea79b2faf8b33db85214c333c66d6591aa678",
+  "entrypoint": "/opt/swe-gui/bin/litexl",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz"
+}

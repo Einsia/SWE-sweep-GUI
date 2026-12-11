@@ -1,0 +1,21 @@
+{
+  "schema": "swe-sweep-gui-direct-runtime-1",
+  "app": "diodon",
+  "version": "1.13.0",
+  "source_commit": "6d8bac769e158c051ade8de867764b90fcfea916",
+  "source_archive_sha256": "001ae7ca5aaaba86af6a91e2ee4e926fa6e9dc31e0e3d827c411da63d28983bc",
+  "runtime_archive": "assets/runtime-6d8bac76.tar.gz",
+  "runtime_archive_sha256": "491451a07a1bee5c88f696d7775e261a7a22f828029370f8cf7b04f19c18f6c6",
+  "binary_sha256": "2a70ab184d801fbdb7709f4d841e4fd9e5db361a272a57642d2f23c2063a7e9c",
+  "libdiodon_sha256": "fad1f40ee6c6e7edfbed306b203ac1df6d3d726b8ec0617d05aaaf51a2cb4cc7",
+  "binary_path": "/opt/swe-gui/apps/diodon/bin/diodon",
+  "original_embedded_prefix": "/work/tmp/local-container-qa/install",
+  "compatibility_alias": "/work/tmp/local-container-qa/install",
+  "provider_sha256": {
+    "empty-text-image-provider": "ed96883f89c5865b5e72f8b63288cb3aec02479377c2a2b608b05cf079a4b332",
+    "web-uri-provider": "df66bc43d3feeb4881c7e5222affff4409c3bd9cd111c6ee206e83d1a735f5c1",
+    "image-dimension-provider": "29a45a4740164a0e2c25fca231e068cb168e8afc0a5ca92e3a2e511a3f2e6838",
+    "paste-key-target": "4cbeabc18af76fcc18feee1cd3a2e265752f561ccba5cd7bc4a0f0f9104ae746"
+  },
+  "critical_runtime_dependency": "Zeitgeist 1.0.3-4ubuntu1"
+}

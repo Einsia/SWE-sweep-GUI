@@ -1,0 +1,10 @@
+{
+  "app": "xournalpp",
+  "name": "Xournal++",
+  "source_commit": "199ccc6e47d6d4aa162db617d4d7c4210ab8ee57",
+  "entrypoint": "/opt/swe-gui/bin/xournalpp",
+  "install_script": "install.sh",
+  "launcher_script": "launcher.sh",
+  "manuals_archive": "manuals.tar.gz",
+  "runtime_archive": "assets/runtime-bundle.tar.gz"
+}

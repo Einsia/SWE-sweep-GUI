@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "west"},
+      "geometry": {"type": "Polygon", "coordinates": [[[0, 0], [4, 0], [4, 4], [0, 4], [0, 0]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "east"},
+      "geometry": {"type": "Polygon", "coordinates": [[[6, 0], [10, 0], [10, 4], [6, 4], [6, 0]]]}
+    }
+  ]
+}

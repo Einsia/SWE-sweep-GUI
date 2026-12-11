@@ -1,0 +1,7 @@
+{
+  "software": "GanttProject",
+  "revision": "522cbe9b1519c118ded5d5c18711c7b46cffbb67",
+  "guide_source": "package guide for pinned source",
+  "guide_status": "partial quick reference",
+  "limitation": "No complete upstream manual was packaged with the selected runtime."
+}
